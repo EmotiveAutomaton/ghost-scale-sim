@@ -1,0 +1,110 @@
+{
+  "base_commit": "fe7b22f69",
+  "packet_sha256": "0b615a66fbd0333a363c50548e163605e31c16402ab843144c65ac582db26c78",
+  "bundle_sha256": "78ef0d70f8b0038d9d6f204a10278a967394e0fa29759286f4eededb2890d82c",
+  "preflight_files": {
+    "pf_settings.py": "e1b95348999a68b7f022187bd3430dd83fb4cf0b7d51c6e0a552404a4bf85f58",
+    "pf_slopes.txt": "82910e226723a0004739df22dc600cf4a95dd924de43a69528b8d704bc5a5d55",
+    "pf_slopes_ext.run2.txt": "31d3127df56a32a6b88bc93e3c8893560ad9ec04c7242f9c6638acdc3c5ba886",
+    "pf_settings.run2.txt": "af9853ae012d18905c523a9ca0fdfb61f9504af97d6b7a3e06669fcf18b7deba",
+    "ops/op_settings_model.py": "a9acb53570a145a2cd0de42ffce48e93d6c234c0902378005cd073e3e7627fb1",
+    "ops/op_person_slopes.py": "4ee646f8c0d2368943f670a1da2a5836561287dd2c1b145791c961dfe1f216f1",
+    "ops/op_settings_inv.py": "ed59c0762bba985b0df9b6aaec77bdd97de197d9f82075f503dee543c489f591",
+    "pf_settings.txt": "af9853ae012d18905c523a9ca0fdfb61f9504af97d6b7a3e06669fcf18b7deba",
+    "pf_slopes_ext.txt": "31d3127df56a32a6b88bc93e3c8893560ad9ec04c7242f9c6638acdc3c5ba886",
+    "pf_slopes.run2.txt": "82910e226723a0004739df22dc600cf4a95dd924de43a69528b8d704bc5a5d55",
+    "README.txt": "4d47a468fbd02cb89629d2dad309e48d013c12624be3708a49a9edf6274c298e",
+    "pf_settings_ext.py": "8a1d906d606fe5d67ff49de79b7b8c7e55ce6da34f046b5580fbdaca760de298",
+    "pf_settings_ext.run2.txt": "2850ac64c5f5ba41400c9f74a5966b842130b323fd0db8be06188e8e1f8ea9db",
+    "pf_slopes_ext.py": "ec6c3a4b33515e2ad0e7e994d69eb8faff0c68c19d98b909fd6337a6c4fef720",
+    "pf_settings_ext.txt": "2850ac64c5f5ba41400c9f74a5966b842130b323fd0db8be06188e8e1f8ea9db",
+    "pf_slopes.py": "ddfd3b24ad82bf6b9d1601d291826e77c8d7cc7af121843f9abc499198d026b5",
+    "tools39/replay.py": "dca645ea88d1c4536cce5038d1e6acd4bcd131582789f5ad7b52879d29abec6b"
+  },
+  "fit_selftests": [
+    {
+      "fit": "op_person_slopes",
+      "sha256": "4ee646f8c0d2368943f670a1da2a5836561287dd2c1b145791c961dfe1f216f1",
+      "passed": true,
+      "cpu_seconds": 0.953125
+    },
+    {
+      "fit": "op_settings_inv",
+      "sha256": "ed59c0762bba985b0df9b6aaec77bdd97de197d9f82075f503dee543c489f591",
+      "passed": true,
+      "cpu_seconds": 0.5625
+    }
+  ],
+  "excluded_source_checks": {
+    "excluded_floor_fractions": {
+      "third-0.0": 0.3365478515625,
+      "third-0.5": 0.331695556640625,
+      "two-thirds-0.0": 0.666900634765625,
+      "two-thirds-0.5": 0.668182373046875
+    },
+    "source_max_errors": {
+      "heavy-120": 5.684341886080802e-14,
+      "heavy-14": 0.0,
+      "heavy-30": 3.552713678800501e-15,
+      "heavy-56": 2.842170943040401e-14,
+      "mild-120": 2.8421709430404007e-13,
+      "mild-14": 0.0,
+      "mild-30": 2.842170943040401e-14,
+      "mild-56": 4.263256414560601e-14,
+      "none-120": 2.2737367544323206e-13,
+      "none-14": 0.0,
+      "none-30": 2.842170943040401e-14,
+      "none-56": 5.684341886080802e-14
+    }
+  },
+  "excluded_fixtures": {
+    "XA_120": {
+      "cpu_seconds": 4.59375,
+      "sha256": "9c43965072cea8e2d1bdbdd35285cb007c44d66886f3694267e9bd5c69ca22be"
+    },
+    "XA_14": {
+      "cpu_seconds": 1.921875,
+      "sha256": "989a96c80e4f6a0f2ff56f75e721fbcea0bd230478a29413cfb0c5208c9eedde"
+    },
+    "XA_30": {
+      "cpu_seconds": 2.875,
+      "sha256": "ac6f0e611c198189181be45e37b7e17135f27eec5b118ec224779d8e6ad96556"
+    },
+    "XA_56": {
+      "cpu_seconds": 3.078125,
+      "sha256": "3bb3ada3b292702c501b96b821a50b16886e5486a417560f3126d239cf823ac1"
+    },
+    "XB_120": {
+      "cpu_seconds": 4.546875,
+      "sha256": "8ebddd58c01143968d42fda49a07779cb2938c7a5e9a92c85076f42dcebe01e3"
+    },
+    "XB_14": {
+      "cpu_seconds": 2.28125,
+      "sha256": "2cd753a690ea1f60e9dc3eb3d05e8707dc8f9dd22dc53fc8ec4f693c879b9f9f"
+    },
+    "XB_30": {
+      "cpu_seconds": 2.71875,
+      "sha256": "0f0626c7c9dc70a619cd71863e4c6a5d692d1767604ca21199ed5b3a1797f53c"
+    },
+    "XB_56": {
+      "cpu_seconds": 3.140625,
+      "sha256": "03b605849484975ffd80f77520dd974d91f191a9e0f048cbb51458e5f1a0fff5"
+    },
+    "XC_120": {
+      "cpu_seconds": 0.03125,
+      "sha256": "1baac19f3e32a72267f3a8f0ecd068b771c531d0c4b253ade90023ea5817b902"
+    },
+    "XC_14": {
+      "cpu_seconds": 0.03125,
+      "sha256": "5d0a74349a8bdd33f8f3c54135f5c754873d3422789a532acf0a8ea3d4df8c8a"
+    },
+    "XC_30": {
+      "cpu_seconds": 0.03125,
+      "sha256": "02e9f3ede4e1e6f55f438c647d7e2da5cef3e72cd9694c3cb05c53d8fd7669f5"
+    },
+    "XC_56": {
+      "cpu_seconds": 0.046875,
+      "sha256": "aec092ed2d80d322db777ee3923088d6d6417598b8ea022c65fa87dc355330c2"
+    }
+  }
+}

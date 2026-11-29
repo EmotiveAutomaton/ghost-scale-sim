@@ -1,5 +1,7 @@
 # Version index
 
+V32 is complete. [Three-family theory return](v32-the-wrong-model/THEORY_RETURN.md), [protocol and observation rule](v32-the-wrong-model/README.md), and [verification](../../results/v32/FINAL_VALIDITY.json).
+
 V31: [four settings and calibration](v31-four-settings/README.md), implementation in progress. V30 is [closed for theory review](v30-the-readers-side/FINAL_REPORT.md); V29 is closed.
 
 [V29 above the loops](v29-above-the-loops/README.md) is closed with eleven primary maps and separately recorded continuations.

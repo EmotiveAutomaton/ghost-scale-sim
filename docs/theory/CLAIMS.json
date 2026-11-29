@@ -318301,9 +318301,220 @@
       },
       "supersedes": null,
       "superseded_by": null
+    },
+    {
+      "id": "G-V32-XA-1",
+      "allowed_wording": "Can a diary rating floor break recovery that passed the supplied model’s benchmark? Twelve comparisons crossed below 0.70. The largest loss was in usual-level recovery with pooled slopes at 14 days, no shared noise and a two-thirds floor. Mean rank correlation fell from 0.871 to 0.215.",
+      "claim_kind": "method",
+      "architecture": "Descriptive miniature; architecture untested",
+      "assumed_choice_model": "V31 diary or exposure/reaction makers with the approved single-rating observation rule",
+      "reader": "Unmodified supplied pooled slopes and inverted model; XC uses the inverted posterior",
+      "control_status": "Supplied self-tests, excluded source equivalence and cost fixtures, full replay and independent summary reconstruction passed",
+      "source_file": "docs/versions/v32-the-wrong-model/THEORY_RETURN.md",
+      "source_line": 11,
+      "source_sha256": "f2a11f912a52040ae63d99778f273021980a716561666c39c495537feb679a57",
+      "estimate": {
+        "benchmark_crossings": 12,
+        "largest_drop": [
+          "XA_14_two-thirds_0.0",
+          "slopes",
+          "base",
+          0.21471280570728365,
+          0.8706,
+          -0.6558871942927164
+        ]
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V32-XB-1",
+      "allowed_wording": "Does the fitted dial distinguish event exposure from reaction strength? At 30 occasions both readers tracked true reaction across maker types (0.80–0.81), with a negative pooled association with exposure (−0.52 to −0.51). Within-type exposure correlations were 0.015 to 0.098. The mixture changes the interpretation.",
+      "claim_kind": "method",
+      "architecture": "Descriptive miniature; architecture untested",
+      "assumed_choice_model": "V31 diary or exposure/reaction makers with the approved single-rating observation rule",
+      "reader": "Unmodified supplied pooled slopes and inverted model; XC uses the inverted posterior",
+      "control_status": "Supplied self-tests, excluded source equivalence and cost fixtures, full replay and independent summary reconstruction passed",
+      "source_file": "docs/versions/v32-the-wrong-model/THEORY_RETURN.md",
+      "source_line": 164,
+      "source_sha256": "f2a11f912a52040ae63d99778f273021980a716561666c39c495537feb679a57",
+      "estimate": {
+        "occasion_count": 30,
+        "scores": {
+          "exposed/inverted/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.014536456215130614,
+            "people_range": [
+              150,
+              150
+            ],
+            "worlds": 20
+          },
+          "exposed/inverted/reaction": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.5429704137200067,
+            "people_range": [
+              150,
+              150
+            ],
+            "worlds": 20
+          },
+          "exposed/slopes/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.04364930059971929,
+            "people_range": [
+              120,
+              135
+            ],
+            "worlds": 20
+          },
+          "exposed/slopes/reaction": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.5488664411473099,
+            "people_range": [
+              120,
+              135
+            ],
+            "worlds": 20
+          },
+          "mixed/inverted/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": -0.5202250052597955,
+            "people_range": [
+              300,
+              300
+            ],
+            "worlds": 20
+          },
+          "mixed/inverted/reaction": {
+            "at_bar": 20,
+            "defined": 20,
+            "fraction": 1.0,
+            "mean": 0.8007722018966057,
+            "people_range": [
+              300,
+              300
+            ],
+            "worlds": 20
+          },
+          "mixed/slopes/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": -0.5063786847742537,
+            "people_range": [
+              202,
+              233
+            ],
+            "worlds": 20
+          },
+          "mixed/slopes/reaction": {
+            "at_bar": 20,
+            "defined": 20,
+            "fraction": 1.0,
+            "mean": 0.8087285376342372,
+            "people_range": [
+              202,
+              233
+            ],
+            "worlds": 20
+          },
+          "reactive/inverted/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.09827271016171647,
+            "people_range": [
+              150,
+              150
+            ],
+            "worlds": 20
+          },
+          "reactive/inverted/reaction": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.49222961964631706,
+            "people_range": [
+              150,
+              150
+            ],
+            "worlds": 20
+          },
+          "reactive/slopes/exposure": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.04362666413833473,
+            "people_range": [
+              79,
+              102
+            ],
+            "worlds": 20
+          },
+          "reactive/slopes/reaction": {
+            "at_bar": 0,
+            "defined": 20,
+            "fraction": 0.0,
+            "mean": 0.567519745505483,
+            "people_range": [
+              79,
+              102
+            ],
+            "worlds": 20
+          }
+        }
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V32-XC-1",
+      "allowed_wording": "How many observations matched a noisy answer? At reliability 0.6 the inverted reader caught up for usual level by 14 days and for need share by 56 days in all six diary conditions. For reaction strength, asking still led at 120 days in both heavy-floor conditions.",
+      "claim_kind": "method",
+      "architecture": "Descriptive miniature; architecture untested",
+      "assumed_choice_model": "V31 diary or exposure/reaction makers with the approved single-rating observation rule",
+      "reader": "Unmodified supplied pooled slopes and inverted model; XC uses the inverted posterior",
+      "control_status": "Supplied self-tests, excluded source equivalence and cost fixtures, full replay and independent summary reconstruction passed",
+      "source_file": "docs/versions/v32-the-wrong-model/THEORY_RETURN.md",
+      "source_line": 221,
+      "source_sha256": "f2a11f912a52040ae63d99778f273021980a716561666c39c495537feb679a57",
+      "estimate": {
+        "reliability": 0.6,
+        "first_sampled_crossings": {
+          "base": {
+            "≤14": 6
+          },
+          "dial": {
+            "(14, 30]": 3,
+            ">120": 2,
+            "≤14": 1
+          },
+          "share_0": {
+            "(14, 30]": 3,
+            "(30, 56]": 1,
+            "≤14": 2
+          }
+        }
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-11-16T05:18:17.024840+00:00"
+  "updated": "2026-11-29T19:05:41.116699+00:00"
 }

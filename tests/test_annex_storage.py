@@ -62,3 +62,21 @@ def test_external_job_rejects_partial_or_unbound_worker(tmp_path):
     receipt=dict(kind='external-job',stage='EXTERNAL_COMPLETE_HASHED',relative='.local/v31/jobs/M-1/output',
                  target=str(job/'output'),files={},terminal_sha256={n:sha(job/n) for n in ('PLAN.json','COMPLETE.json','WORKER_COMPLETE.json')})
     with pytest.raises(ValueError,match='worker binding mismatch'):entries(receipt,tmp_path)
+
+
+def test_v32_archive_requires_every_verified_world_pair(tmp_path):
+    target = tmp_path / "v32-the-wrong-model" / "XA_14_none_0.0"
+    worker = target / "receipts" / "RESULT.json"
+    terminal = target / "receipts" / "COMPLETE.json"
+    points = {f"{w:02d}-{phase}.npz": hashlib.sha256(str(w).encode()).hexdigest()
+              for w in range(20) for phase in ("original", "replay")}
+    save(worker, dict(points=points))
+    save(terminal, dict(state="VERIFIED", result_sha256=sha(worker)))
+    files = {name: dict(sha256=value, size=2, mtime_ns=1) for name, value in points.items()}
+    receipt = dict(kind="v32-external-job", stage="EXTERNAL_COMPLETE_HASHED",
+                   relative=".local/v32/jobs/XA_14_none_0.0/output", target=str(target),
+                   terminal_sha256=sha(terminal), files=files)
+    assert len(entries(receipt, tmp_path)) == 40
+    files.pop("19-replay.npz")
+    with pytest.raises(ValueError, match="roster differs"):
+        entries(receipt, tmp_path)

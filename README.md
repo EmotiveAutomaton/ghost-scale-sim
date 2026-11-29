@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+V32 tested two unchanged readers on simulated diaries. All three families completed full replay and independent reconstruction. [Wrong-model recovery and the value of asking](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).
+
 [Results and raw evidence](docs/RESULTS_AND_RAW_DATA.md): readable reports and numerical results remain in this repository. The [raw archive catalog](raw/README.md) uses git-annex to retrieve large evidence from external storage within the same project.
 
 V30 is closed for theory review; all completed scientific results are published. Its partial maps and failed validation remain explicit. [Final report](docs/versions/v30-the-readers-side/FINAL_REPORT.md). V31 has completed and audited all eligible science, including its full diary and corrected-M maps. Hidden-reader validity holds and undefined G6 scope remain. [Queue and recording review](docs/versions/v31-four-settings/QUEUE_REPORT_20261118.md); [theory return](docs/versions/v31-four-settings/THEORY_RETURN.md).

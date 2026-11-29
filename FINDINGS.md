@@ -1,5 +1,11 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V32-XA-1 · descriptive method.** Can a diary rating floor break recovery that passed the supplied model’s benchmark? Twelve comparisons crossed below 0.70. The largest loss was in usual-level recovery with pooled slopes at 14 days, no shared noise and a two-thirds floor. Mean rank correlation fell from 0.871 to 0.215. [Report](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).
+
+**G-V32-XB-1 · descriptive method.** Does the fitted dial distinguish event exposure from reaction strength? At 30 occasions both readers tracked true reaction across maker types (0.80–0.81), with a negative pooled association with exposure (−0.52 to −0.51). Within-type exposure correlations were 0.015 to 0.098. The mixture changes the interpretation. [Report](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).
+
+**G-V32-XC-1 · descriptive method.** How many observations matched a noisy answer? At reliability 0.6 the inverted reader caught up for usual level by 14 days and for need share by 56 days in all six diary conditions. For reaction strength, asking still led at 120 days in both heavy-floor conditions. [Report](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).
+
 **G-V31-M-COMPLETE-1; descriptive method.** Does the two-law reader identify colored persistence uniquely across the complete map? No: both adversarial refresh mechanisms can lead it to favor the colored law. All 552 distinct settings are complete and audited. This is a constructed-method limitation, not evidence about human makers. [Report](docs/versions/v31-four-settings/M_COMPLETE_REPORT_20261118.md).
 
 **November 18 reporting correction.** The first external M report mislabeled the 0.2 planted remainder share as the refresh probability. The actual per-message refresh probability is 1/8 in both the frozen generator and protocol. All numerical results, seeds and scientific gates are unchanged.

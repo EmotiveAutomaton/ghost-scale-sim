@@ -53,7 +53,22 @@ def is_raw(name):
 def entries(receipt,destination):
     relative=safe_relative(receipt['relative'])
     if relative.parts[0]!='.local' or len(relative.parts)<2:raise ValueError('unreviewed source root')
-    if receipt.get('kind')=='external-job':
+    if receipt.get('kind')=='v32-external-job':
+        if (len(relative.parts)!=5 or relative.parts[:3]!=('.local','v32','jobs')
+                or relative.parts[-1]!='output' or receipt.get('stage')!='EXTERNAL_COMPLETE_HASHED'):
+            raise ValueError('unexpected V32 snapshot')
+        expected=(Path(destination)/'v32-the-wrong-model'/relative.parts[3]).resolve()
+        terminal=expected/'receipts'/'COMPLETE.json'
+        result=expected/'receipts'/'RESULT.json'
+        if sha(terminal)!=receipt['terminal_sha256'] or read(terminal)['state']!='VERIFIED':
+            raise ValueError('V32 terminal record changed')
+        if read(terminal)['result_sha256']!=sha(result):
+            raise ValueError('V32 worker binding mismatch')
+        points=read(result)['points']
+        names={f'{w:02d}-{phase}.npz' for w in range(20) for phase in ('original','replay')}
+        if set(points)!=names or points!={k:v['sha256'] for k,v in receipt['files'].items()}:
+            raise ValueError('V32 retained file roster differs')
+    elif receipt.get('kind')=='external-job':
         if receipt.get('stage')!='EXTERNAL_COMPLETE_HASHED':raise ValueError('external job is not complete')
         if len(relative.parts)!=5 or relative.parts[2]!='jobs' or relative.parts[4]!='output':
             raise ValueError('unexpected external job layout')
