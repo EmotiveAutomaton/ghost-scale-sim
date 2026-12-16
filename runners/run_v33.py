@@ -53,15 +53,18 @@ def execute(stage):
     from ghostscale.validation.soundingline.v33 import experiment
 
     checks = experiment.controls()
-    run, validate = experiment.run_ab, experiment.validate_ab
+    validate = experiment.validate_ab
     if stage.name == "C":
         from ghostscale.validation.soundingline.v33 import windfall
         checks.update(windfall.controls())
-        run, validate = windfall.run_c, windfall.validate_c
+        validate = windfall.validate_c
     seal(stage/"CONTROLS.json", encoded(checks))
     hashes = {}
     for phase in ("original", "replay"):
-        result, traces = run()
+        if stage.name == "C":
+            result, traces = windfall.run_c(stage.parent/"AB", phase)
+        else:
+            result, traces = experiment.run_ab()
         metrics = validate(result, traces)
         path = stage/(phase+".npz")
         with path.open("xb") as f:

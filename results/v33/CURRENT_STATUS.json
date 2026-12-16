@@ -1,0 +1,32 @@
+{
+  "version": "V33",
+  "commission": "2026-12-16",
+  "ceiling_cpu_seconds": 21600,
+  "ABC": {
+    "limit_cpu_seconds": 7200,
+    "charged_cpu_seconds": 17.296875,
+    "verified": [
+      "A",
+      "B",
+      "C"
+    ],
+    "first_commit": "efcfa0c645001c2eef45d44b982bc4ef550ac40e",
+    "receipt_sha256": {
+      "AB": "728e16fa2c8787927655c1258ba04e42f11fedfcc8ebd0ad7d72fba39f4a82ef",
+      "C": "6a33f938b6224afbdb422725f048617a1ec5e7a0e3164991c4f46fca10f8b8b1"
+    }
+  },
+  "D": {
+    "state": "waiting_for_public_binding",
+    "charged_cpu_seconds": 0,
+    "limit_cpu_seconds": 14400,
+    "required_report": "W11-AQ2-bind",
+    "required_operator": "Round 44 ops/op_pairs.py",
+    "checked_utc": "2026-12-16T10:53:25.5834512+00:00",
+    "public_main": "d8032f6df7723a27ade266b22da615da0a925d40",
+    "docs_tree": "6c855d6e5883b36ed2e742e31a3973397917e0cd",
+    "docs_listing_complete": true,
+    "week11_exchange_paths": 852,
+    "binding_paths": []
+  }
+}

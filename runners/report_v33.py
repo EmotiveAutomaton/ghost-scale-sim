@@ -118,6 +118,53 @@ The three actions, repair chances, effort costs, matching, precision formula and
 """
 
 
+def report_c():
+    rows, receipt = load("C")
+    before = load("AB")[1]
+    checks = receipt["checks"]
+    indexed = {r["key"]: r for r in rows}
+    body = []
+    for row in rows:
+        agent, bonus = row["agent"], row["bonus"]
+        if row["target"] != "other" or agent not in ("o","a","c","d2") or not bonus:
+            continue
+        if agent in ("o","a") and bonus != 1.5:
+            continue
+        restored = indexed[row["key"].removesuffix("other")+"restore"]
+        label = {"o":"o, b","a":"a","c":"c, d1","d2":"d2"}[agent]
+        for left, right in zip(row["histories"], restored["histories"], strict=True):
+            def changes(field):
+                return " → ".join(str(v) for v in (left["before_"+field], left[field], right[field]))
+            original = triple(left["before_exact"])+"<br>"+triple(left["before_sample"])
+            body.append([row["matching"], label, bonus if agent in ("c","d2") else "all",
+                         left["event"]+" "+left["need"], changes("burden"), changes("shortfall"),
+                         original, pair(left), pair(right)])
+    grid = table(["Weights","Agent","Bonus","Loss","Score","Shortfall","Before","Other need","Restored"],body)
+    charged = receipt["prior_seconds"] + receipt["charged_seconds"]
+    if before["charged_seconds"] > receipt["prior_seconds"]:
+        raise ValueError("Missing earlier charges")
+    return f"""## C · Which windfall changes the next choice?
+
+**Met for a.** The confidence agent becomes more likely to take the cost-free route. Improving the other need raises its probability by 0.53 percentage points with equal weights. With unequal weights the increase is 0.67 points after a Status loss and 0.35 after a Belonging loss. Restoring the original loss raises it by 5.09 and 7.73 points under equal and unequal weights respectively.
+
+**Not met for b.** Both windfalls lower drive. Every obstacle action leaves needs where it found them, so the fall in drive from choosing any of them is zero. The probability of going round stays at 52.67%, a change of zero points. The plain agent o gives the same shares.
+
+**Met for c, d1 and d2.** A gain elsewhere leaves the channel open and the policy unchanged. Restoring the hit need to its earlier level of 3 closes the channel and restores plain choice. At full strength and bonus 1.5, the probability of the favored act falls from 58.15% to 23.67%. All R and S cases end before a reference step. Whether unrelated good news leaves such a response intact in people remains an open question.
+
+Rows pair the original B choice with two separate windfalls. **Other need** raises the untouched need to 4. **Restored** returns the hit need to 3. The two arrows in each score column list the original and those two alternatives in that order. Each choice cell gives **push / call or step back / go round** in percent, exact above simulated. The comparison reuses the original random draws. Equal probabilities therefore give identical observed counts.
+
+{grid}
+
+Full seed replay reproduced both windfalls byte for byte. The independent calculation agreed to {checks['policy_error']:.2g} in absolute probability over {checks['policy_cells']} policies. The largest difference between sampled and exact shares was {100*checks['frequency_error']:.2f} percentage points. All {checks['zero_cells']} zero-bonus channel cases matched plain exactly. The measured runs and setup allowance for A–C total {charged:.2f} CPU-seconds against the two-hour allocation.
+
+[Paired windfall cells](../../../results/v33/C_CELLS.json) · [Checks and hashes](../../../results/v33/C_VALIDITY.json)
+
+## D · Diary calibration
+
+Awaiting the public W11-AQ2-bind report. No diary was generated or scored. All four CPU-hours remain reserved for D.
+"""
+
+
 def outside():
     return f"""## For an outside reader
 
@@ -127,13 +174,15 @@ Give two agents the same overall shortfall score but hurt different needs.
 Every model favors repairing the need that took the hit.
 Now offer a choice that helps no need. Each action clears the same obstacle.
 With confidence or drive alone, the choices reveal neither the loss nor the kind of event.
-At the middle bonus, a channel keyed to the event lets one choice identify its kind 72.6% of the time, against 50% chance.
+If the event leaves a bias to push or call, one choice identifies its kind 72.6% of the time at the middle bonus, against 50% chance.
 Storing the need too changes nothing until the need changes how strongly the agent acts.
 With a weaker call for help after a Status loss, need identification rises to 54.6% from one choice and 65.0% from twenty.
+A gain elsewhere slightly shifts the confidence agent’s choice. Drive alone gives no shift.
+The bias to push or call survives a gain elsewhere and ends when the original loss is repaired.
 {LIMIT}
 ```
 """
 
 
 if __name__ == "__main__":
-    (DOC/"THEORY_RETURN.md").write_text(report_ab()+"\n"+outside(), encoding="utf-8", newline="\n")
+    (DOC/"THEORY_RETURN.md").write_text(report_ab()+"\n"+report_c()+"\n"+outside(), encoding="utf-8", newline="\n")

@@ -318533,9 +318533,32 @@
       "correction_class": null,
       "supersedes": null,
       "superseded_by": null
+    },
+    {
+      "id": "G-V33-C-1",
+      "claim_kind": "mechanism",
+      "allowed_wording": "Does a windfall on another need change an unrelated choice? For the confidence agent, the probability of the cheapest route rose by 0.35 to 0.67 percentage points. The drive and channel policies stayed fixed. Restoring the original loss closed each channel and returned the choice probabilities to plain. These are consequences of the stipulated rules.",
+      "architecture": "miniature, architecture untested",
+      "assumed_choice_model": "Perfectly observed five-need states, one-step choices, effort and a channel prior",
+      "reader": "Direct paired comparison under two windfalls",
+      "control_status": "Known answers, closure, zero bonus, full replay and independent reconstruction passed",
+      "source_file": "docs/exchange/2026-12-16-ghost-v33-c.md",
+      "source_line": 5,
+      "source_sha256": "c18b6a4cae27055ffd4bf6914739cb8801f623cb251161edbf43a846d7e041f1",
+      "estimate": {
+        "cheapest_route_change_percentage_points": [
+          0.346725098481504,
+          0.6655258931487495
+        ],
+        "drive_change": 0,
+        "other_need_channel_change": 0
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-16T10:47:04.518371+00:00"
+  "updated": "2026-12-16T10:52:15.641569+00:00"
 }

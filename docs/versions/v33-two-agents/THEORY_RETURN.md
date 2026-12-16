@@ -73,6 +73,91 @@ Full seed replay reproduced the summary and all sampled actions byte for byte. A
 
 The three actions, repair chances, effort costs, matching, precision formula and bonuses are design choices. The channel agents isolate the prior bonus. A combined confidence-and-channel agent and a learned rival remain outside the demonstration.
 
+## C · Which windfall changes the next choice?
+
+**Met for a.** The confidence agent becomes more likely to take the cost-free route. Improving the other need raises its probability by 0.53 percentage points with equal weights. With unequal weights the increase is 0.67 points after a Status loss and 0.35 after a Belonging loss. Restoring the original loss raises it by 5.09 and 7.73 points under equal and unequal weights respectively.
+
+**Not met for b.** Both windfalls lower drive. Every obstacle action leaves needs where it found them, so the fall in drive from choosing any of them is zero. The probability of going round stays at 52.67%, a change of zero points. The plain agent o gives the same shares.
+
+**Met for c, d1 and d2.** A gain elsewhere leaves the channel open and the policy unchanged. Restoring the hit need to its earlier level of 3 closes the channel and restores plain choice. At full strength and bonus 1.5, the probability of the favored act falls from 58.15% to 23.67%. All R and S cases end before a reference step. Whether unrelated good news leaves such a response intact in people remains an open question.
+
+Rows pair the original B choice with two separate windfalls. **Other need** raises the untouched need to 4. **Restored** returns the hit need to 3. The two arrows in each score column list the original and those two alternatives in that order. Each choice cell gives **push / call or step back / go round** in percent, exact above simulated. The comparison reuses the original random draws. Equal probabilities therefore give identical observed counts.
+
+| Weights | Agent | Bonus | Loss | Score | Shortfall | Before | Other need | Restored |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| equal | c, d1 | 0.75 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | c, d1 | 0.75 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | c, d1 | 0.75 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | c, d1 | 0.75 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | d2 | 0.75 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | d2 | 0.75 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | d2 | 0.75 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 21.37 / 31.09 / 47.55<br>22.88 / 31.70 / 45.42 | 21.37 / 31.09 / 47.55<br>22.88 / 31.70 / 45.42 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | d2 | 0.75 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | o, b | all | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | o, b | all | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | o, b | all | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | o, b | all | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | a | all | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 28.42 / 28.42 / 43.16<br>29.00 / 28.27 / 42.73 | 28.16 / 28.16 / 43.68<br>28.75 / 28.05 / 43.20 | 25.88 / 25.88 / 48.25<br>26.48 / 25.65 / 47.88 |
+| equal | a | all | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 28.42 / 28.42 / 43.16<br>28.55 / 29.75 / 41.70 | 28.16 / 28.16 / 43.68<br>28.40 / 29.53 / 42.08 | 25.88 / 25.88 / 48.25<br>26.02 / 26.82 / 47.15 |
+| equal | a | all | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 28.42 / 28.42 / 43.16<br>29.73 / 28.60 / 41.67 | 28.16 / 28.16 / 43.68<br>29.35 / 28.55 / 42.10 | 25.88 / 25.88 / 48.25<br>27.25 / 26.62 / 46.12 |
+| equal | a | all | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 28.42 / 28.42 / 43.16<br>29.30 / 28.50 / 42.20 | 28.16 / 28.16 / 43.68<br>29.05 / 28.27 / 42.67 | 25.88 / 25.88 / 48.25<br>26.70 / 25.82 / 47.48 |
+| equal | c, d1 | 1.5 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | c, d1 | 1.5 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | c, d1 | 1.5 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | c, d1 | 1.5 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | d2 | 1.5 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | d2 | 1.5 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | d2 | 1.5 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | d2 | 1.5 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | c, d1 | 3.0 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | c, d1 | 3.0 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | c, d1 | 3.0 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 4.29 / 86.16 / 9.55<br>4.60 / 86.00 / 9.40 | 4.29 / 86.16 / 9.55<br>4.60 / 86.00 / 9.40 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | c, d1 | 3.0 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| equal | d2 | 3.0 | R Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 |
+| equal | d2 | 3.0 | R Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 |
+| equal | d2 | 3.0 | S Status | 13.0 → 12 → 5 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 |
+| equal | d2 | 3.0 | S Belonging | 13.0 → 12 → 5 | 7 → 6 → 5 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 |
+| unequal | c, d1 | 0.75 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | c, d1 | 0.75 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | c, d1 | 0.75 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | c, d1 | 0.75 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | d2 | 0.75 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | d2 | 0.75 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | d2 | 0.75 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 21.37 / 31.09 / 47.55<br>21.23 / 31.77 / 47.00 | 21.37 / 31.09 / 47.55<br>21.23 / 31.77 / 47.00 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | d2 | 0.75 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | o, b | all | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | o, b | all | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | o, b | all | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | o, b | all | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | a | all | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 30.07 / 30.07 / 39.86<br>29.60 / 30.15 / 40.25 | 29.74 / 29.74 / 40.52<br>29.15 / 29.80 / 41.05 | 26.21 / 26.21 / 47.58<br>25.68 / 26.42 / 47.90 |
+| unequal | a | all | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 30.07 / 30.07 / 39.86<br>29.83 / 29.68 / 40.50 | 29.90 / 29.90 / 40.20<br>29.65 / 29.60 / 40.75 | 26.21 / 26.21 / 47.58<br>25.90 / 26.27 / 47.83 |
+| unequal | a | all | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 30.07 / 30.07 / 39.86<br>30.02 / 30.57 / 39.40 | 29.74 / 29.74 / 40.52<br>29.73 / 30.25 / 40.02 | 26.21 / 26.21 / 47.58<br>26.12 / 26.85 / 47.02 |
+| unequal | a | all | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 30.07 / 30.07 / 39.86<br>30.65 / 29.77 / 39.58 | 29.90 / 29.90 / 40.20<br>30.52 / 29.55 / 39.92 | 26.21 / 26.21 / 47.58<br>27.30 / 25.15 / 47.55 |
+| unequal | c, d1 | 1.5 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | c, d1 | 1.5 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | c, d1 | 1.5 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | c, d1 | 1.5 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | d2 | 1.5 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | d2 | 1.5 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | d2 | 1.5 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | d2 | 1.5 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | c, d1 | 3.0 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | c, d1 | 3.0 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | c, d1 | 3.0 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 4.29 / 86.16 / 9.55<br>4.33 / 86.15 / 9.53 | 4.29 / 86.16 / 9.55<br>4.33 / 86.15 / 9.53 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | c, d1 | 3.0 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+| unequal | d2 | 3.0 | R Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 |
+| unequal | d2 | 3.0 | R Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 |
+| unequal | d2 | 3.0 | S Status | 20.875 → 19 → 5.875 | 8 → 7 → 5 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 |
+| unequal | d2 | 3.0 | S Belonging | 20.875 → 19.875 → 5.875 | 7 → 6 → 5 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 |
+
+Full seed replay reproduced both windfalls byte for byte. The independent calculation agreed to 2.2e-16 in absolute probability over 384 policies. The largest difference between sampled and exact shares was 2.12 percentage points. All 48 zero-bonus channel cases matched plain exactly. The measured runs and setup allowance for A–C total 17.30 CPU-seconds against the two-hour allocation.
+
+[Paired windfall cells](../../../results/v33/C_CELLS.json) · [Checks and hashes](../../../results/v33/C_VALIDITY.json)
+
+## D · Diary calibration
+
+Awaiting the public W11-AQ2-bind report. No diary was generated or scored. All four CPU-hours remain reserved for D.
+
 ## For an outside reader
 
 ```text
@@ -81,8 +166,10 @@ Give two agents the same overall shortfall score but hurt different needs.
 Every model favors repairing the need that took the hit.
 Now offer a choice that helps no need. Each action clears the same obstacle.
 With confidence or drive alone, the choices reveal neither the loss nor the kind of event.
-At the middle bonus, a channel keyed to the event lets one choice identify its kind 72.6% of the time, against 50% chance.
+If the event leaves a bias to push or call, one choice identifies its kind 72.6% of the time at the middle bonus, against 50% chance.
 Storing the need too changes nothing until the need changes how strongly the agent acts.
 With a weaker call for help after a Status loss, need identification rises to 54.6% from one choice and 65.0% from twenty.
+A gain elsewhere slightly shifts the confidence agent’s choice. Drive alone gives no shift.
+The bias to push or call survives a gain elsewhere and ends when the original loss is repaired.
 This is a demonstration in a made world, not evidence about people.
 ```
