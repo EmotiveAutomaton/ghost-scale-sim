@@ -1,0 +1,88 @@
+This is a demonstration in a made world, not evidence about people.
+
+# V33 · Two agents equally badly off
+
+Which need was hit, and what happened to it? All six agents favor repairing the larger loss. When the next choice affects no need, remembering the event changes the action. Remembering the need changes it only if that memory changes the strength of the action preference.
+
+## A · A chance to repair the loss
+
+**Met for o, a, b, c, d1 and d2.** Each twin's most likely choice repairs her own loss. The least decisive case still favors that repair with probability 87.56%. This agreement follows from giving every agent all five needs. No push or call is offered.
+
+Each triple gives percentages for **mend Status / mend Belonging / wait**. The exact column applies to both R (an act the agent can counter) and S (an absence only another can undo at its source). The samples give 20 worlds of 200 pairs each, separately for R and S. Each repair has an 80% chance to raise its need one level through another route. The weighted score sums weighted squared gaps to 4. Shortfall sums the gaps themselves. Rows shared across agents or bonuses have identical policies and paired action draws.
+
+| Weights | Agent | Loss | Weighted score | Shortfall | Exact, R and S | Sample R | Sample S |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| equal | o, c, d1, d2 | Status | 13.0 | 7 | 100.00 / 0.00 / 0.00 | 100.00 / 0.00 / 0.00 | 100.00 / 0.00 / 0.00 |
+| equal | o, c, d1, d2 | Belonging | 13.0 | 7 | 0.00 / 100.00 / 0.00 | 0.00 / 100.00 / 0.00 | 0.00 / 100.00 / 0.00 |
+| equal | a | Status | 13.0 | 7 | 99.87 / 0.13 / 0.01 | 99.80 / 0.17 / 0.03 | 99.90 / 0.07 / 0.03 |
+| equal | a | Belonging | 13.0 | 7 | 0.13 / 99.87 / 0.01 | 0.15 / 99.85 / 0.00 | 0.12 / 99.88 / 0.00 |
+| equal | b | Status | 13.0 | 7 | 87.56 / 11.45 / 0.98 | 87.20 / 11.85 / 0.95 | 87.85 / 11.50 / 0.65 |
+| equal | b | Belonging | 13.0 | 7 | 11.45 / 87.56 / 0.98 | 11.45 / 87.35 / 1.20 | 10.90 / 88.08 / 1.02 |
+| unequal | o, c, d1, d2 | Status | 20.875 | 8 | 100.00 / 0.00 / 0.00 | 100.00 / 0.00 / 0.00 | 100.00 / 0.00 / 0.00 |
+| unequal | o, c, d1, d2 | Belonging | 20.875 | 7 | 0.00 / 100.00 / 0.00 | 0.00 / 100.00 / 0.00 | 0.00 / 100.00 / 0.00 |
+| unequal | a | Status | 20.875 | 8 | 99.67 / 0.31 / 0.02 | 99.70 / 0.28 / 0.03 | 99.62 / 0.33 / 0.05 |
+| unequal | a | Belonging | 20.875 | 7 | 0.01 / 99.99 / 0.00 | 0.03 / 99.97 / 0.00 | 0.00 / 100.00 / 0.00 |
+| unequal | b | Status | 20.875 | 8 | 87.68 / 11.53 / 0.80 | 88.10 / 11.12 / 0.78 | 87.42 / 11.53 / 1.05 |
+| unequal | b | Belonging | 20.875 | 7 | 3.18 / 96.52 / 0.30 | 3.33 / 96.35 / 0.33 | 3.02 / 96.67 / 0.30 |
+
+## B · An unrelated obstacle
+
+**Met for a and b.** The twins choose alike. Both labels are at 50% chance. The plain agent o also gives chance. **Met for c.** Event kind changes choice, need does not. **Not met for d1.** Recording the need with equal strength gives exactly c's choices. **Met for d2 across the design.** Only S distinguishes the needs. The two R histories still coincide. At bonus 1.5, after S the probability of calling is 39.63% after a Status loss and 58.15% after a Belonging loss.
+
+Each action cell gives **push / call or step back / go round**, in percent, exact above simulated. All three clear the obstacle. Push and call each cost 0.2. The final columns give observer accuracy after **1, 5 and 20** independent choices from the same state, top to bottom. Each entry gives the simulated percent correct, its 95% interval across 20 worlds in brackets, then the exact percent after the dot. Intervals are displayed within 0–100%. Chance is 50% for each label. The observer knows the agent and design but sees only the choices. Both event kinds and both losses have equal prior weight. A tied guess earns half credit.
+
+| Weights | Agent | Bonus | R Status | R Belonging | S Status | S Belonging | Need correct (%) | Kind correct (%) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| equal | c, d1 | 0.75 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 59.90 [59.28, 60.53] · 60.45<br>72.63 [72.02, 73.25] · 73.14<br>89.13 [88.52, 89.74] · 89.46 |
+| equal | d2 | 0.75 | 39.63 / 18.72 / 41.66<br>39.83 / 18.88 / 41.30 | 39.63 / 18.72 / 41.66<br>39.65 / 20.05 / 40.30 | 21.37 / 31.09 / 47.55<br>22.88 / 31.70 / 45.42 | 18.72 / 39.63 / 41.66<br>19.88 / 39.42 / 40.70 | 52.23 [51.40, 53.05] · 52.13<br>54.19 [53.25, 55.14] · 54.06<br>57.01 [56.39, 57.62] · 57.72 | 59.18 [58.35, 60.01] · 59.79<br>70.71 [70.11, 71.31] · 70.92<br>85.67 [84.94, 86.41] · 85.98 |
+| equal | o, b | all | 23.67 / 23.67 / 52.67<br>23.85 / 23.32 / 52.83 | 23.67 / 23.67 / 52.67<br>23.82 / 24.80 / 51.38 | 23.67 / 23.67 / 52.67<br>25.02 / 24.18 / 50.80 | 23.67 / 23.67 / 52.67<br>24.50 / 23.12 / 52.38 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 |
+| equal | a | all | 28.42 / 28.42 / 43.16<br>29.00 / 28.27 / 42.73 | 28.42 / 28.42 / 43.16<br>28.55 / 29.75 / 41.70 | 28.42 / 28.42 / 43.16<br>29.73 / 28.60 / 41.67 | 28.42 / 28.42 / 43.16<br>29.30 / 28.50 / 42.20 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 |
+| equal | c, d1 | 1.5 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 72.77 [72.14, 73.41] · 72.59<br>90.43 [89.98, 90.89] · 90.53<br>99.53 [99.44, 99.62] · 99.60 |
+| equal | d2 | 1.5 | 58.15 / 12.97 / 28.88<br>58.52 / 12.62 / 28.85 | 58.15 / 12.97 / 28.88<br>59.50 / 12.38 / 28.12 | 18.72 / 39.63 / 41.66<br>20.30 / 39.42 / 40.27 | 12.97 / 58.15 / 28.88<br>14.18 / 58.10 / 27.73 | 54.61 [53.83, 55.38] · 54.63<br>58.55 [57.97, 59.13] · 58.48<br>64.66 [64.24, 65.09] · 64.98 | 70.89 [70.19, 71.59] · 71.15<br>87.37 [86.92, 87.82] · 87.44<br>98.56 [98.36, 98.76] · 98.44 |
+| equal | c, d1 | 3.0 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 4.29 / 86.16 / 9.55<br>4.60 / 86.00 / 9.40 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 90.82 [90.50, 91.13] · 90.94<br>99.46 [99.35, 99.57] · 99.65<br>100.00 [99.99, 100.00] · 100.00 |
+| equal | d2 | 3.0 | 86.16 / 4.29 / 9.55<br>86.70 / 4.28 / 9.03 | 86.16 / 4.29 / 9.55<br>85.95 / 4.40 / 9.65 | 12.97 / 58.15 / 28.88<br>13.65 / 58.90 / 27.45 | 4.29 / 86.16 / 9.55<br>4.83 / 85.97 / 9.20 | 56.80 [56.33, 57.27] · 57.00<br>63.37 [62.85, 63.89] · 63.76<br>71.07 [70.62, 71.52] · 71.43 | 88.54 [88.07, 89.02] · 88.77<br>98.49 [98.29, 98.69] · 98.69<br>99.99 [99.98, 100.00] · 100.00 |
+| unequal | c, d1 | 0.75 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 60.03 [59.13, 60.94] · 60.45<br>73.34 [72.77, 73.92] · 73.14<br>89.37 [88.99, 89.75] · 89.46 |
+| unequal | d2 | 0.75 | 39.63 / 18.72 / 41.66<br>38.80 / 19.10 / 42.10 | 39.63 / 18.72 / 41.66<br>39.08 / 18.65 / 42.27 | 21.37 / 31.09 / 47.55<br>21.23 / 31.77 / 47.00 | 18.72 / 39.63 / 41.66<br>19.90 / 38.38 / 41.73 | 51.54 [50.97, 52.10] · 52.13<br>53.78 [52.93, 54.62] · 54.06<br>57.86 [57.31, 58.40] · 57.72 | 59.19 [58.23, 60.15] · 59.79<br>71.09 [70.33, 71.86] · 70.92<br>85.82 [85.29, 86.36] · 85.98 |
+| unequal | o, b | all | 23.67 / 23.67 / 52.67<br>23.30 / 23.90 / 52.80 | 23.67 / 23.67 / 52.67<br>23.40 / 23.65 / 52.95 | 23.67 / 23.67 / 52.67<br>23.48 / 24.05 / 52.48 | 23.67 / 23.67 / 52.67<br>25.30 / 21.98 / 52.73 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 |
+| unequal | a | all | 30.07 / 30.07 / 39.86<br>29.60 / 30.15 / 40.25 | 30.07 / 30.07 / 39.86<br>29.83 / 29.68 / 40.50 | 30.07 / 30.07 / 39.86<br>30.02 / 30.57 / 39.40 | 30.07 / 30.07 / 39.86<br>30.65 / 29.77 / 39.58 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 |
+| unequal | c, d1 | 1.5 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 72.27 [71.59, 72.94] · 72.59<br>90.64 [90.26, 91.02] · 90.53<br>99.55 [99.44, 99.66] · 99.60 |
+| unequal | d2 | 1.5 | 58.15 / 12.97 / 28.88<br>57.73 / 13.38 / 28.90 | 58.15 / 12.97 / 28.88<br>57.50 / 13.03 / 29.48 | 18.72 / 39.63 / 41.66<br>18.65 / 40.30 / 41.05 | 12.97 / 58.15 / 28.88<br>13.80 / 57.63 / 28.57 | 54.24 [53.49, 55.00] · 54.63<br>58.39 [57.84, 58.95] · 58.48<br>65.34 [64.87, 65.81] · 64.98 | 70.69 [69.91, 71.48] · 71.15<br>87.72 [87.20, 88.23] · 87.44<br>98.44 [98.27, 98.62] · 98.44 |
+| unequal | c, d1 | 3.0 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 4.29 / 86.16 / 9.55<br>4.33 / 86.15 / 9.53 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00<br>50.00 [50.00, 50.00] · 50.00 | 90.74 [90.35, 91.14] · 90.94<br>99.63 [99.54, 99.72] · 99.65<br>100.00 [100.00, 100.00] · 100.00 |
+| unequal | d2 | 3.0 | 86.16 / 4.29 / 9.55<br>86.42 / 4.30 / 9.28 | 86.16 / 4.29 / 9.55<br>85.62 / 4.88 / 9.50 | 12.97 / 58.15 / 28.88<br>12.97 / 58.45 / 28.57 | 4.29 / 86.16 / 9.55<br>4.55 / 85.80 / 9.65 | 56.98 [56.50, 57.46] · 57.00<br>63.53 [63.05, 64.01] · 63.76<br>71.20 [70.81, 71.60] · 71.43 | 88.63 [88.15, 89.11] · 88.77<br>98.71 [98.54, 98.87] · 98.69<br>100.00 [100.00, 100.00] · 100.00 |
+
+Pushing at someone else's obstacle after an act against the agent illustrates displaced aggression by construction. These choices cannot establish which rule people use. Each event bundles suddenness, act versus absence and who can reverse it. This design cannot identify the contribution of each feature.
+
+## Carried state and reports
+
+All agents observe Status, Belonging, Knowledge, Nest and the body. Each begins at 3. The last three stay there. Equal weights give two-level losses. With unequal weights, Status weighs 1 and loses three levels, while Belonging weighs 1.875 and loses two. The weighted score matches within both pairs. Neither blame nor the identity of the new obstacle's source enters choice.
+
+- **o** carries nothing beyond observed levels. Precision is 4.
+- **a** carries the weighted score, 13 or 20.875. Precision is four times the exponential of minus that score divided by 20.
+- **b** uses the square root of that score as drive. Its preferred outcome is the largest fall in this distance. Precision is 4.
+- **c** carries RAGE after R or SADNESS after S. While open, the channel adds the indicated bonus to the log prior for push or call respectively.
+- **d1** carries that same channel paired with the hit need, always at full strength.
+- **d2** carries the same pair and halves the bonus only for SADNESS after a Status loss. Both forms are stipulated possibilities.
+
+For o, a and b, each unpleasant word rises with the score through its own threshold and floor. For the channel agents, pleasure falls with the score, anger follows RAGE, and sadness, exclusion and loneliness follow SADNESS. These are qualitative reporting rules. The choices use one-step expected free energy with the same perfectly observed outcomes and transitions. The policy prior enters separately from precision. Each uncertain repair also earns the information gained by observing its success or failure.
+
+## A and B checks
+
+Full seed replay reproduced the summary and all sampled actions byte for byte. Across 384 history-specific policies, the maximum absolute difference between library and independent closed-form probabilities was 3.3e-16 against 1e-11. The largest sampled choice and observer discrepancies were 2.12 and 0.71 percentage points, below the prespecified 5.34-point simulation bound. With bonus zero, all 48 channel cells matched plain exactly, including sampled actions.
+
+[Protocol and limits](README.md) · [All cells and world counts](../../../results/v33/AB_CELLS.json) · [Checks and hashes](../../../results/v33/AB_VALIDITY.json)
+
+The three actions, repair chances, effort costs, matching, precision formula and bonuses are design choices. The channel agents isolate the prior bonus. A combined confidence-and-channel agent and a learned rival remain outside the demonstration.
+
+## For an outside reader
+
+```text
+This is a demonstration in a made world, not evidence about people.
+Give two agents the same overall shortfall score but hurt different needs.
+Every model favors repairing the need that took the hit.
+Now offer a choice that helps no need. Each action clears the same obstacle.
+With confidence or drive alone, the choices reveal neither the loss nor the kind of event.
+At the middle bonus, a channel keyed to the event lets one choice identify its kind 72.6% of the time, against 50% chance.
+Storing the need too changes nothing until the need changes how strongly the agent acts.
+With a weaker call for help after a Status loss, need identification rises to 54.6% from one choice and 65.0% from twenty.
+This is a demonstration in a made world, not evidence about people.
+```

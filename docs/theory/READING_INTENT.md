@@ -1,5 +1,7 @@
 # Reading intent: every claim this simulation has tested, under its umbrella hypotheses
 
+**G-V33-AB-1 · constructed mechanism.** Which of two equally badly off agents will choose differently? All six rules favor repairing the hit need. At an unrelated obstacle, the event-only rule and the equal-strength need-keyed rule give identical choices. At bonus 1.5 the observer identifies the event kind from one choice with 72.6% accuracy. When the call bonus is halved after a Status loss, the observer identifies the need with 54.6% accuracy from one choice and 65.0% from twenty, against 50% chance. These differences are stipulated in a miniature. [Tables](../versions/v33-two-agents/THEORY_RETURN.md).
+
 **G-V32-XA-1 · descriptive method.** Can a diary rating floor break recovery that passed the supplied model’s benchmark? Twelve comparisons crossed below 0.70. The largest loss was in usual-level recovery with pooled slopes at 14 days, no shared noise and a two-thirds floor. Mean rank correlation fell from 0.871 to 0.215. [Report](../versions/v32-the-wrong-model/THEORY_RETURN.md).
 
 **G-V32-XB-1 · descriptive method.** Does the fitted dial distinguish event exposure from reaction strength? At 30 occasions both readers tracked true reaction across maker types (0.80–0.81), with a negative pooled association with exposure (−0.52 to −0.51). Within-type exposure correlations were 0.015 to 0.098. The mixture changes the interpretation. [Report](../versions/v32-the-wrong-model/THEORY_RETURN.md).

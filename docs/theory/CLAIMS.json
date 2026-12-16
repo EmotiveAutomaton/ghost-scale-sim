@@ -318512,9 +318512,30 @@
       "correction_class": null,
       "supersedes": null,
       "superseded_by": null
+    },
+    {
+      "id": "G-V33-AB-1",
+      "claim_kind": "mechanism",
+      "allowed_wording": "Which of two equally badly off agents will choose differently? All six rules favor repairing the hit need. At an unrelated obstacle, the event-only rule and the equal-strength need-keyed rule give identical choices. At bonus 1.5 the observer identifies the event kind from one choice with 72.6% accuracy. When the call bonus is halved after a Status loss, the observer identifies the need with 54.6% accuracy from one choice and 65.0% from twenty, against 50% chance. These differences are stipulated in a miniature.",
+      "architecture": "miniature, architecture untested",
+      "assumed_choice_model": "One-step expected free energy with a policy prior, observed needs and explicit effort costs",
+      "reader": "Exact equal-prior observer of choices alone",
+      "control_status": "Known answers, zero bonus, full replay and independent reconstruction passed",
+      "source_file": "docs/exchange/2026-12-16-ghost-v33-ab.md",
+      "source_line": 5,
+      "source_sha256": "a562d54723d8e6aee530112b26fa5d606dc0affe3749b81e03cb7597855cb05f",
+      "estimate": {
+        "bonus": 1.5,
+        "kind_one": 0.7259,
+        "need_one_d2": 0.5463,
+        "need_twenty_d2": 0.6498
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-11-29T19:05:41.116699+00:00"
+  "updated": "2026-12-16T10:47:04.518371+00:00"
 }

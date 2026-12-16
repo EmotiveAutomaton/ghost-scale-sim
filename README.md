@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+V33 tests how matched losses affect repair and a later unrelated choice in a made world. [Two agents equally badly off](docs/versions/v33-two-agents/THEORY_RETURN.md).
+
 V32 tested two unchanged readers on simulated diaries. All three families completed full replay and independent reconstruction. [Wrong-model recovery and the value of asking](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).
 
 [Results and raw evidence](docs/RESULTS_AND_RAW_DATA.md): readable reports and numerical results remain in this repository. The [raw archive catalog](raw/README.md) uses git-annex to retrieve large evidence from external storage within the same project.

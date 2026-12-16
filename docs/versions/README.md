@@ -1,5 +1,7 @@
 # Version index
 
+V33 is the current packet. [Two agents](v33-two-agents/PACKET.md) · [Theory return and checks](v33-two-agents/THEORY_RETURN.md).
+
 V32 is complete. [Three-family theory return](v32-the-wrong-model/THEORY_RETURN.md), [protocol and observation rule](v32-the-wrong-model/README.md), and [verification](../../results/v32/FINAL_VALIDITY.json).
 
 V31: [four settings and calibration](v31-four-settings/README.md), implementation in progress. V30 is [closed for theory review](v30-the-readers-side/FINAL_REPORT.md); V29 is closed.

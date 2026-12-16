@@ -18,6 +18,18 @@ authorship and contribution records retain their original attribution.
 - Use `.venv/Scripts/python.exe` explicitly. Never synchronize that environment while
   a scientific run is using it. Verification goes in an isolated checkout.
 
+## V33 · Two agents, December 16
+
+The current packet is `docs/versions/v33-two-agents/PACKET.md`. The curator
+commissioned one sitting with a six-CPU-hour ceiling, two hours for A–C and
+four for D. File and commit A and B together after identical seed replay,
+independent closed-form reconstruction and the zero-bonus control pass, then
+build C. D requires Sounding Line's public W11-AQ2-bind report and the unchanged
+Round 44 pairs operator. Keep D at zero hours until the report lands.
+Open the return with “This is a demonstration in a made world, not evidence
+about people.” V32 closed with all 52 cells verified. Earlier campaign
+instructions below are historical.
+
 ## V31 opening and V30 closure, November 15
 
 The owner commissioned `docs/versions/v31-four-settings/PACKET.md`. Read its
