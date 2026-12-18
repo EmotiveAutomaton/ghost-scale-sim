@@ -1,0 +1,57 @@
+"""Release checks for the one-number-at-a-time sweep."""
+from hashlib import sha256
+import json
+
+import pytest
+
+from ghostscale.validation.soundingline.v34.sweep.plan import (
+    FACTORS, LIMIT, LINES, NOTICE, ORDER, VERSION, inventory, values)
+from runners.report_v34_sweep import family_text, load, summary
+from runners.run_v34_sweep import OUT
+
+
+def test_inventory():
+    assert sum(r[-1] for r in inventory()) < LIMIT
+    assert " ".join(LINES.values()).split() == "E1 E2 F1 G1 G2 H1 H2 H3 I1 I2".split()
+    assert sha256((VERSION / "SWEEP_ADDENDUM.md").read_bytes()).hexdigest() == (
+        "3346cd1006a310e41f38242f5395bbc3144970b4e543d1cef113473d1dcd0fdf")
+
+
+@pytest.mark.parametrize("f", [f for f in ORDER if (OUT / f"{f}_VALIDITY.json").exists()])
+def test_family(f):
+    data, v = load(f)
+    assert v["verified"] and v["full_replay"] and len(v["cpu"]) == 2
+    assert v["charge"] == sum(v["cpu"])+v["allowance"]+v["retry_charge"]
+    assert v["trace"] != sha256().hexdigest() and v["seeds"]
+    assert all(len(ids) == len(set(ids)) == 20 for ids in v["seeds"].values())
+    assert all(v["errors"]["published_"+k] < 1e-11 for k in data["registered"])
+    report = (VERSION / f"SWEEP_{f}.md").read_text(encoding="utf-8")
+    assert report.startswith(NOTICE) and report == family_text(f, data, v)
+    assert report.count("**turn**") == sum(len(x["turns"]) for x in summary(data).values())
+    seen = {}
+    for r in data["cells"]:
+        spec = FACTORS[f][r["name"]]
+        low = r["direction"] == "lower"
+        w = spec["value"]
+        target = w/2 if low else (1-(1-w)/2 if spec["kind"] == "share" else 2*w)
+        if spec["kind"] == "count":
+            target = max(1, int(target+.5))
+        assert r["value"] == pytest.approx(target)
+        for line, z in r["lines"].items():
+            if r["value"] == w:
+                assert z == data["anchor"][line]
+            key = line, r["name"], r["value"]
+            assert seen.setdefault(key, z) == z
+            assert z["met"] == decide(line, z, dict(values(f), **{r["name"]: r["value"]}))
+
+
+def decide(line, z, x):
+    if line[0] == "E":
+        assert len(z["estimates"]) == (36 if line == "E1" else 12)
+        def holds(r):
+            if line == "E2":
+                return r["lean"]["mean"] > 0
+            lean = r["lean"]["exact"]
+            return lean > 0 if r["agent"] in ("c", "e") else abs(lean) < 1e-11
+        return all(holds(r) for r in z["estimates"])
+    raise ValueError(line)
