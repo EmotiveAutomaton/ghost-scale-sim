@@ -28,3 +28,20 @@ def test_e_empty_and_paid_histories():
             if z["agent"] == "f2":
                 assert z["half_ci"][1] < 0
     assert len(data["nearest"]) == 6
+
+
+def test_f_pairwise_and_confusion():
+    data, _ = load("F")
+    assert len(data["rows"]) == 12
+    for point in data["rows"]:
+        m = point["confusion"]["mean"]
+        assert all(sum(v) == pytest.approx(1) for v in m)
+        assert sum(m[i][i] for i in range(6))/6 == pytest.approx(point["accuracy"]["mean"])
+        i, j = max(combinations(range(6), 2), key=lambda z: m[z[0]][z[1]]+m[z[1]][z[0]])
+        assert point["confused"] == [data["agents"][i], data["agents"][j]]
+    for bonus, pairs in data["crossings"].items():
+        assert len(pairs) == 15
+        for key, crossing in pairs.items():
+            hits = [r["n"] for r in data["rows"] if r["bonus"] == float(bonus)
+                    and r["binary"][key]["mean"] >= .8]
+            assert crossing == min(hits, default=None)

@@ -74,6 +74,50 @@ def section_e(data):
         "family cannot say which account holds of people."]
 
 
+def section_f(data):
+    rules = data["agents"]
+    first = json.loads((OUT / "F_FIRST.json").read_bytes())
+    rows, matrices, details = [], [], []
+    for r in data["rows"]:
+        b, n = r["bonus"], r["n"]
+        rows.append([b, n, pair(r["accuracy"]), exact(r["accuracy"]), " and ".join(r["confused"])])
+        arr = r["confusion"]
+        for i, a in enumerate(rules):
+            values = [{k: v[i][j] for k, v in arr.items()} for j in range(6)]
+            matrices.append([b, n, a, *[pair(z)+(" · "+exact(z) if n == 1 else "") for z in values]])
+        for key, v in r["binary"].items():
+            ref = fmt(first[str(b)][key]) if n == 1 else exact(v)
+            details.append([b, n, key, pair(v), ref])
+    return ["How many choices identify the rule? At bonus 1.5 the two-way observer first reached 80% "
+            "for plain versus confidence at 80 choices, compared with 20 for plain versus the event-only "
+            "channel. Even 80 choices did not separate the two channel rules at that threshold. "
+            "F1 compares the first two crossings.",
+            "The observer knows the kind of each fresh event, each rule and its starting table after 20 "
+            "upbringing episodes. It averages over the hidden need, then updates both learning candidates "
+            "on the observed acts. The six priors are equal and ties split credit. Chance is one in six.",
+            "Correct identification among six rules, in percent with standard deviations across 20 worlds "
+            "of 200 people per true rule. The most confused pair has the largest sum of opposite errors. "
+            "The one-choice exact result averages all kinds and acts conditional on starting tables.",
+            grid(["Bonus", "Choices", "Correct (%)", "Exact (%)", "Most confused"], rows),
+            "First tested choice count at 80% correct or better when restricted to the two named rules. "
+            "None means the pair did not reach that mark on the grid.",
+            grid(["Pair", *data["crossings"].keys()],
+                 [[key, *[bank[key] or "none" for bank in data["crossings"].values()]]
+                  for key in sorted(data["crossings"]["1.5"])]),
+            "Each row is the true rule. Each column gives the percentage named as that rule. Parentheses "
+            "give world standard deviations. At one choice the number after the dot is exact conditional "
+            "on the starting tables.",
+            grid(["Bonus", "Choices", "True", *rules], matrices),
+            "Two-way accuracy in percent. At one choice the [independent reconstruction](../../../results/v34/F_FIRST.json) "
+            "integrates over all possible acts and event kinds given the initial tables, including both learners. "
+            "For fixed policies at longer lengths the exact column sums the larger of the two "
+            "joint likelihoods over action counts conditional on the number of R cues. History-dependent "
+            "sequences use the exact sequential posterior and sampled accuracy.",
+            grid(["Bonus", "Choices", "Pair", "Correct (%)", "Exact (%)"], details),
+            "The observer knows each agent’s rule exactly. A person’s rule is not known, so these counts "
+            "are floors for a study of people."]
+
+
 def file(letter):
     data, v = load(letter)
     registrations = " · ".join(f"**{k} {'met' if value else 'not met'}**"
