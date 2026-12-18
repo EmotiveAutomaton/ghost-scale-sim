@@ -34,10 +34,14 @@ about people.”
 ## V33 · Two agents, December 18
 
 The current V33 packet is `docs/versions/v33-two-agents/PACKET.md`.
-A–C closed within their original two-hour allocation. The December 16
-addendum replaces D and gives it 24 CPU-hours after V34. The original
-four-hour reservation is released. Keep the first three diary cells
-separate from the full return.
+`docs/versions/v33-two-agents/ADDENDUM_D.md` replaces family D in full.
+A–C are closed under their original two-hour allocation. Sounding Line's
+public W11-AQ2-bind has landed. Release the original four-hour reservation.
+D has its own 24 CPU-hour ceiling and uses
+the unchanged public fits and Round 44 pairs operator. Run independent
+diaries side by side on every free core. Check and commit D0 and D2 at .20
+and .30 together first, then follow the addendum's order. Keep the
+qualification that D was designed after the real row was read.
 V32 closed with all 52 cells verified. Earlier campaign instructions below
 are historical.
 

@@ -1,7 +1,6 @@
 {
   "version": "V33",
   "commission": "2026-12-16",
-  "ceiling_cpu_seconds": 21600,
   "ABC": {
     "limit_cpu_seconds": 7200,
     "charged_cpu_seconds": 17.296875,
@@ -17,16 +16,33 @@
     }
   },
   "D": {
-    "state": "waiting_for_public_binding",
-    "charged_cpu_seconds": 0,
-    "limit_cpu_seconds": 14400,
-    "required_report": "W11-AQ2-bind",
-    "required_operator": "Round 44 ops/op_pairs.py",
-    "checked_utc": "2026-12-16T10:53:25.5834512+00:00",
-    "public_main": "d8032f6df7723a27ade266b22da615da0a925d40",
-    "docs_tree": "6c855d6e5883b36ed2e742e31a3973397917e0cd",
-    "docs_listing_complete": true,
-    "week11_exchange_paths": 852,
-    "binding_paths": []
-  }
+    "state": "first_checkpoint_verified",
+    "limit_cpu_seconds": 86400,
+    "addendum": "docs/versions/v33-two-agents/ADDENDUM_D.md",
+    "public_revision": "ad42ea2fbf05be3b1909fad853aa72dcbeb629fa",
+    "public_binding_sha256": "411232e1114b9f99e652fdd81bf3c140f1232e8f0d2183b7dc3f5c108b5a6797",
+    "operator_sha256": "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c",
+    "pre_addendum_check": {
+      "state": "waiting_for_public_binding",
+      "charged_cpu_seconds": 0,
+      "limit_cpu_seconds": 14400,
+      "required_report": "W11-AQ2-bind",
+      "required_operator": "Round 44 ops/op_pairs.py",
+      "checked_utc": "2026-12-16T10:53:25.5834512+00:00",
+      "public_main": "d8032f6df7723a27ade266b22da615da0a925d40",
+      "docs_tree": "6c855d6e5883b36ed2e742e31a3973397917e0cd",
+      "docs_listing_complete": true,
+      "week11_exchange_paths": 852,
+      "binding_paths": []
+    },
+    "charged_cpu_seconds": 13202.84375,
+    "first_summary_sha256": "34c2d516e171abe5502019bfbf212173c3a0abba4b2250c742791f2c6ec66cbd",
+    "first_diaries": 60,
+    "first_report_sha256": "da471d6d28a83ba0d605bcb7e00c86ee8a3c0668d6a2a472b0a955712b703edb",
+    "first_receipt_sha256": "7b28a9d071e50a9a5f6f2673fafef4e8625a7b1bc5ff56446ed20f5c06b8a99e"
+  },
+  "original_ceiling_cpu_seconds": 21600,
+  "ceiling_cpu_seconds": 93600,
+  "report_sha256": "4b9fea5a715bdd68a13a0123318d29968c835b2848e6c1f20ae9ca70f4058020",
+  "charged_cpu_seconds": 13220.140625
 }

@@ -3,11 +3,12 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
+from runners.report_v33_d import OPEN as LIMIT, render
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT/"docs/versions/v33-two-agents"
 RESULTS = ROOT/"results/v33"
-LIMIT = "This is a demonstration in a made world, not evidence about people."
 
 
 def load(stage):
@@ -159,10 +160,16 @@ Full seed replay reproduced both windfalls byte for byte. The independent calcul
 
 [Paired windfall cells](../../../results/v33/C_CELLS.json) · [Checks and hashes](../../../results/v33/C_VALIDITY.json)
 
-## D · Diary calibration
-
-Awaiting the public W11-AQ2-bind report. No diary was generated or scored. All four CPU-hours remain reserved for D.
 """
+
+
+def report_d():
+    if (RESULTS/"D_VALIDITY.json").exists():
+        return render()
+    if (RESULTS/"D_FIRST_VALIDITY.json").exists():
+        return render(first=True)
+    return ("## D · Diary calibration\n\nThe [replacement design](ADDENDUM_D.md) follows the public "
+            "W11-AQ2-bind report. Calibration is in progress.\n")
 
 
 def outside():
@@ -185,4 +192,5 @@ The bias to push or call survives a gain elsewhere and ends when the original lo
 
 
 if __name__ == "__main__":
-    (DOC/"THEORY_RETURN.md").write_text(report_ab()+"\n"+report_c()+"\n"+outside(), encoding="utf-8", newline="\n")
+    (DOC/"THEORY_RETURN.md").write_text(report_ab()+"\n"+report_c().rstrip()+"\n\n"+report_d()+"\n"+outside(),
+                                       encoding="utf-8", newline="\n")
