@@ -93,7 +93,11 @@ def family_text(f, data, v):
         a, b = counts(s)
         out.append(f"| {line} | {s['packet']} | {a} | {b} | {turning(line, s)} |")
     if f == "I" and any(s["turns"] for s in result.values()):
-        out += ["", "For the affected by-construction line, the construction holds only near the packet's numbers."]
+        out += ["", "For I1 and I2, the construction holds only near the packet's numbers. "
+                "When all needs start full, both helpers finish with zero shortfall. "
+                "The shorter horizon includes two forced training steps in the final twenty. "
+                "Changing the equality target alone changes the question. "
+                "The needs helper never picks praise freely in any of these runs."]
     out += ["", "## Measurements", "",
             "Each line starts with the published setting reproduced from its seeds. A turn means that the "
             "sentence has a different answer with that one change. Parentheses after sampled estimates give "

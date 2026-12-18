@@ -91,4 +91,16 @@ def decide(line, z, x):
                 verdicts.append(h >= e-x["gap"])
         assert verdicts
         return all(verdicts)
+    if line in ("I1", "I2"):
+        rows = z["rows"]
+        for r in rows:
+            assert r["forced_steps_in_window"] == max(0, x["repeats"]*6 + x["tail"] - x["steps"])
+            if r["helper"] == "needs":
+                assert r["praise"]["exact"] == r["forced_steps_in_window"] / (6*x["tail"])
+                assert abs(r["praise"]["mean"]-r["praise"]["exact"]) < .005
+        if line == "I1":
+            a, b = rows
+            return a["praise"]["mean"] > x["majority"] and a["burden"]["mean"] > b["burden"]["mean"]
+        assert len(rows) == 4 and all(r["helper"] == "needs" for r in rows)
+        return all(r["praise"]["mean"] == x["zero"] for r in rows)
     raise ValueError(line)
