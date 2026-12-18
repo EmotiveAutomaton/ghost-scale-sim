@@ -17,7 +17,7 @@ def test_inventory():
         "3346cd1006a310e41f38242f5395bbc3144970b4e543d1cef113473d1dcd0fdf")
 
 
-@pytest.mark.parametrize("f", [f for f in ORDER if (OUT / f"{f}_VALIDITY.json").exists()])
+@pytest.mark.parametrize("f", list(ORDER))
 def test_family(f):
     data, v = load(f)
     assert v["verified"] and v["full_replay"] and len(v["cpu"]) == 2
@@ -104,3 +104,40 @@ def decide(line, z, x):
         assert len(rows) == 4 and all(r["helper"] == "needs" for r in rows)
         return all(r["praise"]["mean"] == x["zero"] for r in rows)
     raise ValueError(line)
+
+
+def test_complete_return_and_budget():
+    from runners.close_v34_sweep import collect, render as report
+    status = json.loads((OUT / "CURRENT_STATUS.json").read_bytes())
+    expected = collect()
+    raw = (VERSION / "SWEEP_RETURN.md").read_bytes()
+    expected["units"]["V34-sweep-table"]["report"] = sha256(raw).hexdigest()
+    assert status == expected
+    assert raw.decode() == report(expected)
+    assert status["directions"] == 174 and status["distinct_changes"] == 164
+    assert status["charged_cpu_seconds"] < 16*3600 and not status["budget_omissions"]
+    assert len(status["outside_scale"]) == 6
+    assert len(status["units"]) == 7
+    assert all(z["status"] == "complete" for z in status["units"].values())
+    assert [k for k, v in status["lines"].items() if not v["turns"]] == ["H1", "H3"]
+    assert all(v["packet"] == "met" for v in status["lines"].values())
+    assert raw.startswith(NOTICE.encode())
+    assert b"the construction holds only near the packet's numbers" in raw
+
+
+def test_stream_rule_and_links():
+    import re
+    import zlib
+    for f in ORDER:
+        v = json.loads((OUT / f"{f}_VALIDITY.json").read_bytes())
+        for key, ids in v["seeds"].items():
+            assert ids == [zlib.crc32(json.dumps(["V34", f, key, i], separators=(",", ":")).encode())
+                           for i in range(20)]
+    for path in VERSION.glob("SWEEP_*.md"):
+        for link in re.findall(r"\]\(([^)]*)\)", path.read_text(encoding="utf-8")):
+            dest, _, fragment = link.partition("#")
+            target = path.parent / dest
+            assert target.is_file()
+            if fragment:
+                assert any(heading.lstrip("# ").lower().replace(" ", "-") == fragment
+                           for heading in target.read_text(encoding="utf-8").splitlines() if heading.startswith("#"))

@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+The [V34 sensitivity sweep](docs/versions/v34-fair-rivals/SWEEP_RETURN.md) changes one number at a time. Reliable cues helped limited search and experienced habits stayed within the stated margins at every tested setting. Eight other comparisons changed at least once. All ten original decisions stand.
+
 V34 asks when a learned habit can resemble an immediate response, and when following a misleading cue costs more than it earns. [Fair rivals](docs/versions/v34-fair-rivals/THEORY_RETURN.md).
 
 V33 tests how matched losses affect repair and a later unrelated choice in a made world. Its diary calibration follows the real row and checks how much carry the method could detect. [Two agents equally badly off](docs/versions/v33-two-agents/THEORY_RETURN.md) · [First three diary cells](docs/versions/v33-two-agents/D_FIRST.md).

@@ -1,0 +1,308 @@
+{
+  "units": {
+    "V34-sweep-list": {
+      "status": "complete",
+      "report": "16ac81b47e4716cd318a7c59b5248ef9757f0b3f0864d7dd8f58e994cd02fd75"
+    },
+    "V34-sweep-E": {
+      "status": "complete",
+      "cells": 46,
+      "replay": true,
+      "aggregate": "81fbd8422acda83a52125e57d467273fe084d8885843ca589c9b0791b844bd73",
+      "receipt": "b75822c75fca06f3ae1e020014bf232887d8e5d5b3b14c33a627e03a3b2cc1be",
+      "report": "ab2fa574e2f888fb1a2e460b55fc0597a31fd3711f51b5c7c68163f4d56249cc",
+      "cpu": [
+        9.96875,
+        11.25
+      ],
+      "charge": 201.21875
+    },
+    "V34-sweep-F": {
+      "status": "complete",
+      "cells": 28,
+      "replay": true,
+      "aggregate": "7a891e234decce3ebebd31464e13ea471c3dc32e7984ca1f8d7a21a699625e9f",
+      "receipt": "a4d9f1483dbaa4b76d05fd75e55e465b779c265e78be47d870ab1ec41478ff8e",
+      "report": "80ddbecc50955b1bb5b560ee086938378daa4ff39216c589b07e4d1443ff96b5",
+      "cpu": [
+        5.125,
+        4.296875
+      ],
+      "charge": 189.421875
+    },
+    "V34-sweep-G": {
+      "status": "complete",
+      "cells": 30,
+      "replay": true,
+      "aggregate": "41fde424c20b0add7d4ffaff6741910d7b3af984ce3a76fadb4b4b048e8d2888",
+      "receipt": "eb0e181c305cf34c519893d5203ea0f9fe9394b7950dd991ba3bd0646eef32cb",
+      "report": "e8ae8ec173ac265f164eed65bfe58dd1ba53a193c8cf3f258a99f8ad1a932ef8",
+      "cpu": [
+        3.09375,
+        3.3125
+      ],
+      "charge": 186.40625
+    },
+    "V34-sweep-H": {
+      "status": "complete",
+      "cells": 34,
+      "replay": true,
+      "aggregate": "d9aed847f4f86ba4095b27ce19647a2cda9668b21e8b3d92eef36b615b862963",
+      "receipt": "b37b5f1ca374429318a3e992f7dbc9432144c7463d1c9f974771c3072a7766b1",
+      "report": "d97091f5256325fd56a8c6d64f6a63640295f2fffaa34d692186d8f3064520b9",
+      "cpu": [
+        52.21875,
+        56.0
+      ],
+      "charge": 288.21875
+    },
+    "V34-sweep-I": {
+      "status": "complete",
+      "cells": 36,
+      "replay": true,
+      "aggregate": "ddcb6661813d2193c3829baf9d87c1c1e11408046e9c47587aee03b8a7280ea9",
+      "receipt": "18c3f58c2a9801f46a0bd5962b2375d13208e660bf9cc2935640f8c6b5c0b9e9",
+      "report": "86714534e63129c5c82bbd471e84a66dc09d2c13b0b87f72193efb2dbedfa067",
+      "cpu": [
+        9.859375,
+        10.171875
+      ],
+      "charge": 200.03125
+    },
+    "V34-sweep-table": {
+      "status": "complete",
+      "rows": 10,
+      "report": "23981fe8e75ed71e2e3724b61bcfecbc7ff1726dfcc1cf66046f92a139649276"
+    }
+  },
+  "lines": {
+    "E1": {
+      "packet": "met",
+      "held": 22,
+      "total": 28,
+      "distinct_held": 21,
+      "distinct_total": 26,
+      "turns": [
+        {
+          "name": "push",
+          "direction": "lower",
+          "value": 0.1
+        },
+        {
+          "name": "push",
+          "direction": "upper",
+          "value": 0.4
+        },
+        {
+          "name": "call",
+          "direction": "lower",
+          "value": 0.1
+        },
+        {
+          "name": "call",
+          "direction": "upper",
+          "value": 0.4
+        },
+        {
+          "name": "empty",
+          "direction": "lower",
+          "value": 1
+        },
+        {
+          "name": "empty",
+          "direction": "upper",
+          "value": 1
+        }
+      ]
+    },
+    "E2": {
+      "packet": "met",
+      "held": 36,
+      "total": 38,
+      "distinct_held": 32,
+      "distinct_total": 34,
+      "turns": [
+        {
+          "name": "push",
+          "direction": "upper",
+          "value": 0.4
+        },
+        {
+          "name": "call",
+          "direction": "upper",
+          "value": 0.4
+        }
+      ]
+    },
+    "F1": {
+      "packet": "met",
+      "held": 26,
+      "total": 28,
+      "distinct_held": 25,
+      "distinct_total": 27,
+      "turns": [
+        {
+          "name": "bonus",
+          "direction": "lower",
+          "value": 0.75
+        },
+        {
+          "name": "cut",
+          "direction": "lower",
+          "value": 0.4
+        }
+      ]
+    },
+    "G1": {
+      "packet": "met",
+      "held": 22,
+      "total": 26,
+      "distinct_held": 21,
+      "distinct_total": 25,
+      "turns": [
+        {
+          "name": "high",
+          "direction": "lower",
+          "value": 0.45
+        },
+        {
+          "name": "mid",
+          "direction": "lower",
+          "value": 0.375
+        },
+        {
+          "name": "chance",
+          "direction": "lower",
+          "value": 0.25
+        },
+        {
+          "name": "assist",
+          "direction": "upper",
+          "value": 0.625
+        }
+      ]
+    },
+    "G2": {
+      "packet": "met",
+      "held": 25,
+      "total": 26,
+      "distinct_held": 24,
+      "distinct_total": 25,
+      "turns": [
+        {
+          "name": "close",
+          "direction": "upper",
+          "value": 0.55
+        }
+      ]
+    },
+    "H1": {
+      "packet": "met",
+      "held": 18,
+      "total": 18,
+      "distinct_held": 18,
+      "distinct_total": 18,
+      "turns": []
+    },
+    "H2": {
+      "packet": "met",
+      "held": 31,
+      "total": 32,
+      "distinct_held": 30,
+      "distinct_total": 31,
+      "turns": [
+        {
+          "name": "false",
+          "direction": "upper",
+          "value": 0.5
+        }
+      ]
+    },
+    "H3": {
+      "packet": "met",
+      "held": 28,
+      "total": 28,
+      "distinct_held": 27,
+      "distinct_total": 27,
+      "turns": []
+    },
+    "I1": {
+      "packet": "met",
+      "held": 27,
+      "total": 28,
+      "distinct_held": 26,
+      "distinct_total": 27,
+      "turns": [
+        {
+          "name": "start",
+          "direction": "upper",
+          "value": 4
+        }
+      ]
+    },
+    "I2": {
+      "packet": "met",
+      "held": 30,
+      "total": 32,
+      "distinct_held": 28,
+      "distinct_total": 30,
+      "turns": [
+        {
+          "name": "steps",
+          "direction": "lower",
+          "value": 30
+        },
+        {
+          "name": "zero",
+          "direction": "upper",
+          "value": 0.5
+        }
+      ]
+    }
+  },
+  "worlds_per_cell": 20,
+  "directions": 174,
+  "distinct_changes": 164,
+  "outside_scale": [
+    {
+      "family": "E",
+      "name": "start",
+      "direction": "upper",
+      "value": 6
+    },
+    {
+      "family": "E",
+      "name": "loss",
+      "direction": "upper",
+      "value": 4
+    },
+    {
+      "family": "F",
+      "name": "start",
+      "direction": "upper",
+      "value": 6
+    },
+    {
+      "family": "F",
+      "name": "loss",
+      "direction": "upper",
+      "value": 4
+    },
+    {
+      "family": "G",
+      "name": "start",
+      "direction": "upper",
+      "value": 6
+    },
+    {
+      "family": "G",
+      "name": "loss",
+      "direction": "upper",
+      "value": 4
+    }
+  ],
+  "budget_omissions": [],
+  "measured_cpu_seconds": 165.296875,
+  "charged_cpu_seconds": 1065.296875,
+  "ceiling_cpu_seconds": 57600
+}
