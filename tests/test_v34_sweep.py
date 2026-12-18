@@ -54,4 +54,11 @@ def decide(line, z, x):
             lean = r["lean"]["exact"]
             return lean > 0 if r["agent"] in ("c", "e") else abs(lean) < 1e-11
         return all(holds(r) for r in z["estimates"])
+    if line == "F1":
+        hits = {}
+        for pair, points in z["accuracy"].items():
+            hits[pair] = min((int(k) for k, rate in points.items() if rate["mean"] >= x["cut"]), default=None)
+            assert all(abs(r["mean"]-r["exact"]) <= .054 for r in points.values())
+        assert z["crossings"] == hits
+        return (hits["o/a"] or float("inf")) > (hits["o/c"] or float("inf"))
     raise ValueError(line)
