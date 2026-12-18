@@ -18,17 +18,28 @@ authorship and contribution records retain their original attribution.
 - Use `.venv/Scripts/python.exe` explicitly. Never synchronize that environment while
   a scientific run is using it. Verification goes in an isolated checkout.
 
-## V33 · Two agents, December 16
+## V34 · Fair rivals, December 18
 
-The current packet is `docs/versions/v33-two-agents/PACKET.md`. The curator
-commissioned one sitting with a six-CPU-hour ceiling, two hours for A–C and
-four for D. File and commit A and B together after identical seed replay,
-independent closed-form reconstruction and the zero-bonus control pass, then
-build C. D requires Sounding Line's public W11-AQ2-bind report and the unchanged
-Round 44 pairs operator. Keep D at zero hours until the report lands.
-Open the return with “This is a demonstration in a made world, not evidence
-about people.” V32 closed with all 52 cells verified. Earlier campaign
-instructions below are historical.
+The current V34 packet is `docs/versions/v34-fair-rivals/PACKET.md`.
+The V33 packet and its D addendum remain current alongside it. The
+December 18 order is E, F, G, H and I, then V33 D. V34 has its own
+eight CPU-hours in one sitting. Keep the completed runs and their checks.
+Check replay, independent closed forms and empty cells, then file and
+commit each family separately as it clears. If time runs short, omit I,
+then H, then f2, then G's repeat chances. Preserve E and F for o, a, c,
+e and f1. This demonstration does not change the claims ledger. Open
+both returns with “This is a demonstration in a made world, not evidence
+about people.”
+
+## V33 · Two agents, December 18
+
+The current V33 packet is `docs/versions/v33-two-agents/PACKET.md`.
+A–C closed within their original two-hour allocation. The December 16
+addendum replaces D and gives it 24 CPU-hours after V34. The original
+four-hour reservation is released. Keep the first three diary cells
+separate from the full return.
+V32 closed with all 52 cells verified. Earlier campaign instructions below
+are historical.
 
 ## V31 opening and V30 closure, November 15
 

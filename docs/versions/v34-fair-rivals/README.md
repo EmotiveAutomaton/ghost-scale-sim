@@ -1,0 +1,48 @@
+# V34 · Fair rivals
+
+This is a demonstration in a made world, not evidence about people.
+
+The [packet](PACKET.md) defines this separate eight-CPU-hour demonstration.
+It leaves V33 D in force. No V34 result enters the claims ledger.
+
+## Decisions before E and F
+
+Use equal weights. A fresh episode starts with a new two-level loss.
+Use the V33 one-step library calculation on perfectly observed joint
+outcomes. Cache the negative expected free energies of the three policies.
+A repair raises the hit level by one, so its value at level 1 is five.
+The two costed choices pay even on failure. The independent calculation
+adds the binary entropy of each repair chance to expected gain less cost.
+Precision scales these scores only. The prior enters separately.
+
+Use CRC32 on compact JSON arrays of version, family, stream and world
+index. Pair histories and choice uniforms across rules and bonuses within
+a family. Use independent streams for events, hit needs, acts and outcomes.
+An episode's act is learned after choosing. A current key is never reset
+within a trial and a new person's tables always start empty. For E, nest
+the four upbringing lengths in one history and start each obstacle arm
+from a separate copy. Compare the first and fortieth obstacles. Report
+the nearest first lean for each arm and bonus. Use a paired 95% Student
+interval over twenty worlds for changes without a fixed exact share.
+
+In F the observer sees the event kind and the act. The hit need is hidden
+and independently averaged out at each fresh event. Every candidate gets
+its own initial table from the matched upbringing. This prevents knowing
+the existence of a table from disclosing the true identity. Each candidate
+then updates on the observed sequence. Use equal prior mass, splitting
+ties evenly. Rank confusions by the sum of the two off-diagonal rates.
+Use 200 matched people per true rule per world. Pair accuracies average
+the two equally likely identities. A missing crossing means above 80
+choices on the tested grid or no crossing.
+
+## Evidence
+
+For every family, use independent original and replay processes, single
+numerical threads, and hash all generated choices or search outcomes and
+the complete deterministic aggregate. Retain small summaries, seeds and
+proof hashes. Regenerate the arrays instead of writing bulk trajectories.
+Allow 128 MiB locally above a 5 GiB free-space floor. Charge setup, both
+passes and an allowance for checks against 28,800 CPU-seconds. Rebuild
+one family at a time with the project interpreter in module form and an
+isolated clean output directory. The checked family files stand on their
+own, with the combined return as an index.
