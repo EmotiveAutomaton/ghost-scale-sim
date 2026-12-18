@@ -35,6 +35,22 @@ Use 200 matched people per true rule per world. Pair accuracies average
 the two equally likely identities. A missing crossing means above 80
 choices on the tested grid or no crossing.
 
+## Decisions before G
+
+Use 200 runs per world in each possible cue and truth stratum, then
+weight the two correct strata by r/2 each and the two wrong ones by
+(1−r)/2 each. Impossible strata have zero weight and no observations.
+The cue selects the initial channel. Once RAGE has changed to SADNESS
+it stays there until restoration. Apply the half bonus for SADNESS
+after Status even when it follows a change of channel. The event and
+hit need persist for twelve steps. Both costed actions can still be
+taken and charged after restoration, with zero gain or information.
+Use first occurrences to order acts. Count missing acts separately.
+Compute the last push only among runs with a push. Compare sampled
+conditional means with an independent finite-state calculation that
+integrates over need, act and outcome. G1 and G2 use the main push
+chance of .5. Show the other two chances as sensitivity checks.
+
 ## Evidence
 
 For every family, use independent original and replay processes, single

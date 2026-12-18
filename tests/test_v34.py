@@ -45,3 +45,24 @@ def test_f_pairwise_and_confusion():
             hits = [r["n"] for r in data["rows"] if r["bonus"] == float(bonus)
                     and r["binary"][key]["mean"] >= .8]
             assert crossing == min(hits, default=None)
+
+
+def test_g_all_strata_and_weighting():
+    data, _ = load("G")
+    assert len(data["rows"]) == 1944 and len(data["contrasts"]) == 270
+    amounts = {}
+    keys = ["chance", "bonus", "close", "r"]
+    for z in data["rows"]:
+        assert z["cue"] == z["truth"] or z["r"] < 1
+        assert z["no_push"] <= z["omitted_count"] < 4000
+        assert z["omitted"]["mean"]*4000 == pytest.approx(z["omitted_count"])
+        assert z["net"]["mean"] == pytest.approx(z["levels"]["mean"]-z["cost"]["mean"])
+        w = .5*(z["r"] if z["cue"] == z["truth"] else 1-z["r"])
+        for kind in ("mean", "exact"):
+            key = tuple(z[k] for k in keys)+(z["agent"], kind)
+            amounts[key] = amounts.get(key, 0) + w*z["net"][kind]
+    for z in data["contrasts"]:
+        for kind in ("mean", "exact"):
+            prefix = tuple(z[k] for k in keys)
+            assert z["net"][kind] == pytest.approx(amounts[prefix+(z["agent"], kind)]
+                                                   - amounts[prefix+(z["base"], kind)])

@@ -118,6 +118,48 @@ def section_f(data):
             "are floors for a study of people."]
 
 
+def section_g(data):
+    rows, net = [], []
+    for x in data["rows"]:
+        rows.append([x["chance"], x["bonus"], x["close"], x["r"], "R" if x["cue"] else "S",
+                     "yes" if x["truth"] else "no", x["agent"],
+                     *[pair(x[k], scale, 3)+" · "+exact(x[k], scale, 3) for k, scale in
+                       (("levels", 1), ("cost", 1), ("push_share", 100), ("last_push", 1), ("push_first", 100))],
+                     x["omitted_count"], x["no_push"]])
+    for x in data["contrasts"]:
+        v = x["net"]
+        net.append([x["chance"], x["bonus"], x["close"], x["r"], x["agent"]+" less "+x["base"],
+                    f"{v['mean']:+.5f} ({v['sd']:.5f})", f"{v['exact']:+.5f}"])
+    def get(a, r, cut):
+        return next(z for z in data["rows"] if z["agent"] == a and z["r"] == r and z["close"] == cut
+                    and z["chance"] == .5 and z["bonus"] == 1.5 and z["cue"] and not z["truth"])
+    a, b = [get("o", r, .1) for r in (.9, .75)]
+    c, d = [get("c", .75, cut) for cut in (.1, .5)]
+    return [f"Can a plain agent push first and then call? With a misleading contestable cue, the plain agent "
+            f"pushed first in {fmt(a['push_first']['mean'])}% and {fmt(b['push_first']['mean'])}% of runs "
+            "with both acts at reliability .9 and .75 respectively (G1). A failed push lowers the belief "
+            "that another push will help.",
+            f"At reliability .75, bonus 1.5 and a .5 chance of a successful push on a contestable loss, "
+            f"plain spent {fmt(b['push_share']['mean'])}% of steps pushing. The event-only channel spent "
+            f"{fmt(c['push_share']['mean'])}% at a closing threshold of .1 (G2) and "
+            f"{fmt(d['push_share']['mean'])}% at .5. Only .1 is registered for G2.",
+            "In the first table a positive sign means the channel gained more net levels than its base. "
+            "Net levels subtract all twelve steps’ costs from restored levels. Each comparison weights "
+            "the four possible cue and truth combinations by their probabilities at that reliability. "
+            "Chance is the success probability of a push on a contestable loss. Close is the belief below "
+            "which RAGE gives way to SADNESS. Parentheses give standard deviations across 20 worlds.",
+            grid(["Chance", "Bonus", "Close", "Reliability", "Rules", "Net difference", "Exact"], net),
+            "The detailed table conditions on the cue (R means contestable) and whether a contest was really "
+            "possible. There are 4,000 runs per possible combination. Each estimate is followed by its world "
+            "standard deviation and then the exact finite-state calculation. Last push excludes runs with no "
+            "push. Push first excludes runs missing either act. The final columns count those excluded from "
+            "push first and those without a push respectively. Impossible combinations are absent.",
+            grid(["Chance", "Bonus", "Close", "Reliability", "Cue", "Contestable", "Rule", "Restored", "Cost",
+                  "Push (%)", "Last push", "Push first (%)", "Missing either", "No push"], rows),
+            "The chances, costs and three closing thresholds are design choices. The net comparisons move "
+            "with them. Every rule updates the same belief. A channel that alters belief is outside this design."]
+
+
 def file(letter):
     data, v = load(letter)
     registrations = " · ".join(f"**{k} {'met' if value else 'not met'}**"
