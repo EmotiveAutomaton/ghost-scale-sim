@@ -16,7 +16,7 @@
     }
   },
   "D": {
-    "state": "first_checkpoint_verified",
+    "state": "verified",
     "limit_cpu_seconds": 86400,
     "addendum": "docs/versions/v33-two-agents/ADDENDUM_D.md",
     "public_revision": "ad42ea2fbf05be3b1909fad853aa72dcbeb629fa",
@@ -35,14 +35,21 @@
       "week11_exchange_paths": 852,
       "binding_paths": []
     },
-    "charged_cpu_seconds": 13202.84375,
+    "charged_cpu_seconds": 83037.953125,
     "first_summary_sha256": "34c2d516e171abe5502019bfbf212173c3a0abba4b2250c742791f2c6ec66cbd",
     "first_diaries": 60,
+    "diaries": 260,
+    "completed_cuts": 400,
+    "paired_draws_per_feeling": 200,
+    "summary_sha256": "eea318a0c0e7e5d1a0ef4a03d87ad8ab0343307335d25a8ed94f3f757e455555",
+    "receipt_sha256": "c6f5e0119724b1cac787bcc659da8398c8ec074ccf939611a3e9a25f1a2a39a4",
+    "verified_at": "2026-12-16T20:14:21.903042+00:00",
     "first_report_sha256": "da471d6d28a83ba0d605bcb7e00c86ee8a3c0668d6a2a472b0a955712b703edb",
     "first_receipt_sha256": "7b28a9d071e50a9a5f6f2673fafef4e8625a7b1bc5ff56446ed20f5c06b8a99e"
   },
   "original_ceiling_cpu_seconds": 21600,
   "ceiling_cpu_seconds": 93600,
-  "report_sha256": "4b9fea5a715bdd68a13a0123318d29968c835b2848e6c1f20ae9ca70f4058020",
-  "charged_cpu_seconds": 13220.140625
+  "charged_cpu_seconds": 83055.25,
+  "state": "A–D verified",
+  "report_sha256": "b67e1908adaace65f0a9e7e6b7036f5217ffd74aee5db60dc913c04d606279c8"
 }

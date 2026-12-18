@@ -318556,9 +318556,60 @@
       "correction_class": null,
       "supersedes": null,
       "superseded_by": null
+    },
+    {
+      "id": "G-V33-D-1",
+      "claim_kind": "method",
+      "allowed_wording": "How large a carry from one interaction to the next could this diary rule detect? Both feelings cleared the rule in 13 of 20 made diaries at .20 and 20 of 20 at .30, the first size to meet the 16-of-20 threshold. Adding typed friction at .20 reduced the count to zero, although both forward intervals still cleared zero in all 20. An unmeasured day setting produced a forward signal without carry. These are limits of the method in made worlds, assessed after the real row.",
+      "architecture": "miniature, architecture untested",
+      "assumed_choice_model": "Ordered diary reports with person, day and report variation, conditional carry and feedback",
+      "reader": "Unchanged AQ2 paired forward-minus-mirror ordered contrasts",
+      "control_status": "Matched inputs, hash replay of frames and point fits, zero-effect identities, level shares and zero-weight checks passed",
+      "source_file": "docs/exchange/2026-12-16-ghost-v33-d.md",
+      "source_line": 5,
+      "source_sha256": "ad74c1b8300747ea4ec93ad929547cefe8140807e1410d7a386a8e46c87e19c1",
+      "estimate": {
+        "all_double_counts": {
+          "D0": 0,
+          "D2 .20": 13,
+          "D2 .30": 20,
+          "D5": 0,
+          "D6": 0,
+          "D8": 0,
+          "D1": 0,
+          "D4": 0,
+          "D3": 0,
+          "D2 .10": 3,
+          "D2 .05": 1,
+          "D2 .40": 20,
+          "D7 2x": 4,
+          "D7 4x": 8
+        },
+        "first_size": 0.3,
+        "d6_forward_both": 20,
+        "post_hoc_signs": {
+          "D0": 5,
+          "D2 .20": 0,
+          "D2 .30": 0,
+          "D5": 10,
+          "D6": 0,
+          "D8": 0,
+          "D1": 0,
+          "D4": 5,
+          "D3": 1,
+          "D2 .10": 1,
+          "D2 .05": 2,
+          "D2 .40": 0,
+          "D7 2x": 0,
+          "D7 4x": 0
+        }
+      },
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
     }
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-16T10:52:15.641569+00:00"
+  "updated": "2026-12-16T20:14:21.903042+00:00"
 }

@@ -158,9 +158,13 @@ Full seed replay reproduced both windfalls byte for byte. The independent calcul
 
 A typed leftover means that criticism in one report adds to anger in the next, while being ignored adds to exclusion. The real row gave neither leg across 20,905 pairs from 1,678 people. When the target report was quiet, the anger difference was negative. These simulations were designed with those results in view.
 
-**False alarms.** D0 0/20. No tested control reached the two-alarm threshold.
+**False alarms.** D0 0/20, D1 0/20, D3 0/20. No tested control reached the two-alarm threshold.
 
-**First check.** Both legs cleared zero in 13/20 diaries at .20 and 20/20 at .30. The remaining sizes are outside this checkpoint.
+**What the row could see.** .05 (1/20), .10 (3/20), .20 (13/20), .30 (20/20), .40 (20/20). The first size to reach 16 of 20 was .30. The real row’s “neither” speaks against a typed leftover of .30 or larger across the gaps this diary has, and says nothing about a smaller one.
+
+**Hiding.** Adding typed friction to a .20 leftover changed the double count from 13 to 0. Typed friction can hide a typed leftover in this form. The two forward intervals alone cleared zero in the planted directions in 20 of 20 D6 diaries.
+
+**Which form to trust.** Each form has a world that fools it, with an unmeasured typed day setting misleading the forward contrast and typed friction alongside a genuine leftover misleading the difference. For anger, the forward contrast and difference respectively are means with standard errors in parentheses. D8 gave +0.133 (0.010) and −0.014 (0.011). D6 gave +0.202 (0.009) and −0.073 (0.010).
 
 ### Readings on the made diaries
 
@@ -173,6 +177,17 @@ Each row describes one maker. The pair count averages whole diaries. Each group 
 | D0 | Plain | 20,869 | 0 / 1 / 2 / 17 / 0 | 0 / 0 / 0 / 10 / 0 | 5/10 |
 | D2 .20 | Typed carry | 21,092 | 13 / 6 / 1 / 0 / 0 | 1 / 3 / 0 / 6 / 0 | 0/10 |
 | D2 .30 | Typed carry | 20,861 | 20 / 0 / 0 / 0 / 0 | 4 / 2 / 3 / 1 / 0 | 0/10 |
+| D5 | Typed friction | 20,824 | 0 / 0 / 0 / 20 / 0 | 0 / 0 / 0 / 10 / 0 | 10/10 |
+| D6 | Carry .20 and typed friction | 20,887 | 0 / 0 / 0 / 20 / 0 | 0 / 0 / 0 / 10 / 0 | 0/10 |
+| D8 | Hidden day setting | 20,827 | 0 / 0 / 0 / 20 / 0 | 0 / 0 / 2 / 8 / 0 | 0/10 |
+| D1 | One number | 20,834 | 0 / 0 / 0 / 20 / 0 | 0 / 1 / 0 / 9 / 0 | 0/10 |
+| D4 | Shared friction | 20,911 | 0 / 0 / 1 / 19 / 0 | 0 / 1 / 1 / 8 / 0 | 5/10 |
+| D3 | Moved floors | 21,010 | 0 / 4 / 1 / 15 / 0 | 0 / 2 / 1 / 7 / 0 | 1/10 |
+| D2 .10 | Typed carry | 20,830 | 3 / 4 / 4 / 9 / 0 | 1 / 2 / 3 / 4 / 0 | 1/10 |
+| D2 .05 | Typed carry | 20,927 | 1 / 4 / 2 / 13 / 0 | 0 / 2 / 1 / 7 / 0 | 2/10 |
+| D2 .40 | Typed carry | 20,988 | 20 / 0 / 0 / 0 / 0 | 8 / 1 / 1 / 0 / 0 | 0/10 |
+| D7 2x | Carry .10, twice the days | 42,008 | 4 / 4 / 2 / 0 / 0 | 0 / 3 / 2 / 5 / 0 | 0/10 |
+| D7 4x | Carry .10, four times the days | 83,399 | 8 / 1 / 1 / 0 / 0 | 4 / 1 / 2 / 3 / 0 | 0/10 |
 
 ### All pairs
 
@@ -184,10 +199,32 @@ Bold rows give the saved real estimates. Each made entry gives the mean and samp
 | D0 | Anger | −0.002 (0.031) | +0.008 (0.026) | −0.008 (0.043) | +0.002 (0.045) | −0.010 (0.064) |
 | D2 .20 | Anger | +0.203 (0.022) | +0.005 (0.022) | +0.199 (0.033) | +0.005 (0.036) | +0.194 (0.043) |
 | D2 .30 | Anger | +0.307 (0.022) | +0.030 (0.022) | +0.303 (0.037) | +0.027 (0.042) | +0.276 (0.052) |
+| D5 | Anger | +0.012 (0.026) | +0.236 (0.033) | +0.007 (0.048) | +0.255 (0.046) | −0.247 (0.069) |
+| D6 | Anger | +0.206 (0.020) | +0.251 (0.023) | +0.202 (0.039) | +0.274 (0.029) | −0.073 (0.043) |
+| D8 | Anger | +0.135 (0.028) | +0.135 (0.029) | +0.133 (0.043) | +0.147 (0.036) | −0.014 (0.049) |
+| D1 | Anger | +0.059 (0.025) | +0.005 (0.029) | +0.039 (0.040) | +0.017 (0.042) | +0.023 (0.038) |
+| D4 | Anger | −0.011 (0.026) | +0.126 (0.033) | −0.007 (0.034) | +0.004 (0.056) | −0.011 (0.058) |
+| D3 | Anger | +0.064 (0.018) | −0.002 (0.016) | +0.035 (0.030) | −0.004 (0.037) | +0.039 (0.051) |
+| D2 .10 | Anger | +0.094 (0.032) | +0.008 (0.028) | +0.088 (0.049) | +0.002 (0.048) | +0.087 (0.076) |
+| D2 .05 | Anger | +0.047 (0.034) | +0.005 (0.025) | +0.047 (0.054) | −0.006 (0.044) | +0.053 (0.081) |
+| D2 .40 | Anger | +0.396 (0.022) | +0.042 (0.024) | +0.398 (0.041) | +0.050 (0.045) | +0.349 (0.064) |
+| D7 2x | Anger | +0.093 (0.021) | +0.007 (0.010) | +0.103 (0.035) | +0.014 (0.020) | +0.089 (0.038) |
+| D7 4x | Anger | +0.102 (0.012) | +0.007 (0.013) | +0.102 (0.015) | +0.002 (0.022) | +0.100 (0.034) |
 | **Real** | Exclusion | **+0.018** | **+0.045** | **−0.027** | **−0.034** | **+0.007** |
 | D0 | Exclusion | +0.002 (0.043) | +0.002 (0.041) | +0.011 (0.058) | +0.004 (0.057) | +0.006 (0.080) |
 | D2 .20 | Exclusion | +0.010 (0.039) | −0.002 (0.032) | −0.186 (0.055) | −0.029 (0.043) | −0.156 (0.079) |
 | D2 .30 | Exclusion | −0.004 (0.039) | −0.008 (0.022) | −0.312 (0.056) | −0.042 (0.035) | −0.271 (0.065) |
+| D5 | Exclusion | −0.003 (0.032) | −0.025 (0.031) | −0.004 (0.040) | −0.275 (0.047) | +0.271 (0.062) |
+| D6 | Exclusion | +0.004 (0.027) | −0.025 (0.039) | −0.205 (0.053) | −0.299 (0.053) | +0.093 (0.056) |
+| D8 | Exclusion | −0.008 (0.030) | +0.007 (0.033) | −0.141 (0.047) | −0.125 (0.059) | −0.016 (0.074) |
+| D1 | Exclusion | +0.134 (0.030) | +0.016 (0.030) | +0.083 (0.046) | +0.018 (0.044) | +0.065 (0.054) |
+| D4 | Exclusion | −0.004 (0.044) | +0.140 (0.028) | −0.002 (0.066) | +0.018 (0.051) | −0.020 (0.085) |
+| D3 | Exclusion | +0.126 (0.062) | +0.007 (0.053) | +0.071 (0.104) | +0.008 (0.079) | +0.063 (0.117) |
+| D2 .10 | Exclusion | +0.011 (0.032) | +0.006 (0.040) | −0.102 (0.047) | −0.005 (0.048) | −0.097 (0.061) |
+| D2 .05 | Exclusion | −0.011 (0.032) | +0.004 (0.035) | −0.058 (0.047) | −0.008 (0.053) | −0.050 (0.083) |
+| D2 .40 | Exclusion | +0.000 (0.032) | −0.009 (0.030) | −0.399 (0.040) | −0.056 (0.040) | −0.343 (0.065) |
+| D7 2x | Exclusion | −0.002 (0.023) | +0.009 (0.023) | −0.095 (0.041) | +0.003 (0.038) | −0.098 (0.034) |
+| D7 4x | Exclusion | +0.001 (0.015) | −0.005 (0.013) | −0.112 (0.028) | −0.015 (0.021) | −0.097 (0.022) |
 
 ### Quiet target reports
 
@@ -199,10 +236,69 @@ Bold rows give the saved real estimates. Each made entry gives the mean and samp
 | D0 | Anger | −0.003 (0.061) | +0.012 (0.056) | −0.000 (0.098) | +0.038 (0.104) | −0.038 (0.139) |
 | D2 .20 | Anger | +0.198 (0.024) | +0.032 (0.059) | +0.166 (0.063) | +0.033 (0.078) | +0.133 (0.108) |
 | D2 .30 | Anger | +0.273 (0.057) | +0.035 (0.051) | +0.261 (0.075) | +0.053 (0.098) | +0.208 (0.123) |
+| D5 | Anger | −0.000 (0.045) | +0.277 (0.052) | +0.004 (0.113) | +0.308 (0.043) | −0.304 (0.117) |
+| D6 | Anger | +0.206 (0.038) | +0.303 (0.066) | +0.224 (0.080) | +0.333 (0.090) | −0.109 (0.126) |
+| D8 | Anger | +0.188 (0.061) | +0.161 (0.052) | +0.171 (0.081) | +0.190 (0.081) | −0.019 (0.094) |
+| D1 | Anger | +0.060 (0.049) | −0.010 (0.061) | +0.043 (0.074) | −0.014 (0.091) | +0.057 (0.105) |
+| D4 | Anger | −0.009 (0.068) | +0.150 (0.057) | +0.021 (0.110) | −0.013 (0.079) | +0.034 (0.130) |
+| D3 | Anger | +0.050 (0.035) | −0.023 (0.021) | −0.003 (0.062) | −0.034 (0.055) | +0.032 (0.093) |
+| D2 .10 | Anger | +0.119 (0.052) | −0.001 (0.052) | +0.133 (0.078) | −0.005 (0.111) | +0.138 (0.126) |
+| D2 .05 | Anger | +0.040 (0.078) | +0.008 (0.050) | +0.028 (0.113) | −0.016 (0.086) | +0.044 (0.148) |
+| D2 .40 | Anger | +0.397 (0.029) | +0.035 (0.037) | +0.404 (0.053) | +0.053 (0.085) | +0.351 (0.105) |
+| D7 2x | Anger | +0.086 (0.042) | +0.010 (0.022) | +0.109 (0.071) | +0.024 (0.026) | +0.085 (0.071) |
+| D7 4x | Anger | +0.094 (0.029) | +0.001 (0.022) | +0.096 (0.032) | −0.008 (0.029) | +0.104 (0.046) |
 | **Real** | Exclusion | **−0.018** | **+0.026** | **+0.013** | **−0.025** | **+0.038** |
 | D0 | Exclusion | +0.019 (0.047) | −0.002 (0.073) | +0.012 (0.082) | +0.016 (0.122) | −0.004 (0.123) |
 | D2 .20 | Exclusion | +0.070 (0.077) | −0.021 (0.066) | −0.119 (0.142) | −0.075 (0.112) | −0.044 (0.157) |
 | D2 .30 | Exclusion | −0.049 (0.055) | −0.014 (0.041) | −0.332 (0.103) | −0.025 (0.065) | −0.307 (0.105) |
+| D5 | Exclusion | −0.009 (0.045) | −0.060 (0.052) | −0.003 (0.048) | −0.337 (0.087) | +0.334 (0.089) |
+| D6 | Exclusion | +0.023 (0.066) | −0.012 (0.068) | −0.182 (0.126) | −0.317 (0.117) | +0.136 (0.099) |
+| D8 | Exclusion | −0.047 (0.061) | +0.030 (0.046) | −0.228 (0.085) | −0.123 (0.076) | −0.105 (0.110) |
+| D1 | Exclusion | +0.137 (0.056) | +0.014 (0.037) | +0.069 (0.097) | +0.053 (0.075) | +0.016 (0.128) |
+| D4 | Exclusion | −0.008 (0.076) | +0.143 (0.064) | +0.001 (0.104) | −0.035 (0.128) | +0.036 (0.175) |
+| D3 | Exclusion | +0.148 (0.147) | −0.014 (0.103) | +0.136 (0.209) | +0.018 (0.209) | +0.119 (0.322) |
+| D2 .10 | Exclusion | +0.005 (0.085) | +0.032 (0.081) | −0.115 (0.128) | +0.032 (0.120) | −0.148 (0.172) |
+| D2 .05 | Exclusion | −0.008 (0.076) | −0.010 (0.067) | −0.038 (0.076) | −0.009 (0.104) | −0.029 (0.148) |
+| D2 .40 | Exclusion | −0.009 (0.052) | −0.009 (0.082) | −0.418 (0.072) | −0.052 (0.111) | −0.366 (0.112) |
+| D7 2x | Exclusion | +0.002 (0.073) | −0.011 (0.037) | −0.095 (0.098) | −0.029 (0.058) | −0.066 (0.094) |
+| D7 4x | Exclusion | +0.002 (0.021) | −0.002 (0.020) | −0.112 (0.041) | −0.006 (0.037) | −0.106 (0.040) |
+
+### D6 · Forward contrast alone
+
+Each row gives one diary and cut. Brackets give the operator’s 95% interval for criticism less being ignored, without mirror subtraction.
+
+| Diary | Cut | Anger | Exclusion |
+| --- | --- | --- | --- |
+| 1 | all | +0.156 [+0.076, +0.236] | −0.237 [−0.330, −0.144] |
+| 1 | clean | +0.197 [+0.043, +0.351] | −0.183 [−0.361, −0.005] |
+| 2 | all | +0.224 [+0.142, +0.307] | −0.182 [−0.279, −0.084] |
+| 2 | clean | +0.220 [+0.075, +0.365] | −0.173 [−0.373, +0.027] |
+| 3 | all | +0.248 [+0.172, +0.324] | −0.174 [−0.262, −0.086] |
+| 3 | clean | +0.364 [+0.201, +0.527] | −0.088 [−0.257, +0.082] |
+| 4 | all | +0.208 [+0.127, +0.289] | −0.230 [−0.325, −0.134] |
+| 4 | clean | +0.216 [+0.054, +0.378] | −0.169 [−0.357, +0.020] |
+| 5 | all | +0.218 [+0.133, +0.303] | −0.329 [−0.430, −0.227] |
+| 5 | clean | +0.309 [+0.147, +0.472] | −0.298 [−0.480, −0.115] |
+| 6 | all | +0.172 [+0.094, +0.250] | −0.213 [−0.313, −0.113] |
+| 6 | clean | +0.158 [+0.001, +0.314] | −0.371 [−0.545, −0.198] |
+| 7 | all | +0.173 [+0.095, +0.250] | −0.217 [−0.317, −0.117] |
+| 7 | clean | +0.101 [−0.064, +0.267] | −0.087 [−0.279, +0.106] |
+| 8 | all | +0.188 [+0.108, +0.269] | −0.234 [−0.335, −0.134] |
+| 8 | clean | +0.198 [+0.026, +0.370] | −0.020 [−0.218, +0.178] |
+| 9 | all | +0.245 [+0.159, +0.331] | −0.143 [−0.246, −0.041] |
+| 9 | clean | +0.309 [+0.142, +0.476] | −0.061 [−0.242, +0.121] |
+| 10 | all | +0.208 [+0.133, +0.283] | −0.295 [−0.391, −0.198] |
+| 10 | clean | +0.169 [−0.001, +0.339] | −0.370 [−0.563, −0.177] |
+| 11 | all | +0.265 [+0.187, +0.344] | −0.137 [−0.231, −0.044] |
+| 12 | all | +0.149 [+0.075, +0.224] | −0.238 [−0.331, −0.145] |
+| 13 | all | +0.195 [+0.116, +0.273] | −0.200 [−0.296, −0.103] |
+| 14 | all | +0.251 [+0.175, +0.326] | −0.259 [−0.354, −0.164] |
+| 15 | all | +0.182 [+0.101, +0.262] | −0.172 [−0.268, −0.076] |
+| 16 | all | +0.251 [+0.175, +0.327] | −0.172 [−0.270, −0.074] |
+| 17 | all | +0.219 [+0.139, +0.298] | −0.171 [−0.266, −0.076] |
+| 18 | all | +0.138 [+0.054, +0.222] | −0.109 [−0.206, −0.011] |
+| 19 | all | +0.148 [+0.072, +0.224] | −0.192 [−0.284, −0.100] |
+| 20 | all | +0.197 [+0.119, +0.275] | −0.203 [−0.290, −0.117] |
 
 ### Checks and source
 
@@ -217,9 +313,9 @@ With all weights zero, each mean difference was within two standard errors of ze
 | clean | Anger | −0.002 | 0.0242 |
 | clean | Exclusion | −0.001 | 0.0314 |
 
-All 60 diary hashes and point fits replayed. All 90 cuts used 200 paired draws per feeling. Maximum share error across eight active columns was 0.000107.
+All 260 diary hashes and ordered point fits replayed. The 400 diary cuts used 200 paired draws per feeling. All reading words were checked independently. The largest absolute share error was 0.000110 against .005. This covers six features and two generated feelings. The twelve fixed feelings stay at 1. D3 deliberately moves anger’s floor share from .775 to .60 and exclusion’s from .851 to .95. Its check uses those moved targets.
 
-All 18 D0 and D2 contrast comparisons stayed within three trial spreads divided by the square root of twenty.
+All 36 D0 and D2 contrast comparisons stayed within three trial spreads divided by the square root of twenty.
 
 Sounding Line revision ad42ea2fbf05be3b1909fad853aa72dcbeb629fa. Each digest covers the complete source file. The operator digest covers the extracted member. The functions are unchanged.
 
@@ -235,7 +331,7 @@ Sounding Line revision ad42ea2fbf05be3b1909fad853aa72dcbeb629fa. Each digest cov
 | AQ2-all.json | Released aggregate | d16f5a546b4f9e907f03751a7266e4e604111d1c3a63624488fa2305825c3380 |
 | AQ2-clean.json | Released aggregate | fff168447b3d72cac778ca7bc826fe6582b136bfc7609b7e69507f8254959f77 |
 
-Charged 3.667 of 24 CPU-hours, including setup and checking allowances. [Aggregate](../../../results/v33/D_FIRST_CELLS.json) · [Checks](../../../results/v33/D_FIRST_VALIDITY.json) · [Design](ADDENDUM_D.md)
+Charged 23.066 of 24 CPU-hours, including setup and checking allowances. [Aggregate](../../../results/v33/D_CELLS.json) · [Checks](../../../results/v33/D_VALIDITY.json) · [Design](ADDENDUM_D.md)
 
 A made diary is one way a diary could be, and nine cells are a small corner of the ways the real one can differ from them. The friction cells were added after the real row was read.
 

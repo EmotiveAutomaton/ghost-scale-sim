@@ -1,0 +1,80 @@
+{
+  "verified": true,
+  "stage": "dense",
+  "diaries": 260,
+  "cuts": 400,
+  "draws_per_feeling": 200,
+  "controls": {
+    "spreads": [
+      2.1,
+      3.3
+    ],
+    "people": [
+      1012.95,
+      620.4
+    ],
+    "target": [
+      998,
+      622
+    ],
+    "null": {
+      "all": {
+        "mean": [
+          0.016952475034153484,
+          -0.005596377388570764
+        ],
+        "se": [
+          0.011927027345601526,
+          0.018762957941543708
+        ],
+        "passed": true
+      },
+      "clean": {
+        "mean": [
+          -0.0017974647363734144,
+          -0.0012859716029203021
+        ],
+        "se": [
+          0.02421359458863462,
+          0.031407041702702226
+        ],
+        "passed": true
+      }
+    },
+    "operator_selftest": true,
+    "clock": true,
+    "zero_effect_identities": 20,
+    "cpu_seconds": 48.5
+  },
+  "source": {
+    "__init__.py": "a5facaf648399ad432425af00633cc7d26e1b107bb57fd5fd665b547badcdee1",
+    "bind.py": "aa8035979f47563922e5c8338dac6087447a360c580784079e5ccf4abb4c87b4",
+    "clock.py": "bc33b92a0f094f0bfc57bb7e2bd4e447d4d91eed71625fbf677b0050c6955bf5",
+    "diary.py": "77e94a5775bdbabe3de88f7a6b365f76e1244469c2c8a38eb2a14636e9956546",
+    "maker.py": "4554d320df9042fd33fd8505d8957cab5cf6aa4bd9bbfae8985e72837ba2f889",
+    "op_pairs.py": "dc7750ce313349b89eddaf29e0a1d989efc4a3e7ec8cd885a5c5ddfe22e5d79c",
+    "row.py": "ddd084482b7e683f7fcf5277da0a93526c62b722410c88c45803eeac71fca348",
+    "binding.json": "90c26abf3180055569fe6bbc18875950f3e18b69018ad7a73d42e563d66f1540",
+    "fit_v33_d.py": "1d7ea80505475144b6764be4c729688b06a2e23e61b5666973bd63c2257097ed",
+    "check_v33_d.py": "fb6727d51c1776495b280b741ccda2a5fc1e99ad33f5dd62f126d17572aeed1c",
+    "ADDENDUM_D.md": "ec0cf081415f42eb3872315a9b5db7885a35dd290a7d006ecdb073c4811faec0",
+    "controls.json": "2d646c75d108c0b66bd82812951686e1d02b0b8b128968119c8280823e958d0e"
+  },
+  "forecast": {
+    "all": 79.828125,
+    "clean": 26.0625,
+    "per_diary_other": 2.6875,
+    "full_seconds": 44673.125,
+    "ceiling": 86400
+  },
+  "ceiling_cpu_seconds": 86400,
+  "charged_cpu_seconds": 83037.953125,
+  "fit_and_worker_seconds": 82019.453125,
+  "max_share_error": 0.00011022652006897893,
+  "all_points_replayed": true,
+  "all_frames_replayed": true,
+  "all_readings_reconstructed": true,
+  "trial_flags": 0,
+  "evidence_sha256": "ec349d86f13ef04723b01638816442b5a0d4cec8340ff435d83f397be3b9a730",
+  "summary_sha256": "eea318a0c0e7e5d1a0ef4a03d87ad8ab0343307335d25a8ed94f3f757e455555"
+}
