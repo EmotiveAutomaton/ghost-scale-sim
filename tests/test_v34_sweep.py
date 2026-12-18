@@ -71,4 +71,24 @@ def decide(line, z, x):
         if line == "G1":
             return min(a["push_first"]["mean"], b["push_first"]["mean"]) > x["cut"]
         return a["push_share"]["mean"] > b["push_share"]["mean"]
+    if line.startswith("H"):
+        rows = z["rows"]
+        assert len(rows) == {"H1": 2, "H2": 14, "H3": 16}[line]
+        verdicts = []
+        for row in rows:
+            scores = row["scores"]
+            assert scores["even"] == scores["habit0"]
+            e, c, h = (scores[k]["mean"] for k in ("even", "channel", "long"))
+            if row["K"] == row["M"]:
+                assert all(s == dict(mean=1, sd=0, exact=1) for s in scores.values())
+            elif line == "H1":
+                verdicts.append(c > e)
+            elif line == "H2":
+                verdicts.append(c < e)
+            elif row["cue"] == "reliable":
+                verdicts.append(abs(h-c) <= x["gap"])
+            else:
+                verdicts.append(h >= e-x["gap"])
+        assert verdicts
+        return all(verdicts)
     raise ValueError(line)
