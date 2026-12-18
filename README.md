@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+V34 asks when a learned habit can resemble an immediate response, and when following a misleading cue costs more than it earns. [Fair rivals](docs/versions/v34-fair-rivals/THEORY_RETURN.md).
+
 V33 tests how matched losses affect repair and a later unrelated choice in a made world. [Two agents equally badly off](docs/versions/v33-two-agents/THEORY_RETURN.md).
 
 V32 tested two unchanged readers on simulated diaries. All three families completed full replay and independent reconstruction. [Wrong-model recovery and the value of asking](docs/versions/v32-the-wrong-model/THEORY_RETURN.md).

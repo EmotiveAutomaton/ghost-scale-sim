@@ -64,6 +64,20 @@ the number of good options. Average over hypergeometric counts and, for
 habit, the binomial number of correct training cues and the normal
 difference between training means.
 
+## Decisions before I
+
+Use twenty worlds of 100 people per condition. Pair initial weights,
+training order, outcome draws and report noise across the three helpers
+and four praise terms. A level stops at 4. The training schedule is a
+uniform permutation of two copies of every act. Use no intercept. One
+column at most changes on a step, so updating the six diagonal sums of
+squares and cross-products gives a new least-squares fit at every step.
+Use the minimum-norm zero for an unobserved coefficient and verify the
+calculation against direct least squares. Uniform random tie breaks are
+independent of success and report noise. Exploration belongs to the
+one-number rule only. Evaluate the final weighted shortfall with the
+person's actual weights.
+
 ## Evidence
 
 For every family, use independent original and replay processes, single

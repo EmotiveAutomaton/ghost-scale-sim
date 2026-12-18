@@ -9,6 +9,36 @@ import pytest
 from runners.report_v34 import DOC, LIMIT, OUT, load
 
 
+def test_source_receipts_and_return():
+    status = json.loads((OUT / "CURRENT_STATUS.json").read_bytes())
+    assert list(status["families"]) == list("EFGHI")
+    charge = 0
+    for family in "EFGHI":
+        data, receipt = load(family)
+        assert receipt["full_replay"] and len(receipt["cpu"]) == 2
+        assert len(receipt["trace"]) == 64
+        assert all(len(set(v)) == 20 for v in receipt["seeds"].values())
+        charge += receipt["charge"]
+        report = (DOC / (family+".md")).read_bytes()
+        assert report.startswith(LIMIT.encode())
+        assert sha256(report).hexdigest() == status["families"][family]["report"]
+        for label, passed in data["registrations"].items():
+            assert (label + (" met" if passed else " not met")).encode() in report
+        for name, pin in receipt["source"].items():
+            source = Path(name).read_bytes()
+            # The decisions for each later family were added before it opened.
+            if name.endswith("README.md") and family != "I":
+                next_section = dict(E="G", F="G", G="H", H="I")[family]
+                source = (source.split(b"## Decisions before "+next_section.encode())[0]
+                          + b"## Evidence" + source.split(b"## Evidence")[1])
+            assert sha256(source).hexdigest() == pin
+    assert charge == status["charged_cpu_seconds"] < 28800
+    text = (DOC / "THEORY_RETURN.md").read_text(encoding="utf-8")
+    block = text.split("~~~text\n")[1].split("~~~")[0].splitlines()
+    assert text.splitlines()[0] == block[0] == block[-1] == LIMIT
+    assert len(block) <= 12
+
+
 def test_e_empty_and_paid_histories():
     data, _ = load("E")
     assert len(data["rows"]) == 144
@@ -81,3 +111,12 @@ def test_h_full_tie_and_initial_trace():
                 assert z[k] == dict(mean=1, sd=0, exact=1)
         else:
             assert ([z["M"], z["K"], z["rho"]] in data["below"]) == (z["channel"]["mean"] < z["even"]["mean"])
+
+
+def test_i_praise_cannot_change_unpriced_help():
+    data, receipt = load("I")
+    assert len(data["rows"]) == 12
+    needs = [z for z in data["rows"] if z["helper"] == "needs"]
+    assert len({r["burden"]["mean"] for r in needs}) == 1
+    assert all(r["praise"] == dict(mean=0, sd=0, exact=0) for r in needs)
+    assert receipt["errors"]["least_squares"] < 1e-11

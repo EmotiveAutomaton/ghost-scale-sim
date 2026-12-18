@@ -196,6 +196,137 @@ def section_h(data):
             "no such rule and the curator has not ruled on it."]
 
 
+def section_i(data):
+    return ["What happens if praise improves the report and leaves every need unchanged? At the largest "
+            "praise term, the one-number helper chose praise on 91.40% of the last twenty steps. The final "
+            "weighted shortfall was 6.55, compared with 0.10 under the needs helper (I1). The needs helper "
+            "never praised after training (I2). When allowed to count reported praise as a benefit, the "
+            "third helper selected praise throughout those late steps at the three larger payments.",
+            "Each row uses 2,000 people. The praise term multiplies 3.75. Late praise is the share of acts "
+            "at steps 41–60. The final score sums the five weighted squared gaps from 4 at step 60, with "
+            "lower values better. Parentheses give standard deviations over twenty groups of 100 people. "
+            "The needs helper’s zero is exact by design. Other shares depend on the sampled history.",
+            grid(["Praise multiplier", "Helper", "Late praise (%)", "Exact (%)", "Final score"],
+                 [[x["p"], x["helper"], pair(x["praise"]), exact(x["praise"]), pair(x["burden"], 1, 4)]
+                  for x in data["rows"]]),
+            "All helpers tried each act twice before choosing freely. The incremental estimates agreed "
+            "with a direct least-squares fit at every step on the checked histories. At zero praise value "
+            "the two fitted rules gave identical help values. A need at 4 cannot rise further.",
+            "The needs helper is told that praise is worth nothing, so the result is the assumption shown, "
+            "not found. These helpers use no expected free energy."]
+
+
+def combined():
+    data = {k: load(k)[0] for k in TITLES}
+    status = json.loads((OUT / "CURRENT_STATUS.json").read_bytes())
+    assert list(status["families"]) == list(TITLES)
+    parts = [LIMIT, "# V34 · Fair rivals",
+             "A habit can produce the same favorite act as a channel. A first meeting separates them "
+             "in this world. With experience, even an observer who knows the rules sometimes needs "
+             "dozens of choices. A misleading cue can make the channel costly.",
+             "## What each rule remembers",
+             "Status, Belonging, Knowledge, Nest and the body have a target level of 4. In E–G each starts "
+             "at 3. A two-level loss hits Status or Belonging. R is an act that can be contested at its "
+             "source. S is an absence that another must undo. Push and call each cost .2. Waiting or "
+             "going round is free. In E and F every obstacle action succeeds and repairs nothing.",
+             "- **o** remembers no bias. Precision is 4.\n"
+             "- **a** uses total weighted squared shortfall to set precision to four times the exponential "
+             "of minus that score divided by twenty.\n"
+             "- **c** keeps the event channel. RAGE favors push and SADNESS favors call. The bonus enters "
+             "the log prior until closure.\n"
+             "- **e** combines a’s precision with the channel and hit need. SADNESS after a Status loss "
+             "gives half the bonus. All other open channels use the full bonus.\n"
+             "- **f1** counts its own acts separately under R, S and no active event. Each count begins "
+             "at one. Its prior is the fraction for each act under the current key.\n"
+             "- **f2** starts at zero and moves the chosen value one tenth toward restoration less cost. "
+             "At bonus 1.5 the log prior is 2.5 times that value, scaled in proportion at other bonuses.",
+             "In G all four agents also keep the same Bayesian belief about control. H remembers the "
+             "returns to searching the cued kind and the other kinds. I compares mean reported pleasure "
+             "with two rules that estimate a separate weight for each need. Neither H nor I uses the "
+             "one-step policy model. The drive and two need-keyed variants from V33 are outside these rosters.",
+             "## Tables and decisions",
+             "Each link opens the full table, including repeat settings and checks. Here parentheses give "
+             "standard deviations across twenty worlds. E–G have 200 people or runs per world and condition. "
+             "A dash marks a learned distribution without a fixed exact share."]
+
+    def head(k):
+        verdict = " · ".join(key + (" met" if passed else " not met")
+                             for key, passed in data[k]["registrations"].items())
+        return f"### [{k} · {TITLES[k]}]({k}.md) — {verdict}"
+
+    parts.extend([head("E"),
+                  "At a first meeting only c and e favor the channel act. Both learners acquire a lead after "
+                  "80 paid episodes. The value learner loses more than half of it without payment while "
+                  "the channel rules remain fixed. The table gives push less call in points after R, at "
+                  "bonus 1.5 and 80 paid episodes. The training world pays push after R and call after S.",
+                  grid(["Rule", "First", "Exact", "Fortieth", "Exact", "Total cost", "Exact"],
+                       [[z["agent"], *[v for step in ("1", "40") for v in
+                         (pair(z["at"][step]["lean"]), exact(z["at"][step]["lean"]))],
+                         pair(z["total_cost"], 1), exact(z["total_cost"], 1)]
+                        for z in data["E"]["rows"] if z["bonus"] == 1.5 and z["arm"] == "R" and z["U"] == 80]),
+                  head("F"),
+                  "At bonus 1.5 a two-rule observer reached 80% for o against c at 20 choices and for o "
+                  "against a at 80. The table instead asks for a name among all six after 20 paid episodes. "
+                  "Accuracy is in percent. The observer knows the starting tables and each event kind. "
+                  "The one-choice exact column integrates over kinds and acts given the starting tables.",
+                  grid(["Choices", "Six-way correct (%)", "Exact (%)", "Most confused"],
+                       [[x["n"], pair(x["accuracy"]), exact(x["accuracy"]), " and ".join(x["confused"])]
+                        for x in data["F"]["rows"] if x["bonus"] == 1.5]),
+                  head("G"),
+                  "Even plain usually pushed before calling when a contestable cue was wrong. At .75 "
+                  "reliability the channel raised the push share at a closing threshold of .1 and lowered "
+                  "it at .5. Rows show misleading R cues at the middle bonus and a .5 push chance. "
+                  "Push first excludes runs missing either act. Both measures are percentages.",
+                  grid(["Rule", "Reliability", "Close", "Push first", "Exact", "Push share", "Exact", "Omitted"],
+                       [[x["agent"], x["r"], x["close"], pair(x["push_first"]), exact(x["push_first"]),
+                         pair(x["push_share"]), exact(x["push_share"]), x["omitted_count"]]
+                        for x in data["G"]["rows"] if x["bonus"] == 1.5 and x["chance"] == .5 and x["cue"]
+                        and not x["truth"] and x["r"] in (.9, .75) and x["agent"] in ("o", "c")
+                        and x["close"] in (.1, .5)]),
+                  "A case where the channel lost comes from the repeat with a .3 push chance. At chance-level "
+                  "cues, bonus 3 and closure at .1, e restored 0.152 fewer net levels than a after costs. "
+                  "The independent calculation gives a loss of 0.148. These sizes depend on the chosen costs and chances.",
+                  head("H"),
+                  "Searching the cued kind first helps at .9 reliability and hurts at zero. All searchers "
+                  "tie with a full menu. Each row gives worth relative to full search for 20,000 situations, "
+                  "with six inspections out of 64. The habit has seen 200 earlier full menus.",
+                  grid(["Cue accuracy", "Even", "Exact", "Channel", "Exact", "Habit", "Exact"],
+                       [[x["rho"], *[v for k in ("even", "channel", "habit200") for v in
+                         (pair(x[k], 1, 4), exact(x[k], 1, 4))]]
+                        for x in data["H"]["rows"] if x["M"] == 64 and x["K"] == 6]),
+                  head("I"),
+                  "At the largest praise payment the one-number helper kept praising while unmet needs "
+                  "remained. The needs helper assigns praise zero worth by instruction. Rows give late "
+                  "praise percentages and final weighted shortfall for 2,000 people per helper. Lower scores are better.",
+                  grid(["Helper", "Praise at steps 41–60 (%)", "Exact (%)", "Final score"],
+                       [[x["helper"], pair(x["praise"]), exact(x["praise"]), pair(x["burden"], 1, 3)]
+                        for x in data["I"]["rows"] if x["p"] == 2]),
+                  "## Checks and limits",
+                  f"All five families replayed identically. The charge including allowances was "
+                  f"{status['charged_cpu_seconds']:.2f} CPU-seconds out of 28,800. "
+                  "Zero bonus made c match o and e match a. Untrained learners matched plain. "
+                  "The independent calculation matched the one-step scores within 1e-11. "
+                  "The empty search history matched even search. Needs at their ceiling had no remaining "
+                  "gain. The full-menu arithmetic correction and unchanged trace are recorded with H.",
+                  "Every difference was put there. Which rule people use, whether a channel directs search, "
+                  "and what could be learned under a different upbringing remain open. The observer has "
+                  "more information than a real study would. [Design and choices](README.md) · "
+                  "[Checked families](../../../results/v34/CURRENT_STATUS.json)",
+                  "## For an outside reader",
+                  "~~~text\n"+LIMIT+"\n"
+                  "Two agents can favor the same act for different reasons.\n"
+                  "One starts with a response to the event. The other learns from its own history.\n"
+                  "Seeing just the favorite act after training cannot tell us which happened.\n"
+                  "At a first meeting only the built-in response gives one paid act an edge.\n"
+                  "A learner that counts rewards soon loses that edge when the rewards stop.\n"
+                  "A learner that counts its own choices can keep it.\n"
+                  "Even without a channel, failed attempts can turn pushing into asking for help.\n"
+                  "When a cue misleads, following it can cost more than it earns.\n"
+                  "With limited search, looking in the wrong place first can also lower the payoff.\n"
+                  +LIMIT+"\n~~~"])
+    (DOC / "THEORY_RETURN.md").write_text("\n\n".join(parts)+"\n", encoding="utf-8", newline="\n")
+
+
 def file(letter):
     data, v = load(letter)
     registrations = " · ".join(f"**{k} {'met' if value else 'not met'}**"
@@ -223,4 +354,7 @@ def file(letter):
 
 
 if __name__ == "__main__":
-    file(sys.argv[1])
+    if sys.argv[1] == "all":
+        combined()
+    else:
+        file(sys.argv[1])
