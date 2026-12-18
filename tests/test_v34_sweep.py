@@ -61,4 +61,14 @@ def decide(line, z, x):
             assert all(abs(r["mean"]-r["exact"]) <= .054 for r in points.values())
         assert z["crossings"] == hits
         return (hits["o/a"] or float("inf")) > (hits["o/c"] or float("inf"))
+    if line in ("G1", "G2"):
+        for row in z["rows"]:
+            assert len(row["eligible"]) == 20 and min(row["eligible"]) > 0
+            assert row["omitted"]["mean"] == pytest.approx(1-sum(row["eligible"])/(20*x["n"]))
+            for key, tol in (("push_first", .12), ("push_share", .054), ("omitted", .054)):
+                assert abs(row[key]["mean"]-row[key]["exact"]) <= tol
+        a, b = z["rows"]
+        if line == "G1":
+            return min(a["push_first"]["mean"], b["push_first"]["mean"]) > x["cut"]
+        return a["push_share"]["mean"] > b["push_share"]["mean"]
     raise ValueError(line)
