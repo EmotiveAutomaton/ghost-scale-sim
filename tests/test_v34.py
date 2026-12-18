@@ -66,3 +66,18 @@ def test_g_all_strata_and_weighting():
             prefix = tuple(z[k] for k in keys)
             assert z["net"][kind] == pytest.approx(amounts[prefix+(z["agent"], kind)]
                                                    - amounts[prefix+(z["base"], kind)])
+
+
+def test_h_full_tie_and_initial_trace():
+    data, receipt = load("H")
+    earlier = json.loads((OUT / "diagnostics/H_initial_VALIDITY.json").read_bytes())
+    assert earlier["trace"] == receipt["trace"]
+    assert earlier["aggregate"] == sha256((OUT / "diagnostics/H_initial_CELLS.json").read_bytes()).hexdigest()
+    assert len(data["rows"]) == 32
+    for z in data["rows"]:
+        assert z["even"] == z["habit0"]
+        if z["M"] == z["K"]:
+            for k in ("even", "habit0", "habit20", "habit200", "channel", "full"):
+                assert z[k] == dict(mean=1, sd=0, exact=1)
+        else:
+            assert ([z["M"], z["K"], z["rho"]] in data["below"]) == (z["channel"]["mean"] < z["even"]["mean"])

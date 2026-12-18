@@ -51,6 +51,19 @@ conditional means with an independent finite-state calculation that
 integrates over need, act and outcome. G1 and G2 use the main push
 chance of .5. Show the other two chances as sensitivity checks.
 
+## Decisions before H
+
+By symmetry name the cued kind first. A wrong cue leaves the good kind
+uniform among the seven others. Use a common uniform random ordering,
+then move the favored kinds ahead in that order. With the whole menu
+available, take its maximum regardless of history. Group 100 independent
+histories in twenty worlds of five histories, each covering 200 situations.
+Compute ratios of mean worth to mean full worth. For an independent check,
+integrate the maximum of a mixture of shifted and ordinary normals given
+the number of good options. Average over hypergeometric counts and, for
+habit, the binomial number of correct training cues and the normal
+difference between training means.
+
 ## Evidence
 
 For every family, use independent original and replay processes, single

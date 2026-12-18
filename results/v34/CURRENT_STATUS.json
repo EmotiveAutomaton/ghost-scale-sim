@@ -1,6 +1,6 @@
 {
   "ceiling_cpu_seconds": 28800,
-  "charged_cpu_seconds": 325.75,
+  "charged_cpu_seconds": 421.15625,
   "families": {
     "E": {
       "checked": true,
@@ -28,6 +28,16 @@
       },
       "aggregate": "e09340fd058bf82a7e58c966e619a63c6afa35335f01bdaf7f7baad7f6cac2dd",
       "report": "cf32b9fbaf0acbd4e4b1a2f69df5414a061bcbd6c9f3d120028de70fb4953760"
+    },
+    "H": {
+      "checked": true,
+      "registrations": {
+        "H1": true,
+        "H2": true,
+        "H3": true
+      },
+      "aggregate": "b07076df602a4986567f3bb760d334fca05e3fa5a3e188af66e4fc0c80b8af19",
+      "report": "40509b4ed6a84b50b04815cdc202effe36205a1ac340fa5d385d735e97365b64"
     }
   }
 }

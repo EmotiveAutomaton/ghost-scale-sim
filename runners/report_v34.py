@@ -160,6 +160,42 @@ def section_g(data):
             "with them. Every rule updates the same belief. A channel that alters belief is outside this design."]
 
 
+def section_h(data):
+    old = json.loads((OUT / "diagnostics/H_initial_VALIDITY.json").read_bytes())
+    _, checked = load("H")
+    assert old["trace"] == checked["trace"]
+    below = []
+    for m in (64, 256):
+        for k in (6, 12, 24, m):
+            losses = [str(r) for size, n, r in data["below"] if (size, n) == (m, k)]
+            below.append([m, k, ", ".join(losses) or "none"])
+    names = ("even", "channel", "habit0", "habit20", "habit200", "full")
+    return ["Does a cue help when the whole menu cannot be searched? With 64 options, six inspections "
+            "and a cue right 90% of the time, searching its kind first returned 81.36% of the mean full "
+            "value, against 55.60% for even search. When the cue always misled, those figures were 47.67% "
+            "and 55.06%. Learning from 200 full menus let the habit searcher avoid that loss.",
+            "H1 compares the reliable cue with even search at six inspections. H2 tests every limited "
+            "search with an always-wrong cue and all full-menu ties. H3 compares the trained habit with "
+            "the channel at .9 and with even search at zero, with a .02 allowance.",
+            "Each row uses 20,000 situations. The numbers give mean attained worth divided by mean full "
+            "worth, with standard deviation over twenty groups of five independent histories, followed by "
+            "the integrated expectation. Each history serves 200 situations. Habit columns give the number "
+            "of earlier full menus. No expected free energy enters this search.",
+            grid(["Menu", "Inspected", "Cue accuracy", "Even", "Channel", "Habit 0", "Habit 20", "Habit 200", "Full"],
+                 [[x["M"], x["K"], x["rho"], *[pair(x[k], 1, 4)+" · "+exact(x[k], 1, 4) for k in names]]
+                  for x in data["rows"]]),
+            "Cue accuracies at which channel search returned less than even search in the sample. At .125 "
+            "the named kind is random. Concentrating the search can still reduce the chance of seeing a "
+            "good option compared with sampling across kinds.",
+            grid(["Menu", "Inspected", "Channel below even"], below),
+            "The untrained habit matched even search exactly. Every full-menu maximum matched. "
+            "The [initial arithmetic check](../../../results/v34/diagnostics/H_initial_CELLS.json) used two "
+            "summation orders for the same mean and failed exact equality by at most four parts in 10¹⁶. "
+            "Using one common vector of means restored the identity. The sampled trace hash was unchanged.",
+            "The idea that a channel specifies where to search first is an interpretation. The book gives "
+            "no such rule and the curator has not ruled on it."]
+
+
 def file(letter):
     data, v = load(letter)
     registrations = " · ".join(f"**{k} {'met' if value else 'not met'}**"
