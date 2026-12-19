@@ -7,7 +7,8 @@ worlds. [Design and limits](docs/versions/v35-search-and-control/README.md)
 · [Opening status](results/v35/CURRENT_STATUS.json).
 The [first continuation](docs/versions/v35-search-and-control/CONTINUATION.md)
 tests reversal, memory swaps, larger populations, observer calibration and the
-cost of clearer observations.
+cost of clearer observations. The [matched rival tests](docs/versions/v35-search-and-control/RIVALS.md)
+compare four learned controllers and freeze the response profiles before interpretation.
 
 The [V34 sensitivity sweep](docs/versions/v34-fair-rivals/SWEEP_RETURN.md) changes one number at a time. Reliable cues helped limited search and experienced habits stayed within the stated margins at every tested setting. Eight other comparisons changed at least once. All ten original decisions stand.
 
