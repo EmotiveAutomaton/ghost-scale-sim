@@ -6,12 +6,14 @@ Can a response trained in private work immediately when an audience appears?
 
 Compare the first unpracticed source descendant against fixed, neural, random and local alternatives chosen on development reward. Costs are negative returns.
 
-**SCREEN · DESCRIPTIVE ONLY**
+**PRIMARY · DESCRIPTIVE ONLY**
 
 The gain is comparator loss less candidate loss. C uses negative selective return as loss. B uses the two removal effects. Intervals resample whole fits and world blocks together, with 2,000 paired draws. Repeated worlds across fits count once for the world denominator.
 
 |Group|Transfer|Candidate|Comparator|Gain|95% interval|Paired evaluations|CPU seconds per group|
 |---|---|---:|---:|---:|---|---:|---:|
+|core-primary|graph|-1.5051|-1.5217|-0.016543|[-0.030655, -0.0042503]|12800|23.1|
+|core-primary|roles|-1.1967|-1.2|-0.0032939|[-0.035437, 0.031423]|12800|23.1|
 |core-screen|graph|-1.4713|-1.4983|-0.026979|[-0.078165, 0.0094043]|400|1.4|
 |core-screen|roles|-1.3368|-1.3105|+0.02629|[-0.011158, 0.0845]|400|1.4|
 

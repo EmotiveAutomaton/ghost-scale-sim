@@ -27,6 +27,23 @@ def test_bank_qualifiers():
     assert all(j["blocks"]==16 and j["n"]==50 for j in rows)
 
 
+def test_public_block_reconstruction():
+    from runners.run_v36 import BASE
+    from runners.contrast_v36 import verify
+    from ghostscale.validation.soundingline.v36.protocol import sha
+    folder=BASE/"results/v36"
+    count,diagnostics=verify(folder)
+    assert count>=18
+    assert encode(diagnostics)==encode(read(folder/"DIAGNOSTICS.json"))
+    assert read(folder/"J_VALIDITY.json")["stage"]=="SEALED"
+    for claim in read(BASE/"docs/theory/CLAIMS.json")["claims"]:
+        if claim["id"] in ("G-V36-SCREEN-1","G-V36-CORE-1"):
+            assert sha(BASE/claim["source_file"])==claim["source_sha256"]
+    data=read(folder/"SCENE.json")
+    for arm in data["trajectories"].values():
+        assert arm["ordinary"]["series"][:2]==arm["obscured"]["series"][:2]
+
+
 def test_reserve_replay_and_lesion(tmp_path):
     j=next(x for x in roster("x","pilot") if x["group"]=="R6-A")
     j["levels"]=[3,4]

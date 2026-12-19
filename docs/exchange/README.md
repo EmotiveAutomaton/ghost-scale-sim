@@ -1,5 +1,10 @@
 # Sounding Line exchange index
 
+[V36 core transfer results](../versions/v36-paragons-and-overlays/PRIMARY_RETURN.md)
+record G-V36-CORE-1. The [opening publication receipt](NS1/G/dec19c/01-bind/RECEIPT.json)
+records the public commit. The V35 sender index remains byte-bound by its
+earlier manifest. This index carries the new pointer to preserve that record.
+
 [December 19 · V36 opening](../versions/v36-paragons-and-overlays/THEORY_RETURN.md)
 records G-V36-SCREEN-1. The [local NS1.2 inventory](NS1/G/dec19c/01-bind/INDEX.md)
 contains only independently checked fixtures. It records no recipient action.

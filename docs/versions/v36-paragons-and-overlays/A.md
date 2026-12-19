@@ -6,12 +6,14 @@ Moving a cup and looking ahead together could lower eight-step cost.
 
 A development-selected joint dictionary competes with the better dense or separate-head decoder.
 
-**SCREEN · DESCRIPTIVE ONLY**
+**PRIMARY · DESCRIPTIVE ONLY**
 
 The gain is comparator loss less candidate loss. C uses negative selective return as loss. B uses the two removal effects. Intervals resample whole fits and world blocks together, with 2,000 paired draws. Repeated worlds across fits count once for the world denominator.
 
 |Group|Transfer|Candidate|Comparator|Gain|95% interval|Paired evaluations|CPU seconds per group|
 |---|---|---:|---:|---:|---|---:|---:|
+|core-primary|graph|6.1697|7.5871|+1.4174|[1.0168, 1.862]|12800|377.6|
+|core-primary|roles|6.9356|8.1331|+1.1975|[0.75683, 1.6587]|12800|377.6|
 |core-screen|graph|10.181|12.205|+2.0245|[-0.64088, 4.3517]|400|10.8|
 |core-screen|roles|10.298|12.751|+2.4536|[0.18613, 4.2438]|400|10.8|
 

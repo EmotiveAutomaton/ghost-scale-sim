@@ -1,7 +1,8 @@
 # Ghost Scale Simulation
 
 [V36 · Paragons and overlays](docs/versions/v36-paragons-and-overlays/README.md)
-is running in constructed worlds. [Opening return](docs/versions/v36-paragons-and-overlays/THEORY_RETURN.md)
+is running in constructed worlds. [First primary results](docs/versions/v36-paragons-and-overlays/PRIMARY_RETURN.md)
+· [Opening screen](docs/versions/v36-paragons-and-overlays/THEORY_RETURN.md)
 · [Scope and missing controls](docs/versions/v36-paragons-and-overlays/SCOPE.md)
 · [Checked snapshot](results/v36/CURRENT_STATUS.json).
 

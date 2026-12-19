@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
+The [first primary return](PRIMARY_RETURN.md) compares the nine core studies on fresh panels. The [reserve registration](RESERVE.md) describes the later tests.
+
 [Opening operating account](OPERATIONS.md) · [Implemented comparisons and limits](SCOPE.md) · [Family dispositions](../../../results/v36/DISPOSITIONS.json)
 
 Someone carrying a full cup through a crowd may slow down and look more carefully at once. Could learning those adjustments together help in a different room? The rival learns them separately with the same observations. We also test whether an old routine returns under pressure and whether learning to avoid a partner later helps in assisting them.

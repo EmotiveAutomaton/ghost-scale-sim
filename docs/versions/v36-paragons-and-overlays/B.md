@@ -6,12 +6,14 @@ How much more does losing one row cost when a partner shares the consequences?
 
 Subtract the seven-versus-eight row cost difference in Env-1 from that in Env-2. Both refits start afresh.
 
-**SCREEN · DESCRIPTIVE ONLY**
+**PRIMARY · DESCRIPTIVE ONLY**
 
 The gain is comparator loss less candidate loss. C uses negative selective return as loss. B uses the two removal effects. Intervals resample whole fits and world blocks together, with 2,000 paired draws. Repeated worlds across fits count once for the world denominator.
 
 |Group|Transfer|Candidate|Comparator|Gain|95% interval|Paired evaluations|CPU seconds per group|
 |---|---|---:|---:|---:|---|---:|---:|
+|core-primary|graph|-0.018507|0.00075302|+0.01926|[-0.084727, 0.12768]|12800|547.0|
+|core-primary|roles|-0.037032|-0.021609|+0.015423|[-0.06862, 0.10779]|12800|547.0|
 |core-screen|graph|1.8589|1.963|+0.10412|[-0.47896, 0.85428]|400|14.9|
 |core-screen|roles|2.295|1.9258|-0.3692|[-1.3648, 0.37152]|400|14.9|
 

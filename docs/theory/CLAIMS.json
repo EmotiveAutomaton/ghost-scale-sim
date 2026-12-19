@@ -1,6 +1,29 @@
 {
   "claims": [
     {
+      "id": "G-V36-CORE-1",
+      "claim_kind": "method",
+      "allowed_wording": "In the opening V36 primary the two-bit joint response cost less than the selected continuous rival. The direct lookup comparison and evasion versus neutral prediction remained uncertain on both transfers.",
+      "estimate": {
+        "paired_per_transfer": 12800,
+        "worlds_per_transfer": 800,
+        "joint_gain": [1.4174, 1.19751],
+        "gain_over_lookup": [0.1123, -0.0671],
+        "evasion_examples_saved": [1.85687, -0.36484],
+        "confirmation": false
+      },
+      "control_status": "primary replays passed, matched-resource and identification gates open",
+      "architecture": "two-bit response mixtures and continuous readouts with unequal parameter and latency costs",
+      "assumed_choice_model": "cost-trained policies and supervised destination observations",
+      "reader": "constructed worlds only",
+      "source_file": "docs/versions/v36-paragons-and-overlays/PRIMARY_RETURN.md",
+      "source_line": 7,
+      "source_sha256": "c3441ba374d1e534452be00c639c6d6f38b8f1c1f9a8f8706e57cbb88c100278",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-SCREEN-1",
       "claim_kind": "method",
       "allowed_wording": "In the two constructed opening screens direct lookup cost slightly less than the joint two-bit response. Evasion showed no clear advantage over neutral prediction. Old-route expression stayed at ceiling during release.",
@@ -318634,5 +318657,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-19T11:16:01+00:00"
+  "updated": "2026-12-19T11:30:50+00:00"
 }

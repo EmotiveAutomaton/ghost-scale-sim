@@ -6,12 +6,14 @@ When the check becomes unnecessary, does surprise bring back the particular move
 
 Compare the change in trained minus obsolete route share against the closest rival on development choices before the disturbance.
 
-**SCREEN · DESCRIPTIVE ONLY**
+**PRIMARY · DESCRIPTIVE ONLY**
 
 The gain is comparator loss less candidate loss. C uses negative selective return as loss. B uses the two removal effects. Intervals resample whole fits and world blocks together, with 2,000 paired draws. Repeated worlds across fits count once for the world denominator.
 
 |Group|Transfer|Candidate|Comparator|Gain|95% interval|Paired evaluations|CPU seconds per group|
 |---|---|---:|---:|---:|---|---:|---:|
+|core-primary|graph|0|0|+0|[0, 0]|12800|192.2|
+|core-primary|roles|0|0|+0|[0, 0]|12800|192.2|
 |core-screen|graph|0|0|+0|[0, 0]|400|2.4|
 |core-screen|roles|0|0|+0|[0, 0]|400|2.4|
 

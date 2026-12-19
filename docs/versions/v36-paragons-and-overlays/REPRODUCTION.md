@@ -13,7 +13,11 @@ Use the repository scientific environment, from the child repository. Respect th
 .venv/Scripts/python.exe -B -m runners.run_v36 --workers auto --wave 1 --continue-ready
 .venv/Scripts/python.exe -B -m runners.check_v36 --verified
 .venv/Scripts/python.exe -B -m runners.report_v36 all
+.venv/Scripts/python.exe -B -m runners.contrast_v36
+.venv/Scripts/python.exe -B -m runners.scene_v36 --render-only
 ```
+
+The last two commands work from the public block tables and saved trajectory. To regenerate the trajectory from external weights use the scene command without the rendering flag. Its hardware timing sample will vary. The reserve measurement command is `-m runners.reserve_v36 --qualify` in a free slot. The finite handoff uses `--after-controller` with the current native opening PID. Only one handoff may own that wait. It can take the existing owner lock after a clean opening drain. Its `--resume` route checks the frozen registration and remaining ledger. Never requalify an existing run.
 
 Registration was incremental. The first four families ran while the next five were tested. The checked source manifest and private control are required for live dispatch. Storage follows the owner's existing external evidence policy. T0 is fixed. The control contains the packet hash, gear, CPU count, GPU flag and epoch cutoff. Pausing new starts, stopping a live job and starting another allocation are separate actions.
 
