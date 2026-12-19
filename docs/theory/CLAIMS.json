@@ -1,6 +1,29 @@
 {
   "claims": [
     {
+      "id": "G-V36-SCREEN-1",
+      "claim_kind": "method",
+      "allowed_wording": "In the two constructed opening screens direct lookup cost slightly less than the joint two-bit response. Evasion showed no clear advantage over neutral prediction. Old-route expression stayed at ceiling during release.",
+      "estimate": {
+        "paired_per_transfer": 400,
+        "worlds_per_transfer": 100,
+        "joint_cost": [10.181, 10.298],
+        "lookup_cost": [10.0446, 9.9071],
+        "evasion_examples_saved": [-3.08, -0.0225],
+        "confirmation": false
+      },
+      "control_status": "exact checks and screen replays passed, full claim gates open",
+      "architecture": "constructed controllers under different effective information rates",
+      "assumed_choice_model": "cost-trained actions, cached routines and supervised destination labels",
+      "reader": "simulated trajectories only",
+      "source_file": "docs/versions/v36-paragons-and-overlays/THEORY_RETURN.md",
+      "source_line": 9,
+      "source_sha256": "955b316588fe47d0d368842d78afbeae3a647128553140d5e71df20d7793ac0e",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "allowed_wording": "Does a root or function cue improve root recovery beyond leaf evidence? R4 nominates a 0.99-reliable root cue with no observed leaves after two complete burn-ins: root log-loss gain is 0.64312 nats, with a descriptive 95% interval of 0.62467–0.66157. All 90 settings and 184,320 cases pass reconstruction and full replay; the 20 neutral-cue settings remain exact zeros. This is a constructed-method discovery, not confirmation or evidence about people.",
       "architecture": "miniature, architecture untested",
       "assumed_choice_model": "Supplied finite synthetic observation laws; see source report",
@@ -318611,5 +318634,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-16T20:14:21.903042+00:00"
+  "updated": "2026-12-19T11:16:01+00:00"
 }

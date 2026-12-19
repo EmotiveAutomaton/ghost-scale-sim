@@ -1,5 +1,10 @@
 # Ghost Scale Simulation
 
+[V36 · Paragons and overlays](docs/versions/v36-paragons-and-overlays/README.md)
+is running in constructed worlds. [Opening return](docs/versions/v36-paragons-and-overlays/THEORY_RETURN.md)
+· [Scope and missing controls](docs/versions/v36-paragons-and-overlays/SCOPE.md)
+· [Checked snapshot](results/v36/CURRENT_STATUS.json).
+
 [V35 · Search and control](docs/versions/v35-search-and-control/WEEKEND_RETURN.md)
 records 46 replayed jobs. At matched information rates the harder world
 showed no reliable additional benefit from hard routing.

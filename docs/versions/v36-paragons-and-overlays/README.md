@@ -1,0 +1,11 @@
+This is a demonstration in a made world, not evidence about people.
+
+# V36 · Can a reusable response coordinate perception and action?
+
+[Opening operating account](OPERATIONS.md) · [Implemented comparisons and limits](SCOPE.md) · [Family dispositions](../../../results/v36/DISPOSITIONS.json)
+
+Someone carrying a full cup through a crowd may slow down and look more carefully at once. Could learning those adjustments together help in a different room? The rival learns them separately with the same observations. We also test whether an old routine returns under pressure and whether learning to avoid a partner later helps in assisting them.
+
+Read the [commission](PACKET.md), [pre-outcome decisions](DESIGN_CHECK.md) and [run guide](REPRODUCTION.md). The [return](THEORY_RETURN.md) distinguishes checks, screens, held comparisons and omissions. The [machine record](../../../results/v36/CURRENT_STATUS.json) is a snapshot. A scheduled comparison has no evidential weight until checked.
+
+Parent 073e7b58c02f7889017bdea53d0caf53e7778ccd. Opening clock 2026-12-19 10:52:57 UTC. First operating account by 16:52 UTC on Saturday, first scientific return by 10:52 UTC Sunday. Sunday closes starts at 14:00 UTC, parks science at 15:30, freezes at 16:15 and closes at 17:00. The later reserve horizon needs separate authority.

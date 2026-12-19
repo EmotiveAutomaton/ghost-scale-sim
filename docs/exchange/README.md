@@ -1,5 +1,9 @@
 # Sounding Line exchange index
 
+[December 19 · V36 opening](../versions/v36-paragons-and-overlays/THEORY_RETURN.md)
+records G-V36-SCREEN-1. The [local NS1.2 inventory](NS1/G/dec19c/01-bind/INDEX.md)
+contains only independently checked fixtures. It records no recipient action.
+
 [December 19 · V35 weekend return](../versions/v35-search-and-control/WEEKEND_RETURN.md)
 links the [additional NS1 comparisons](NS1/G/continuation/INDEX.md) and the
 post-freeze interpretation. The opening files retain their earlier status.
