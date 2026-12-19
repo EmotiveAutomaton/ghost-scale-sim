@@ -1,5 +1,11 @@
 # Ghost Scale Simulation
 
+[V35 · Search and control](docs/versions/v35-search-and-control/THEORY_RETURN.md)
+asks when retaining a separate procedure pays for its cost. The opening
+tests compare a smooth controller and a discrete one in paired physical
+worlds. [Design and limits](docs/versions/v35-search-and-control/README.md)
+· [Unit status](results/v35/CURRENT_STATUS.json).
+
 The [V34 sensitivity sweep](docs/versions/v34-fair-rivals/SWEEP_RETURN.md) changes one number at a time. Reliable cues helped limited search and experienced habits stayed within the stated margins at every tested setting. Eight other comparisons changed at least once. All ten original decisions stand.
 
 V34 asks when a learned habit can resemble an immediate response, and when following a misleading cue costs more than it earns. [Fair rivals](docs/versions/v34-fair-rivals/THEORY_RETURN.md).

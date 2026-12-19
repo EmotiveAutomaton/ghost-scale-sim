@@ -18,16 +18,28 @@ authorship and contribution records retain their original attribution.
 - Use `.venv/Scripts/python.exe` explicitly. Never synchronize that environment while
   a scientific run is using it. Verification goes in an isolated checkout.
 
-## V34 · Fair rivals, December 18
+## V35 · Search and control, December 18
 
-The current V34 packet is `docs/versions/v34-fair-rivals/PACKET.md`
-with `docs/versions/v34-fair-rivals/SWEEP_ADDENDUM.md` current after V33 D.
+Use `docs/versions/v35-search-and-control/PACKET.md` with the appended
+curator rider. The launch order specifies Gear 1. Use one below-normal
+single-thread CPU scientist, including preparation, and no accelerator.
+Read `.agents/skills/grind/SKILL.md`, the version design and the private
+V35 handoff when available. Preserve the fixed Sunday cutoffs, separate
+cost ledger and replay reserve. Freeze the design before each primary.
+Pair World-Iso and World-BioRegime in D, E, H and I. Keep names sealed
+until the response profiles are frozen. No historical verdict changes.
+V33 D, V34 and its ten-line sweep are complete. Do not restart them.
+
+## V34 · Fair rivals, December 18 · completed instructions
+
+The V34 packet was `docs/versions/v34-fair-rivals/PACKET.md`
+with `docs/versions/v34-fair-rivals/SWEEP_ADDENDUM.md` following V33 D.
 The descriptive sweep has a separate 16 CPU-hour ceiling. Use the ten
 lines named in the sweep, leaving E3 and the original words unchanged.
 File the inventory, then check, commit and push each sweep family in
 E–I order and finish the combined table. X2.3 belongs to Sounding Line.
 
-The V33 packet and its D addendum remain current alongside it. The
+The V33 packet and its D addendum ran alongside it. The
 December 18 order is E, F, G, H and I, then V33 D. V34 has its own
 eight CPU-hours in one sitting. Keep the completed runs and their checks.
 Check replay, independent closed forms and empty cells, then file and
@@ -37,9 +49,9 @@ e and f1. This demonstration does not change the claims ledger. Open
 both returns with “This is a demonstration in a made world, not evidence
 about people.”
 
-## V33 · Two agents, December 18
+## V33 · Two agents, December 18 · completed instructions
 
-The current V33 packet is `docs/versions/v33-two-agents/PACKET.md`.
+The V33 packet was `docs/versions/v33-two-agents/PACKET.md`.
 `docs/versions/v33-two-agents/ADDENDUM_D.md` replaces family D in full.
 A–C are closed under their original two-hour allocation. Sounding Line's
 public W11-AQ2-bind has landed. Release the original four-hour reservation.

@@ -1,5 +1,10 @@
 # Sounding Line exchange index
 
+[December 18 · V35 search and control](../versions/v35-search-and-control/THEORY_RETURN.md)
+links the made-world opening comparisons. The [NS1 sender index](NS1/G/INDEX.md)
+holds prepared aggregate fixtures. Publication, receipt and downstream use
+remain separate.
+
 [V34 sweep of ten comparisons](2026-12-18-ghost-v34-sweep.md) records which answers changed when one input moved. The original decisions stand.
 
 [V28 final theory return](../versions/v28-maps/THEORY_RETURN.md): G-V28-G1-1 through G-V28-G3-1 are descriptive, verified maps. G1 routes personal-history and joint-reading comparisons to Sounding Line and ToMpathy; G2 routes set-point record lengths and simple-reader symptoms to Sounding Line. [Local copy receipts](../../results/v28/EXCHANGE_STATUS.json) distinguish prepared from delivered copies.
