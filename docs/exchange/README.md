@@ -1,5 +1,11 @@
 # Sounding Line exchange index
 
+[December 19 · V35 continuation](../versions/v35-search-and-control/CONTINUATION.md)
+adds reversal and stopping comparisons for Sounding Line and observer
+controls for ToMpathy. The [opening commit](https://github.com/EmotiveAutomaton/ghost-scale-sim/commit/7c3fe3940c0a1b6e87d6d66d5d77ae99a9c83413)
+released the prepared NS1 files. Their original manifest describes the
+preparation stage. Neither recipient has supplied a receipt here.
+
 [December 18 · V35 search and control](../versions/v35-search-and-control/THEORY_RETURN.md)
 links the made-world opening comparisons. The [NS1 sender index](NS1/G/INDEX.md)
 holds prepared aggregate fixtures. Publication, receipt and downstream use
