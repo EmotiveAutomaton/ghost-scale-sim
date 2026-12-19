@@ -18,7 +18,19 @@ authorship and contribution records retain their original attribution.
 - Use `.venv/Scripts/python.exe` explicitly. Never synchronize that environment while
   a scientific run is using it. Verification goes in an isolated checkout.
 
-## V35 · Search and control, December 18
+## V36 · Paragons and overlays, December 19 · current
+
+Use `docs/versions/v36-paragons-and-overlays/PACKET.md`, its DESIGN_CHECK
+and the project grind skill. The owner requested Gear 2. The opening share
+is two below-normal, single-thread CPU workers on the workstation, without
+borrowing or a GPU. Respect tighter live limits. Keep the single dispatcher,
+immutable receipts, protected verification budget and Sunday deadlines.
+Use the V36 plan and live owner checks before resuming any unfinished IDs.
+Keep naming sealed until discovery and intervention profiles are locked.
+V35 closed at 073e7b58c0 with 46 verified jobs. Its Gear 1 order and dates
+belong to that campaign. Never reopen a historical job to fill a queue.
+
+## V35 · Search and control, December 18 · completed instructions
 
 Use `docs/versions/v35-search-and-control/PACKET.md` with the appended
 curator rider. The launch order specifies Gear 1. Use one below-normal

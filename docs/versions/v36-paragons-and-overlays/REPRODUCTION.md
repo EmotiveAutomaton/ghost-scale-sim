@@ -1,0 +1,24 @@
+This is a demonstration in a made world, not evidence about people.
+
+# V36 · Reproduction and operating record
+
+Use the repository scientific environment, from the child repository. Respect the active owner and share, including for independent numerical checks. The following are separate operations. The plan is read-only. A fixture writes its own evidence. Registration only binds eligible sources. Never launch a second dispatcher over a live lease.
+
+```powershell
+.venv/Scripts/python.exe -B -m pytest -p no:cacheprovider tests/test_gates.py tests/test_v36.py
+.venv/Scripts/python.exe -B -m runners.run_v36 --fixture all
+.venv/Scripts/python.exe -B -m runners.run_v36 --register GFAB
+.venv/Scripts/python.exe -B -m runners.run_v36 --register CDEHI
+.venv/Scripts/python.exe -B -m runners.run_v36 --plan --check-clock --check-resume
+.venv/Scripts/python.exe -B -m runners.run_v36 --workers auto --wave 1 --continue-ready
+.venv/Scripts/python.exe -B -m runners.check_v36 --verified
+.venv/Scripts/python.exe -B -m runners.report_v36 all
+```
+
+Registration was incremental. The first four families ran while the next five were tested. The checked source manifest and private control are required for live dispatch. Storage follows the owner's existing external evidence policy. T0 is fixed. The control contains the packet hash, gear, CPU count, GPU flag and epoch cutoff. Pausing new starts, stopping a live job and starting another allocation are separate actions.
+
+Each attempt has its own start, process creation time, source digest and terminal disposition. The source set is copied once per family and checked before each start. Model and block checkpoints use same-volume atomic replacement. Recovery keeps a completed block after verifying its identity and digest. An interrupted fit restarts its seed from its fixed initialization. The clean replay retrains independently from the same source and compares exact serialized bytes, including model, tape pins, per-world endpoint traces and block denominators. Recomputed means use independent summation with an absolute tolerance of 1e−10. Timing is outside the digest. The checker separately solves the planted geometry, constraint and binary identities. Reconstructing an average checks aggregation only. It cannot establish that a simulator is the right model.
+
+The three excluded measurements use distinct 40-world blocks on both transfers in one worker. Whole-job wall time also includes spawning and setup. Setup is conservatively debited from T0 at one slot. Each settled attempt is charged at least its elapsed wall time, separating measured verification CPU. Reserved time is provisional. A held control affects its own branch. The opening dispatcher never borrows a slot or relies on a scheduled return to refill.
+
+The source for each opening assay is in [the V36 package](../../../ghostscale/validation/soundingline/v36). The read-only [independent checker](../../../runners/check_v36.py) uses the original runs. For offline validation, check the compact saved block means and paired uncertainty against the versioned manifests. Large weights and traces stay in the designated evidence store. No claim of an annex registration, second backup or recipient replay follows from the local receipts.

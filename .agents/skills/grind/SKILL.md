@@ -1,9 +1,21 @@
 ---
 name: grind
-description: Build, admit, resume and verify commissioned Ghost Scale Simulation work, especially a Gear 1 launch, a queue check or a research handoff.
+description: Build, admit, resume and verify commissioned Ghost Scale Simulation work, including Gear 1 and Gear 2 launches, queue checks and research handoffs.
 ---
 
 # Ghost Scale grind
+
+For Gear 2 take the minimum of the current commission, live workstation
+ceiling, nonoverlapping share and available slots. V36 opens at two CPU
+workers and cannot exceed four even with a documented loan. Use below-normal
+priority and one numerical thread per worker. Count preparation, replay and
+verification. Inspect the real output disk and peer reservations first.
+Use one owner, independent seed shards and a single charge ledger. A free
+accelerator or idle peer grants no loan. Never extend a deadline on restart.
+For V36 run the read-only `-m runners.run_v36 --plan --check-clock --check-resume`
+before the live `--workers auto --wave 1 --continue-ready` invocation. Record
+measured coverage and any shortfall. A worker receipt alone is insufficient
+for release. Reconstruct and replay before scoring an interpretation.
 
 Use the inner repository for Git and Python. Read its AGENTS.md and current packet, then the latest private handoff, native owner, live PID and creation time, heartbeat, cutoff, remaining budget and terminal receipts. Inspect historical locks without clearing them. Follow the user's current requested gear.
 
