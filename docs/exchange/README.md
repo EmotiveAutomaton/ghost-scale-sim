@@ -1,5 +1,9 @@
 # Sounding Line exchange index
 
+[December 19 · V35 weekend return](../versions/v35-search-and-control/WEEKEND_RETURN.md)
+links the [additional NS1 comparisons](NS1/G/continuation/INDEX.md) and the
+post-freeze interpretation. The opening files retain their earlier status.
+
 [December 19 · V35 continuation](../versions/v35-search-and-control/CONTINUATION.md)
 adds reversal and stopping comparisons for Sounding Line and observer
 controls for ToMpathy. The [opening commit](https://github.com/EmotiveAutomaton/ghost-scale-sim/commit/7c3fe3940c0a1b6e87d6d66d5d77ae99a9c83413)

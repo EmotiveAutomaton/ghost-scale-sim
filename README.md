@@ -1,8 +1,12 @@
 # Ghost Scale Simulation
 
-[V35 · Search and control](docs/versions/v35-search-and-control/THEORY_RETURN.md)
-asks when retaining a separate procedure pays for its cost. The opening
-tests compare a smooth controller and a discrete one in paired physical
+[V35 · Search and control](docs/versions/v35-search-and-control/WEEKEND_RETURN.md)
+records 46 replayed jobs. At matched information rates the harder world
+showed no reliable additional benefit from hard routing.
+[Current status](results/v35/continuation/CURRENT_STATUS.json) ·
+[Post-freeze interpretation](docs/versions/v35-search-and-control/PROBES.md).
+The [opening](docs/versions/v35-search-and-control/THEORY_RETURN.md)
+compares a smooth controller and a discrete one in paired physical
 worlds. [Design and limits](docs/versions/v35-search-and-control/README.md)
 · [Opening status](results/v35/CURRENT_STATUS.json).
 The [first continuation](docs/versions/v35-search-and-control/CONTINUATION.md)
