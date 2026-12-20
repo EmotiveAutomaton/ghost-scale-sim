@@ -2,6 +2,14 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Reproduction and operating record
 
+## Second reserve
+
+The [R3 and R4 registration](SECOND_RESERVE.md) uses the existing opening receipts. The [qualification record](../../../results/v36/SECOND_RESERVE_MANIFEST.json) binds the source set, ordered jobs, prior charges and excluded measurements. Digests use SHA-256 of sorted compact UTF-8 JSON without a final newline. The source set hashes the original file bytes. Check the external evidence store, live owner, lease, worker creation times, stop flags and clock before recovery. A quiet dispatcher can still have a live child.
+
+The one-time `-m runners.late_v36 --qualify` step is complete. Do not repeat it. In an available Gear 1 slot, use `.venv/Scripts/python.exe -B -m runners.late_v36 --plan` to validate the original registration and inspect remaining work. Only if the owner and worker have exited, their attempts are accounted for and new starts are still allowed, resume with `.venv/Scripts/python.exe -B -m runners.late_v36 --run`. The exclusive owner reconciles interrupted attempts before dispatch. Each child checks the original model bindings, replays into a separate directory and reconstructs the retained first block. A failed group stays held. Check all complete seed groups independently before reporting effects. The opening commands below are historical.
+
+## Opening and first reserve
+
 For the first reserve, run `-m runners.audit_v36_reserve --verify` in an available Gear 1 slot with access to the evidence store. It reads the original ledger in read-only mode, checks the registered roster, inherited weights, full replay digests and first-block traces, and writes a local cache of verified block means. Then use `-m runners.report_v36_reserve` to reproduce the public descriptive tables. The original Gear 2 launch metadata stays with its historical receipts. A later Gear 1 direction limits all further work to one CPU scientist.
 
 Use the repository scientific environment, from the child repository. Respect the active owner and share, including for independent numerical checks. The following are separate operations. The plan is read-only. A fixture writes its own evidence. Registration only binds eligible sources. Never launch a second dispatcher over a live lease.
