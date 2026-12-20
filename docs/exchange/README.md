@@ -1,5 +1,8 @@
 # Sounding Line exchange index
 
+[V36 message rates and entropy prices](../versions/v36-paragons-and-overlays/RATE_RETURN.md)
+record G-V36-RATE-1. The unrestricted result reversed the two-bit direction.
+
 [V36 core transfer results](../versions/v36-paragons-and-overlays/PRIMARY_RETURN.md)
 record G-V36-CORE-1. The [opening publication receipt](NS1/G/dec19c/01-bind/RECEIPT.json)
 records the public commit. The V35 sender index remains byte-bound by its

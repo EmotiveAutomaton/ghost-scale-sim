@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V36-RATE-1 · descriptive method.** The shared response saved 2.48 and 2.43 cost units at one bit but cost 0.28 and 0.29 more with unrestricted access. The four new entropy prices did not resolve the extra-row effect. [Results and limits](docs/versions/v36-paragons-and-overlays/RATE_RETURN.md).
+
 **G-V36-CORE-1 · descriptive method.** In the two-bit made world the joint response saved 1.42 and 1.20 cost units versus the chosen continuous rival. Four-command lookup left gains of 0.11 and −0.07 with both intervals spanning zero. Evasion transferred about as well as neutral prediction. The shortcut saw too little practice to establish relapse. [Nine primary comparisons, limits and held illustration](docs/versions/v36-paragons-and-overlays/PRIMARY_RETURN.md).
 
 **G-V36-SCREEN-1 · descriptive method.** In two generated transfers a direct four-command lookup cost slightly less than a shared response. Competitive pretraining showed no clear advantage over neutral prediction. The old action remained near ceiling, which left little room for selective return. Four refits and 100 held worlds per transfer. [Opening screens, costs and uncertainty](docs/versions/v36-paragons-and-overlays/THEORY_RETURN.md) · [Scope](docs/versions/v36-paragons-and-overlays/SCOPE.md).

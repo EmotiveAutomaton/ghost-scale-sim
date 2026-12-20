@@ -1,6 +1,34 @@
 {
   "claims": [
     {
+      "id": "G-V36-RATE-1",
+      "claim_kind": "method",
+      "allowed_wording": "The joint response cost less at one bit and more with unrestricted access on both constructed transfers. The dictionary capacity difference remained unresolved across the tested entropy prices.",
+      "estimate": {
+        "worlds_per_transfer": 800,
+        "paired_per_transfer": 12800,
+        "one_bit_gain": [
+          2.4777,
+          2.4298
+        ],
+        "unrestricted_gain": [
+          -0.27822,
+          -0.28889
+        ],
+        "confirmation": false
+      },
+      "control_status": "deterministic replay and independent reconstruction checked",
+      "architecture": "Distinct trained policies at each message ceiling. No matched-size or latency claim.",
+      "assumed_choice_model": "generated observations and simulator policies only",
+      "reader": "Development-selected dense or independent-head comparator.",
+      "source_file": "docs/versions/v36-paragons-and-overlays/RATE_RETURN.md",
+      "source_line": 5,
+      "source_sha256": "231195d95fb39ec30f60ed232af597051988bda3c7be7965c0941665bbbc129a",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-CORE-1",
       "claim_kind": "method",
       "allowed_wording": "In the opening V36 primary the two-bit joint response cost less than the selected continuous rival. The direct lookup comparison and evasion versus neutral prediction remained uncertain on both transfers.",
@@ -318657,5 +318685,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-19T11:30:50+00:00"
+  "updated": "2026-12-20T02:13:23.8818388+00:00"
 }
