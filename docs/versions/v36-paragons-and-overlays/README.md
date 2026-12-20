@@ -2,7 +2,7 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
-The [precision extension](PRECISION.md) registers one independent 32-seed replication each for B, F, G and I. Its [qualification record](../../../results/v36/PRECISION_MANIFEST.json) covers the twelve excluded pilot measurements. The opening estimates remain separate.
+The [precision return](PRECISION_RETURN.md) compares four independent 32-seed replications with their opening estimates. All 128 jobs passed the audit. [Registration](PRECISION.md) · [Excluded pilot record](../../../results/v36/PRECISION_MANIFEST.json)
 
 The [second reserve return](SECOND_RESERVE_RETURN.md) records 720 verified R3 and R4 jobs. Reliable clarification helped a weaker reader. The transfer advantage depended on the rival and on which part of the task changed. [Design](SECOND_RESERVE.md) · [Qualification record](../../../results/v36/SECOND_RESERVE_MANIFEST.json)
 

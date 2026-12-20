@@ -1,6 +1,45 @@
 {
   "claims": [
     {
+      "id": "G-V36-PRECISION-1",
+      "claim_kind": "method",
+      "allowed_wording": "Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice.",
+      "estimate": {
+        "primary_jobs": 128,
+        "fits_per_family": 32,
+        "worlds_per_transfer": 800,
+        "graph_then_roles": {
+          "coupled_refit_cost": [
+            -0.01113,
+            -0.013493
+          ],
+          "first_use_gain": [
+            -0.012772,
+            0.01853
+          ],
+          "examples_saved": [
+            -1.987187,
+            -0.040352
+          ],
+          "inspection_gain_nats": [
+            0.007376,
+            0.034783
+          ]
+        },
+        "pooled_with_opening": false
+      },
+      "control_status": "Exact replay, raw sums, independent crossed estimates and simultaneous intervals checked.",
+      "architecture": "Independent B, F, G and I seed groups with the unchanged opening operators.",
+      "assumed_choice_model": "Generated observations and simulated policies only.",
+      "reader": "Availability of inspection destinations compared on the first free repair.",
+      "source_file": "docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md",
+      "source_line": 5,
+      "source_sha256": "39b5e0cbca558a3613b4578366a418d53aee27f02967b2b32122e187ee60aec0",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-RESERVE-2",
       "claim_kind": "method",
       "allowed_wording": "Reliable clarification helped a weaker simulated reader. Evasion pretraining helped versus scratch after motor remapping and hurt under changed dynamics. Neither transfer resolved an advantage over neutral prediction.",

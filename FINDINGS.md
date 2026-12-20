@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V36-PRECISION-1 · descriptive method.** Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice. [Independent replications, costs and limits](docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md).
+
 **G-V36-RESERVE-2 · descriptive method.** At 90% reliability a simulated reader benefited from paid clarification but still lost to direct prediction. Against a fresh start, evasion pretraining helped after a motor remapping and hurt when dynamics changed. The comparison with equal neutral pretraining remained unresolved. [R3 and R4 results and limits](docs/versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md).
 
 **G-V36-RESERVE-1 · descriptive method.** With repeated shortcut practice, one surprise example restored the old action from under 5% to over 95% on both transfers. A competing context rule reproduced it exactly. No-release conditions lack a free action to score. [Results and limits](docs/versions/v36-paragons-and-overlays/RESERVE_RETURN.md).

@@ -1,5 +1,7 @@
 # Sounding Line exchange index
 
+**G-V36-PRECISION-1 · descriptive method.** Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice. [Independent replications, costs and limits](../versions/v36-paragons-and-overlays/PRECISION_RETURN.md).
+
 [V36 clarification and task transfer](../versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md)
 records G-V36-RESERVE-2. Questions helped the weaker reader at 90% reliability.
 Equal neutral pretraining removed the clear remapping gain seen against scratch.
