@@ -2,6 +2,12 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Reproduction and operating record
 
+## Anonymous recovery and interventions
+
+Use [the frozen comparison](ANONYMOUS.md) and [qualification record](../../../results/v36/ANONYMOUS_MANIFEST.json). The anonymous continuation holds the same V36 owner lock, carries forward the complete precision account and uses the same start cutoff and park time. The registration binds model hashes and development alignments before held panels. The first 42 pilot jobs are excluded. Do not qualify twice.
+
+Check the native owner, creation times, lease, actual free space, stop flags, ledger and scientific slots. From the inner repository, with a released slot, use `.venv/Scripts/python.exe -B -m runners.anonymous_v36 --plan` for read-only checks. Only after all owner and worker processes have exited, with valid authority and unfinished IDs, use `.venv/Scripts/python.exe -B -m runners.anonymous_v36 --run` to resume. Each attempt gets its own evidence directory. The worker checks inherited checkpoints and rebuilds separate original and replay payloads. The archive contains intervention traces, held similarities and control decisions. Results require an independent landing check. B omits the three F-only reversed-audience fields.
+
 ## Independent precision extension
 
 All 128 primary jobs and 12 excluded measurements have been checked. The following recovery instructions describe the historical run. Do not relaunch it. In a released slot with access to the evidence store run `.venv/Scripts/python.exe -B -m runners.audit_v36_precision --verify`, then `.venv/Scripts/python.exe -B -m runners.report_v36_precision` from the child repository. The audit checks the original identities, charges, stream inventory and both payloads, reconstructs every block mean and produces a private cache. Each audit has its own timestamp and elapsed time. The crossed resampling stream uses the family, `primary:precision1`, both transfers, bootstrap and replicate zero. Offline tests in `tests/test_v36_precision_landing.py` independently reconstruct the [published intervals](PRECISION_RETURN.md) using paired block weights.

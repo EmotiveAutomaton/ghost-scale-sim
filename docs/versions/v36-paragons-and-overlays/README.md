@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
+The [anonymous study](ANONYMOUS.md) asks whether the same intervention identifies a repeatable adjustment across two independently fitted controllers. The [qualification record](../../../results/v36/ANONYMOUS_MANIFEST.json) binds 42 excluded pilots and 256 registered jobs. No name has been assigned.
+
 The [precision return](PRECISION_RETURN.md) compares four independent 32-seed replications with their opening estimates. All 128 jobs passed the audit. [Registration](PRECISION.md) · [Excluded pilot record](../../../results/v36/PRECISION_MANIFEST.json)
 
 The [second reserve return](SECOND_RESERVE_RETURN.md) records 720 verified R3 and R4 jobs. Reliable clarification helped a weaker reader. The transfer advantage depended on the rival and on which part of the task changed. [Design](SECOND_RESERVE.md) · [Qualification record](../../../results/v36/SECOND_RESERVE_MANIFEST.json)

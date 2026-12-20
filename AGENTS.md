@@ -25,8 +25,9 @@ and the project grind skill. The owner returned V36 to Gear 2 after R3 and R4.
 Allow up to two below-normal CPU scientists with one numerical thread each,
 including preparation, replay and verification. No borrowing or GPU. All 357
 opening, 1,536 first reserve and 720 second reserve jobs have been checked.
-Read PRECISION.md and REPRODUCTION.md and inspect the precision ledger, live
-owner and actual slots before resuming. Use only the unfinished registered IDs.
+The 128 independent precision jobs have also landed. No precision repeats.
+Read ANONYMOUS.md and REPRODUCTION.md. Inspect the anonymous ledger,
+live owner and actual slots before resuming only unfinished registered IDs.
 Keep one dispatcher, immutable receipts, protected budget and Sunday deadlines.
 Keep naming sealed until discovery and intervention profiles are locked.
 V35 closed at 073e7b58c0 with 46 verified jobs. Its Gear 1 order and dates
