@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
+The [first reserve return](RESERVE_RETURN.md) records 1,536 verified seed jobs in R1, R2, R5 and R6. It separates shortcut practice from discovery and reports the conditions with no free choice.
+
 The [rate and entropy return](RATE_RETURN.md) completes the 357-job opening queue. The direction changed when the observation bottleneck was removed.
 
 The [first primary return](PRIMARY_RETURN.md) compares the nine core studies on fresh panels. The [reserve registration](RESERVE.md) describes the later tests.

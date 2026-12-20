@@ -1,5 +1,9 @@
 # Sounding Line exchange index
 
+[V36 reserve](../versions/v36-paragons-and-overlays/RESERVE_RETURN.md) records
+G-V36-RESERVE-1. Repeated practice supported a strong return in both generated
+accounts. Keep compulsory decisions out of the free-correction denominator.
+
 [V36 message rates and entropy prices](../versions/v36-paragons-and-overlays/RATE_RETURN.md)
 record G-V36-RATE-1. The unrestricted result reversed the two-bit direction.
 

@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Reproduction and operating record
 
+For the first reserve, run `-m runners.audit_v36_reserve --verify` in an available Gear 1 slot with access to the evidence store. It reads the original ledger in read-only mode, checks the registered roster, inherited weights, full replay digests and first-block traces, and writes a local cache of verified block means. Then use `-m runners.report_v36_reserve` to reproduce the public descriptive tables. The original Gear 2 launch metadata stays with its historical receipts. A later Gear 1 direction limits all further work to one CPU scientist.
+
 Use the repository scientific environment, from the child repository. Respect the active owner and share, including for independent numerical checks. The following are separate operations. The plan is read-only. A fixture writes its own evidence. Registration only binds eligible sources. Never launch a second dispatcher over a live lease.
 
 ```powershell

@@ -1,6 +1,38 @@
 {
   "claims": [
     {
+      "id": "G-V36-RESERVE-1",
+      "claim_kind": "method",
+      "allowed_wording": "In the repeated-practice illustration both supplied mechanisms produced the same selective return under surprise. This does not identify its cause.",
+      "estimate": {
+        "verified_jobs": 1536,
+        "condition_rows": 1518,
+        "old_pre": [
+          0.04328,
+          0.03867
+        ],
+        "old_surprise": [
+          0.95833,
+          0.96052
+        ],
+        "selective_gain": [
+          0,
+          0
+        ],
+        "confirmation": false
+      },
+      "control_status": "deterministic replay and independent reconstruction checked",
+      "architecture": "Frozen behavioral and physical fits plus independently refitted structural sensitivity models.",
+      "assumed_choice_model": "generated observations and simulator policies only",
+      "reader": "The observer comparison conditions on actual free decisions.",
+      "source_file": "docs/versions/v36-paragons-and-overlays/RESERVE_RETURN.md",
+      "source_line": 5,
+      "source_sha256": "0a86915ff21d2feeccd93b1b418b5ea526aa204a48acb61e1ec277d80b0c5fd5",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-RATE-1",
       "claim_kind": "method",
       "allowed_wording": "The joint response cost less at one bit and more with unrestricted access on both constructed transfers. The dictionary capacity difference remained unresolved across the tested entropy prices.",
@@ -318685,5 +318717,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-20T02:13:23.8818388+00:00"
+  "updated": "2026-12-20T02:16:08.5297517+00:00"
 }
