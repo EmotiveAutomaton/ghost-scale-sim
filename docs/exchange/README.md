@@ -1,5 +1,9 @@
 # Sounding Line exchange index
 
+[V36 clarification and task transfer](../versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md)
+records G-V36-RESERVE-2. Questions helped the weaker reader at 90% reliability.
+Equal neutral pretraining removed the clear remapping gain seen against scratch.
+
 [V36 reserve](../versions/v36-paragons-and-overlays/RESERVE_RETURN.md) records
 G-V36-RESERVE-1. Repeated practice supported a strong return in both generated
 accounts. Keep compulsory decisions out of the free-correction denominator.

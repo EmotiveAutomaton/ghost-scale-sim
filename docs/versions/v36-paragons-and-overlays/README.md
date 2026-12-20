@@ -2,7 +2,7 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
-The [second reserve](SECOND_RESERVE.md) covers clarification under commitments and transfer between tasks. Its [qualification record](../../../results/v36/SECOND_RESERVE_MANIFEST.json) binds 12 excluded measurements and 720 planned seed jobs under Gear 1. The scientific results need a separate check after the run.
+The [second reserve return](SECOND_RESERVE_RETURN.md) records 720 verified R3 and R4 jobs. Reliable clarification helped a weaker reader. The transfer advantage depended on the rival and on which part of the task changed. [Design](SECOND_RESERVE.md) · [Qualification record](../../../results/v36/SECOND_RESERVE_MANIFEST.json)
 
 The [first reserve return](RESERVE_RETURN.md) records 1,536 verified seed jobs in R1, R2, R5 and R6. It separates shortcut practice from discovery and reports the conditions with no free choice.
 

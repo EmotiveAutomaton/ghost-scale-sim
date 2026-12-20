@@ -1,6 +1,40 @@
 {
   "claims": [
     {
+      "id": "G-V36-RESERVE-2",
+      "claim_kind": "method",
+      "allowed_wording": "Reliable clarification helped a weaker simulated reader. Evasion pretraining helped versus scratch after motor remapping and hurt under changed dynamics. Neither transfer resolved an advantage over neutral prediction.",
+      "estimate": {
+        "verified_jobs": 720,
+        "condition_rows": 684,
+        "example": "One commitment, return event, four steps, .90 reliability and no refusals. G uses the evasion source.",
+        "net_question_gain": [
+          0.017806,
+          0.04823
+        ],
+        "remapping_vs_scratch": [
+          13.124219,
+          23.79875
+        ],
+        "dynamics_vs_scratch": [
+          -36.828125,
+          -40.989844
+        ],
+        "missing_help_per_transfer": 18,
+        "confirmation": false
+      },
+      "control_status": "Paired replay, independent first-block sums, all crossed estimates and missing payoff checks passed.",
+      "architecture": "Locked D/E and G readers with separate target adaptation in G. F uses newly adapted populations and a four-way developmental rival.",
+      "assumed_choice_model": "Generated observations and simulated policies only.",
+      "reader": "Before-offer prediction, priced questions and transfer utility have separate endpoints.",
+      "source_file": "docs/versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md",
+      "source_line": 5,
+      "source_sha256": "9700fbdd8b54e084f7384ae256d28e2f26c51e9ae1c4cb250f178c53b5da81d4",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-RESERVE-1",
       "claim_kind": "method",
       "allowed_wording": "In the repeated-practice illustration both supplied mechanisms produced the same selective return under surprise. This does not identify its cause.",
