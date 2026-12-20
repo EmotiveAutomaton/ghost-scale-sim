@@ -1,6 +1,41 @@
 {
   "claims": [
     {
+      "id": "G-V36-ANONYMOUS-1",
+      "claim_kind": "method",
+      "allowed_wording": "Deleting a learned response cost more than an equally large random change in F. The same test was inconclusive in B. Smooth controllers also showed repeatable responses.",
+      "estimate": {
+        "primary_jobs": 256,
+        "calibration_panels": 1600,
+        "model_pairs_per_setting": 16,
+        "worlds_per_transfer": 800,
+        "graph_then_roles": {
+          "F_evolved_deletion_minus_random": [
+            0.0731,
+            0.0787
+          ],
+          "F_smooth_deletion_minus_random": [
+            -0.0115,
+            -0.1207
+          ],
+          "B2_mixture_deletion_minus_random": [
+            0.0565,
+            0.0516
+          ]
+        }
+      },
+      "control_status": "All full-observation calibration criteria passed. Restoration exact. Final amplitude remains a rival explanation.",
+      "architecture": "Development-selected row or hidden unit suppressed at first use. Paired equal-length random changes.",
+      "assumed_choice_model": "Frozen simulated policies and generated worlds.",
+      "reader": "Intervention profiles with anonymous mutual alignment and explicit rejection.",
+      "source_file": "docs/versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md",
+      "source_line": 5,
+      "source_sha256": "a154e76a19f5ffb425bfc6779cb5e09d16f45baf2872014b6c962e0dbd5d4c73",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-PRECISION-1",
       "claim_kind": "method",
       "allowed_wording": "Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice.",
@@ -318790,5 +318825,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-20T02:16:08.5297517+00:00"
+  "updated": "2026-12-20T12:38:15.790985+00:00"
 }

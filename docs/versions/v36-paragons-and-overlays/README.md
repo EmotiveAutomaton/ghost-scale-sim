@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
+The [anonymous return](ANONYMOUS_RETURN.md) reports 256 checked jobs. The selected F response was more vulnerable than an equal-length random change. Smooth controls also yielded stable matches. No count or name follows.
+
 The [anonymous study](ANONYMOUS.md) asks whether the same intervention identifies a repeatable adjustment across two independently fitted controllers. The [qualification record](../../../results/v36/ANONYMOUS_MANIFEST.json) binds 42 excluded pilots and 256 registered jobs. No name has been assigned.
 
 The [precision return](PRECISION_RETURN.md) compares four independent 32-seed replications with their opening estimates. All 128 jobs passed the audit. [Registration](PRECISION.md) · [Excluded pilot record](../../../results/v36/PRECISION_MANIFEST.json)

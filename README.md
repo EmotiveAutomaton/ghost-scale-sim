@@ -1,7 +1,8 @@
 # Ghost Scale Simulation
 
 [V36 · Paragons and overlays](docs/versions/v36-paragons-and-overlays/README.md)
-tests responses in constructed worlds. [Independent replications](docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md)
+tests responses in constructed worlds. [Matched interventions](docs/versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md)
+· [Independent replications](docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md)
 · [Clarification and task transfer](docs/versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md)
 · [First reserve results](docs/versions/v36-paragons-and-overlays/RESERVE_RETURN.md)
 · [Rate and entropy results](docs/versions/v36-paragons-and-overlays/RATE_RETURN.md)

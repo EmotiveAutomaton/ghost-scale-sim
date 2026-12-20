@@ -1,5 +1,7 @@
 # Reading intent: every claim this simulation has tested, under its umbrella hypotheses
 
+**G-V36-ANONYMOUS-1 · descriptive method.** Deleting a learned response cost more than an equally large random change in F. The same test was inconclusive in B. Smooth controllers also showed repeatable responses. [Matched changes, controls and limits](../versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md).
+
 **G-V36-PRECISION-1 · descriptive method.** Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice. [Independent replications, costs and limits](../versions/v36-paragons-and-overlays/PRECISION_RETURN.md).
 
 **G-V36-RESERVE-2 · descriptive method.** At 90% reliability a simulated reader benefited from paid clarification but still lost to direct prediction. Against a fresh start, evasion pretraining helped after a motor remapping and hurt when dynamics changed. The comparison with equal neutral pretraining remained unresolved. [R3 and R4 results and limits](../versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md).
