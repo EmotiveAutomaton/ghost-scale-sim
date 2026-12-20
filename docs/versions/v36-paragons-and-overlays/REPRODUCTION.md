@@ -2,6 +2,14 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Reproduction and operating record
 
+## Independent precision extension
+
+The owner returned to Gear 2 after the second reserve. The [precision registration](PRECISION.md) and [qualification record](../../../results/v36/PRECISION_MANIFEST.json) bind the original source capsules, opening intervals, stream namespace, deadlines and separate 32-seed comparison. At qualification there were 128 primary jobs. Each of four pilot jobs had three excluded measurements. No new screen or higher rate is part of this replication.
+
+Use the scientific interpreter in the inner repository. Start with the active control, original cutoff, precision status, ledger, process creation times, stop flags and external free space. The original `-m runners.run_v36 --plan --check-clock --check-resume` checks the opening. In a released slot `-m runners.precision_v36 --plan` checks the independent roster and replays the file checks for settled precision jobs. Qualification is complete. Do not repeat it. For recovery only, after owner and child exit, use `-m runners.precision_v36 --run` with the original ledger and the existing exclusive lock. The owner admits up to two single-threaded scientists. An active worker, an expired clock or a changed registration precludes a new start.
+
+At landing check each receipt and both payloads against the registered job, recompute the raw sums, then use 32 fit seeds and 16 shared world blocks per transfer for estimation. The opening 16-fit reporter cannot summarize this extension. A pilot receipt or worker completion alone does not release an estimate.
+
 ## Second reserve
 
 All 720 registered jobs have finished. The recovery notes below describe the original run. Do not repeat it. With the evidence store available and a released scientific slot, run `.venv/Scripts/python.exe -B -m runners.audit_v36_late --verify` from the child repository. It takes the exclusive owner lock, checks the read-only ledger, pinned roster, parent models, first-block traces, original and replay hashes, and rebuilds a private cache. Then run `.venv/Scripts/python.exe -B -m runners.report_v36_late` to reproduce the tables. The audit timestamp and elapsed time describe the particular verification pass. Public integrity and missing-value checks are in `tests/test_v36_second_landing.py`. The [return](SECOND_RESERVE_RETURN.md) documents the actual F comparator set.

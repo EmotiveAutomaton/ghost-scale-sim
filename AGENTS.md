@@ -21,13 +21,13 @@ authorship and contribution records retain their original attribution.
 ## V36 · Paragons and overlays, December 19 · current
 
 Use `docs/versions/v36-paragons-and-overlays/PACKET.md`, its DESIGN_CHECK
-and the project grind skill. Gear 1 supersedes the opening Gear 2 request.
-Allow one below-normal CPU scientist with one numerical thread, including
-preparation, replay and verification. No borrowing or GPU. The 357 opening
-and 1,536 first reserve jobs are complete. For R3 and R4 read SECOND_RESERVE.md
-and REPRODUCTION.md, then check the live owner and second reserve ledger.
-Use the existing registration and only resume unfinished IDs. Keep the single
-dispatcher, immutable receipts, protected budget and original Sunday deadlines.
+and the project grind skill. The owner returned V36 to Gear 2 after R3 and R4.
+Allow up to two below-normal CPU scientists with one numerical thread each,
+including preparation, replay and verification. No borrowing or GPU. All 357
+opening, 1,536 first reserve and 720 second reserve jobs have been checked.
+Read PRECISION.md and REPRODUCTION.md and inspect the precision ledger, live
+owner and actual slots before resuming. Use only the unfinished registered IDs.
+Keep one dispatcher, immutable receipts, protected budget and Sunday deadlines.
 Keep naming sealed until discovery and intervention profiles are locked.
 V35 closed at 073e7b58c0 with 46 verified jobs. Its Gear 1 order and dates
 belong to that campaign. Never reopen a historical job to fill a queue.
