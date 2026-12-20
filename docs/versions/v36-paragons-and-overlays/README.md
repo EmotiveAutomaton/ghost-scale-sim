@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Can a reusable response coordinate perception and action?
 
+The [direction control](DIRECTION.md) matches displacement and command strength together. Its [registration](../../../results/v36/DIRECTION_MANIFEST.json) carries forward the same unit selections for 96 jobs. The 18 pilot jobs are excluded from inference.
+
 The [anonymous return](ANONYMOUS_RETURN.md) reports 256 checked jobs. The selected F response was more vulnerable than an equal-length random change. Smooth controls also yielded stable matches. No count or name follows.
 
 The [anonymous study](ANONYMOUS.md) asks whether the same intervention identifies a repeatable adjustment across two independently fitted controllers. The [qualification record](../../../results/v36/ANONYMOUS_MANIFEST.json) binds 42 excluded pilots and 256 registered jobs. No name has been assigned.

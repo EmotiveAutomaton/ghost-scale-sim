@@ -2,6 +2,12 @@ This is a demonstration in a made world, not evidence about people.
 
 # V36 · Reproduction and operating record
 
+## Direction at equal effort
+
+The [new control](DIRECTION.md) retains every parent decision. The [manifest](../../../results/v36/DIRECTION_MANIFEST.json) records six sets of three excluded timings, the source hashes, parent links, stream inventory digest and pilot storage bound. No pilot score enters the comparison. The frozen inputs inherit the anonymous source set. An attempt carries both parents and a hash of the complete parent job. There is no optimization on these trials.
+
+Use the repository interpreter and one available scientific slot. Inspect the native owner, stop flags, storage and remaining clock first. Run `.venv/Scripts/python.exe -B -m runners.direction_v36 --plan` with access to the existing evidence drive. It checks archived replays and qualification. The unique dispatcher uses the same lock and limits as the preceding queues. Only when there is no live owner or child, with the clock open and unfinished registered jobs, resume using `.venv/Scripts/python.exe -B -m runners.direction_v36 --run`. Never qualify twice. Preserve interrupted attempts and original block files. A complete job requires both replays, receipt, reconstructed support and raw sums. Each F block also has a separate scalar reconstruction of all four consequence rules. Before interpretation audit the complete ledger, parent alignment bindings, measured costs and the two transfers on common support.
+
 ## Anonymous recovery and interventions
 
 All 256 primary jobs and 42 excluded pilots have finished. The launch directions below are historical. Do not restart a finished ID. In a free slot run `.venv/Scripts/python.exe -B -m runners.audit_v36_anonymous --verify` with the external archive available, then `.venv/Scripts/python.exe -B -m runners.report_v36_anonymous`. The audit checks the ledger against the registration and retained originals, replays, parents, alignments, panel decisions, raw sums, masks, timing and charges. Audit timestamps and elapsed seconds describe that pass. Offline tests in `tests/test_v36_anonymous_landing.py` verify the [public return](ANONYMOUS_RETURN.md) and rebuild its intervals from block data. The paired 2,000-draw stream uses the anonymous analysis namespace and the key `paired-crossed`. The simultaneous family comprises both transfers within one model setting. Missing support gives no estimate.
