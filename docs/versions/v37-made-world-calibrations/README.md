@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[All eight exact checks and measured C2 and G2 forecasts](EXACT.md) are available. The checks are software tests.
+
 [Z · Direction at equal effort](Z.md) carries the verified V36 study. Changing direction helped after the roles changed, even though suppressing the original response barely changed cost.
 
 A delayed reply can look like a fading change even when a simulated writer follows one fixed rule. Here we know which rule produced each record. The question is which distinctions survive the observation process.
