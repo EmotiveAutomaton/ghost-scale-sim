@@ -1,5 +1,7 @@
 # Sounding Line exchange index
 
+**G-V37-Z-1 · descriptive method.** At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm. [Costs, controls and scope](../versions/v37-made-world-calibrations/Z.md).
+
 **G-V36-PRECISION-1 · descriptive method.** Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice. [Independent replications, costs and limits](../versions/v36-paragons-and-overlays/PRECISION_RETURN.md).
 
 [V36 clarification and task transfer](../versions/v36-paragons-and-overlays/SECOND_RESERVE_RETURN.md)

@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Made-world calibrations](docs/versions/v37-made-world-calibrations/README.md) studies how much can be recovered from simulated records, with a separate rival world for each claim. [Current units](docs/versions/v37-made-world-calibrations/STATUS.md)
+
 [V36 · Paragons and overlays](docs/versions/v36-paragons-and-overlays/README.md)
 tests responses in constructed worlds. [Matched interventions](docs/versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md)
 · [Independent replications](docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md)

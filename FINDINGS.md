@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-Z-1 · descriptive method.** At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm. [Costs, controls and scope](docs/versions/v37-made-world-calibrations/Z.md).
+
 **G-V36-ANONYMOUS-1 · descriptive method.** Deleting a learned response cost more than an equally large random change in F. The same test was inconclusive in B. Smooth controllers also showed repeatable responses. [Matched changes, controls and limits](docs/versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md).
 
 **G-V36-PRECISION-1 · descriptive method.** Seeing where the agent looked improved prediction after a role change. The result was uncertain on a new graph. Evasion training showed no clear advantage over equal neutral practice. [Independent replications, costs and limits](docs/versions/v36-paragons-and-overlays/PRECISION_RETURN.md).

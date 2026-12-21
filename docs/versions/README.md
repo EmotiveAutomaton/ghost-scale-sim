@@ -1,6 +1,8 @@
 # Version index
 
-V36 is current. [Paragons and overlays](v36-paragons-and-overlays/README.md) · [Packet](v36-paragons-and-overlays/PACKET.md) · [Design](v36-paragons-and-overlays/DESIGN_CHECK.md).
+[V37 · Made-world calibrations](v37-made-world-calibrations/README.md) is current. [Packet](v37-made-world-calibrations/PACKET.md) · [Status](v37-made-world-calibrations/STATUS.md).
+
+V36 · [Paragons and overlays](v36-paragons-and-overlays/README.md) · [Packet](v36-paragons-and-overlays/PACKET.md) · [Design](v36-paragons-and-overlays/DESIGN_CHECK.md).
 
 [V35 return](v35-search-and-control/WEEKEND_RETURN.md) · [V34](v34-fair-rivals/PACKET.md) · [V33 Two agents](v33-two-agents/PACKET.md) · [Theory return and checks](v33-two-agents/THEORY_RETURN.md).
 

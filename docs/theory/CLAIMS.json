@@ -1,6 +1,33 @@
 {
   "claims": [
     {
+      "id": "G-V37-Z-1",
+      "claim_kind": "method",
+      "allowed_wording": "At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm.",
+      "estimate": {
+        "primary_jobs": 96,
+        "excluded_pilots": 18,
+        "graph_roles": [
+          0.15373,
+          0.07251
+        ],
+        "eligible": [
+          12412,
+          12439
+        ]
+      },
+      "control_status": "Parent pins, raw sums and replay checked. Exact reinstatement. Eligibility differs between controllers.",
+      "architecture": "Frozen B and F controllers. First decision only. Matched displacement and price.",
+      "assumed_choice_model": "Synthetic physical or interaction payoff.",
+      "reader": "The paired control is compared within a controller.",
+      "source_file": "docs/versions/v37-made-world-calibrations/Z.md",
+      "source_line": 5,
+      "source_sha256": "c704c047babcb6aaa1f949ba9ce2ef9d7c282034c3db8f0f4941ac63b8ba3f3d",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V36-ANONYMOUS-1",
       "claim_kind": "method",
       "allowed_wording": "Deleting a learned response cost more than an equally large random change in F. The same test was inconclusive in B. Smooth controllers also showed repeatable responses.",
@@ -318825,5 +318852,5 @@
   ],
   "schema_version": 1,
   "scope": "V25-required backfill; historical claims retain original scientific status",
-  "updated": "2026-12-20T12:38:15.790985+00:00"
+  "updated": "2026-12-21T14:10:12.2036340+00:00"
 }

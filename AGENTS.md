@@ -18,7 +18,27 @@ authorship and contribution records retain their original attribution.
 - Use `.venv/Scripts/python.exe` explicitly. Never synchronize that environment while
   a scientific run is using it. Verification goes in an isolated checkout.
 
-## V36 · Paragons and overlays, December 19 · current
+## V37 · Made-world calibrations, December 21 · current
+
+Read `docs/versions/v37-made-world-calibrations/PACKET.md`, its DESIGN_CHECK.md,
+README.md, the unit status and the project grind skill. The December 21
+standing order applies from V37 onward to every version, packet and permit.
+No date, elapsed time or CPU total stops, parks or thins scientific work.
+Admit by dependency, retain full counts, check, replay, verify and file
+each unit. Keep the historical V1–V36 clocks and records intact. Never
+reopen an earlier run. V37 has no closing time or CPU ceiling.
+
+Use two below-normal CPU workers, one numerical thread each, no accelerator.
+Up to four are permitted only with free cores and no displacement of
+reserved sibling workers. Keep at least 30 GiB free on the output volume.
+Use one supervised queue. Read current receipts and process identities
+before recovery. File exact checks and status first, then each family as
+it lands in the packet order Z, C, E, G, A, F, H, D, B. Give a failed
+instrument one diagnosed repair with fresh pilots. Preserve valid contrary
+findings. Follow the ordered section 5 reserve and JS before declaring
+the list empty. Only generated aggregates go to the NS1.2 leaf.
+
+## V36 · Paragons and overlays, December 19 · historical instructions
 
 Use `docs/versions/v36-paragons-and-overlays/PACKET.md`, its DESIGN_CHECK
 and the project grind skill. The owner returned V36 to Gear 2 after R3 and R4.
