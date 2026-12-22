@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-A-1 · descriptive method.** At three bits the estimated saving from the shared code was smaller with eight commands than with two on both transfers. The graph interval included zero. The predicted increase was absent. [Costs, null pairs and scope](docs/versions/v37-made-world-calibrations/A1.md).
+
 **G-V37-C-1 · descriptive method.** At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels. [Detection, handover and controls](docs/versions/v37-made-world-calibrations/C.md).
 
 **G-V37-Z-1 · descriptive method.** At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm. [Costs, controls and scope](docs/versions/v37-made-world-calibrations/Z.md).

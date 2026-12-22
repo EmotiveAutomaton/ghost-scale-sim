@@ -1,6 +1,43 @@
 {
   "claims": [
     {
+      "id": "G-V37-A-1",
+      "claim_kind": "method",
+      "allowed_wording": "At three bits the estimated saving from the shared code was smaller with eight commands than with two on both transfers. The graph interval included zero. The predicted increase was absent.",
+      "estimate": {
+        "commands": [
+          8,
+          2
+        ],
+        "bits": 3,
+        "graph_roles": [
+          -0.5867963268736569,
+          -0.7450007479436552
+        ],
+        "lower": [
+          -1.1447681362912536,
+          -1.3056940374255523
+        ],
+        "upper": [
+          0.00042108778002377105,
+          -0.16134252628966214
+        ],
+        "share": 0.992503748125937,
+        "null_calls": 1,
+        "null_pairs": 20
+      },
+      "control_status": "One null call in twenty, cap three. Replayed fits and reconstructed costs. Holm pending D1 and B1.",
+      "architecture": "Shared rows, continuous decoders and hard lookup on the calibrated eight-step plant.",
+      "assumed_choice_model": "Fixed command cost and synthetic state feedback.",
+      "reader": "Paired costs across two transfers under a common bit ceiling.",
+      "source_file": "docs/versions/v37-made-world-calibrations/A1.md",
+      "source_line": 7,
+      "source_sha256": "7d896aea50963021fe6b0ee60e7c5018bb0c62d521b2a123fa0b3266ca3d6302",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-C-1",
       "claim_kind": "method",
       "allowed_wording": "At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels.",

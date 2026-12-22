@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 A1 · Command count](docs/versions/v37-made-world-calibrations/A1.md) · The shared code saved the most at one bit even in the smooth world. At three bits its estimated saving fell as the comparison moved from two to eight commands. The graph interval included zero.
+
 [V37 · Mode detection](docs/versions/v37-made-world-calibrations/C.md) · The reader found modes in all 40 planted panels at one coarse sampling setting but misidentified the cause in 20 of them. [Count tables and limits](docs/versions/v37-made-world-calibrations/C.md)
 
 [V37 · Made-world calibrations](docs/versions/v37-made-world-calibrations/README.md) studies how much can be recovered from simulated records, with a separate rival world for each claim. [Current units](docs/versions/v37-made-world-calibrations/STATUS.md)
