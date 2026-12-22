@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-C-1 · descriptive method.** At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels. [Detection, handover and controls](docs/versions/v37-made-world-calibrations/C.md).
+
 **G-V37-Z-1 · descriptive method.** At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm. [Costs, controls and scope](docs/versions/v37-made-world-calibrations/Z.md).
 
 **G-V36-ANONYMOUS-1 · descriptive method.** Deleting a learned response cost more than an equally large random change in F. The same test was inconclusive in B. Smooth controllers also showed repeatable responses. [Matched changes, controls and limits](docs/versions/v36-paragons-and-overlays/ANONYMOUS_RETURN.md).

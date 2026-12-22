@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Mode detection](docs/versions/v37-made-world-calibrations/C.md) · The reader found modes in all 40 planted panels at one coarse sampling setting but misidentified the cause in 20 of them. [Count tables and limits](docs/versions/v37-made-world-calibrations/C.md)
+
 [V37 · Made-world calibrations](docs/versions/v37-made-world-calibrations/README.md) studies how much can be recovered from simulated records, with a separate rival world for each claim. [Current units](docs/versions/v37-made-world-calibrations/STATUS.md)
 
 [V36 · Paragons and overlays](docs/versions/v36-paragons-and-overlays/README.md)

@@ -1,6 +1,32 @@
 {
   "claims": [
     {
+      "id": "G-V37-C-1",
+      "claim_kind": "method",
+      "allowed_wording": "At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels.",
+      "estimate": {
+        "noise": 1,
+        "stride": 40,
+        "readings": 80,
+        "own_detected": 20,
+        "crowd_detected": 20,
+        "control_calls": 0,
+        "own_correct": 0,
+        "crowd_correct": 20,
+        "panels_per_world": 20
+      },
+      "control_status": "Both reference controls had 0/200 calls. The coarse cell is descriptive. Complete replay and independent decision checks.",
+      "architecture": "Switching autoregression against smooth and static rivals. A handover rule trained on excluded panels names the ending.",
+      "assumed_choice_model": "Synthetic cues end a mode by relief or competition.",
+      "reader": "Predictive gain on held sequences, then classification conditional on detection.",
+      "source_file": "docs/versions/v37-made-world-calibrations/C.md",
+      "source_line": 56,
+      "source_sha256": "03245daaf2b7f3e80c34699d8e19a3a89322377f74086340696f65e4546e0baa",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-Z-1",
       "claim_kind": "method",
       "allowed_wording": "At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm.",
