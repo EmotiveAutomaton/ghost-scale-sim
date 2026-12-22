@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[21 December recovery](RECOVERY.md) · All 506 saved cell summaries matched. The E grid resumed on its original registration. The [first G1 control miss](G1_DIAGNOSIS.md) preceded the interruption. Fresh pilots qualified the one permitted repair. [Current units](STATUS.md).
+
 [V37 A1 · Command count](A1.md) · The shared code saved the most at one bit even in the smooth world. At three bits its estimated saving fell as the comparison moved from two to eight commands. The graph interval included zero.
 
 [All eight exact checks and measured C2 and G2 forecasts](EXACT.md) are available. The checks are software tests.
