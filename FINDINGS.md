@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-F-2 · descriptive method.** Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged. [Renewed stress and delayed settlement](docs/versions/v37-made-world-calibrations/F_RENEW.md).
+
 **G-V37-C-2 · descriptive method.** Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05. [Fast and slow restoration](docs/versions/v37-made-world-calibrations/C_SPEED.md).
 
 **G-V37-F-1 · descriptive method.** Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility. [Shortcut requests under three scores](docs/versions/v37-made-world-calibrations/F.md).

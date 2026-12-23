@@ -21,3 +21,5 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**Wide priors after reversal**](../../../../../versions/v37-made-world-calibrations/A4.md). 10 generated rows for S and 10 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
 
 [**Fast and slow restoration**](../../../../../versions/v37-made-world-calibrations/C_SPEED.md). 576 generated rows for S and 576 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Renewed stress**](../../../../../versions/v37-made-world-calibrations/F_RENEW.md). 0 generated rows for S and 9 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

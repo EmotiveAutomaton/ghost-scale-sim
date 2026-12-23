@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[V37 · Renewed stress and delayed settlement](F_RENEW.md) · Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged.
+
 [V37 · Fast and slow restoration](C_SPEED.md) · Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05.
 
 [V37 · Shortcut requests under three scores](F.md) · Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.
