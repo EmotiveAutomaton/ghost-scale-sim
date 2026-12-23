@@ -4,6 +4,8 @@ This is a demonstration in a made world, not evidence about people.
 
 ## Settled continuation results
 
+Use `runners.file_v37_settled H_48` to check the [48-user reserve](H_48.md). The five zero-memory settings keep the reserved H48 streams. The new admission links the pilot to the verified H repair and the primary to the pilot. The original H miss and the continuation's dependency records remain intact. Neither endpoint has a two-type comparison.
+
 Use `runners.file_v37_settled D_REPAIR` to check both no-switch transfers, the [D return](D_REPAIR.md), the conditional oracle denominators and the cost of the extra horizon weight. Keep the original B receipt with its null Holm field immutable. Read any qualified joint decision only from the D repair, which binds the original A1 and B1 comparisons.
 
 The [two single repairs](CONTROL_REPAIRS.md) keep the first misses and use the [additional registration](../../../results/v37/plans/CONTROL_REPAIRS.json). The plan reserves fresh H and D streams before any pilot. The original H48 and D3 layouts stay conditional on verified repair audits. The archive runner `runners.repair_v37_controls` takes one unit at a time, using a vacant V37 slot and the inspection lock. Its `--audit` form reads the saved originals and their replays, rebuilds the stage costs and summaries, and binds any child to its verified parent. Use `runners.file_v37_settled H_REPAIR` to check the return and exchange rows without running any panel.

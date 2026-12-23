@@ -1,5 +1,7 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-H-2 · descriptive method.** At 48 users without memory, the smallest tested mediating share within the points margin was 0.25. [Bargaining with 48 users](docs/versions/v37-made-world-calibrations/H_48.md).
+
 **G-V37-D-1 · instrument failed.** In the no-switch control on changed roles, the label-free reader saved 0.00965 nats per decision, exceeding the .005 limit. D3 and the joint Holm decision remain closed. [Attention and earlier choices](docs/versions/v37-made-world-calibrations/D_REPAIR.md).
 
 **G-V37-H-1 · descriptive method.** Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels. [Shared games and random labels](docs/versions/v37-made-world-calibrations/H_REPAIR.md).

@@ -1,6 +1,42 @@
 {
   "claims": [
     {
+      "id": "G-V37-H-2",
+      "claim_kind": "method",
+      "allowed_wording": "At 48 users without memory, the smallest tested mediating share within the points margin was 0.25.",
+      "estimate": {
+        "users": 48,
+        "rounds": 200,
+        "memory": 0,
+        "panels_per_cell": 200,
+        "first_share": 0.25,
+        "shares": [
+          0.0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "within": [
+          null,
+          true,
+          true,
+          true,
+          null
+        ]
+      },
+      "control_status": "Admitted after the H repair passed the random-label check at 12 false calls in 200.",
+      "architecture": "Random pairings at five assigned shares, 200 panels each after 40 excluded pilots per share.",
+      "assumed_choice_model": "Mediators report truthfully and partisans use earlier submissions. No memory of disclosed misstatements.",
+      "reader": "The lower limit on the point difference must exceed minus 2% of the partisan mean. A single type gives no comparison.",
+      "source_file": "docs/versions/v37-made-world-calibrations/H_48.md",
+      "source_line": 5,
+      "source_sha256": "1af1691cff67a3e221a44b3790fb2f3896b476c45197d56d472fb22492afcd11",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-D-1",
       "claim_kind": "method",
       "allowed_wording": "In the no-switch control on changed roles, the label-free reader saved 0.00965 nats per decision, exceeding the .005 limit. D3 and the joint Holm decision remain closed.",

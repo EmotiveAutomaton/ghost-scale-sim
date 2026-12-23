@@ -33,3 +33,5 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**Shared games and random labels**](../../../../../versions/v37-made-world-calibrations/H_REPAIR.md). G-V37-H-1 · DESCRIPTIVE ONLY. 31 generated rows for S and 31 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
 
 [**Attention and earlier choices**](../../../../../versions/v37-made-world-calibrations/D_REPAIR.md). G-V37-D-1 · INSTRUMENT FAILED. 10 generated rows for S and 10 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Bargaining with 48 users**](../../../../../versions/v37-made-world-calibrations/H_48.md). G-V37-H-2 · DESCRIPTIVE ONLY. 5 generated rows for S and 5 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

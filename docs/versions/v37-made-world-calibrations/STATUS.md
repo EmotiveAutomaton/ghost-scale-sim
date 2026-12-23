@@ -59,13 +59,15 @@ The first column identifies the follow-up. The second gives its registered prima
 |C2 fast restoration|2,880 panels|[Filed](C_SPEED.md) after A4|
 |C2 slow restoration|2,880 panels|[Filed](C_SPEED.md) after the fast map|
 |F1 renewed stress|7,776 settings|[Filed](F_RENEW.md) · all exact prices and break-even settings matched F|
-|H1 with 48 users|1,000 panels|Qualified by [the H repair](H_REPAIR.md)|
+|H1 with 48 users|1,000 panels|[Filed](H_48.md) · all five shares, zero memory|
 |E2 mixed gaps|97,200 panels|Closed by the [failed E repair](E_REPAIR.md). No mixture admitted.|
 |G2 correlated traits|5,760 panels|[Filed](G_TWO.md) · both estimators, including null and level-only counts|
 |C2 precision|14,400 panels|[Filed](C_PRECISION.md) · 160 pilots excluded, all 144 primary cells independently reconstructed|
 |G2 precision|14,400 panels|[80 excluded pilots](../../../results/v37/continuation/G100/pilot.json) verified, primary running|
 
 ## Readiness and timing
+
+The [48-user reserve](H_48.md) took 1.362 seconds for the first pilot including compilation, projecting 272.3 seconds for the pilot grid. The first 20 primary panels took .102 seconds, projecting 5.1 seconds of batch time. Both include replay.
 
 For the [D repair](D_REPAIR.md), the first stable panel took .126 seconds and the first reader pilot took .147 seconds, projecting 10.1 and 11.7 seconds respectively. The first screen fit took .243 seconds and the first primary fit took .974 seconds, projecting 1.9 and 31.2 seconds. These batch times include replay.
 

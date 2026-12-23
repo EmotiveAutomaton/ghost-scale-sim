@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[V37 · Bargaining with 48 users](H_48.md) · At 48 users without memory, the smallest tested mediating share within the points margin was 0.25.
+
 [V37 · Attention and earlier choices](D_REPAIR.md) · INSTRUMENT FAILED. In the no-switch control on changed roles, the label-free reader saved 0.00965 nats per decision, exceeding the .005 limit. D3 and the joint Holm decision remain closed.
 
 [V37 · Shared games and random labels](H_REPAIR.md) · Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.
