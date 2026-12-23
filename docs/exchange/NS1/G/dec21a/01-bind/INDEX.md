@@ -19,3 +19,5 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**Choice rules on conflict trials**](../../../../../versions/v37-made-world-calibrations/B.md). 168 generated rows for S and 168 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
 
 [**Wide priors after reversal**](../../../../../versions/v37-made-world-calibrations/A4.md). 10 generated rows for S and 10 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Fast and slow restoration**](../../../../../versions/v37-made-world-calibrations/C_SPEED.md). 576 generated rows for S and 576 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

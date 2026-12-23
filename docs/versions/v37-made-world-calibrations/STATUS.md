@@ -56,8 +56,8 @@ The first column identifies the follow-up. The second gives its registered prima
 |Study|Size|Dependency|
 |---|---:|---|
 |A4 wide priors|32 fit rows|[Filed](A4.md) after A3|
-|C2 fast restoration|2,880 panels|A4 in order, C checked|
-|C2 slow restoration|2,880 panels|Fast map|
+|C2 fast restoration|2,880 panels|[Filed](C_SPEED.md) after A4|
+|C2 slow restoration|2,880 panels|[Filed](C_SPEED.md) after the fast map|
 |F1 renewed stress|7,776 settings|F and preceding maps|
 |H1 with 48 users|1,000 panels|Held by the [H control](H_DIAGNOSIS.md)|
 |E2 mixed gaps|97,200 panels|Usable E instrument and previous reserve|

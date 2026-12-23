@@ -1,6 +1,27 @@
 {
   "claims": [
     {
+      "id": "G-V37-C-2",
+      "claim_kind": "method",
+      "allowed_wording": "Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05.",
+      "estimate": {
+        "settings": 36,
+        "planted_panels": 1440,
+        "fast": 610,
+        "slow": 1249
+      },
+      "control_status": "Each map retains smooth and empty controls. Duration and unmet need can vary together.",
+      "architecture": "Matched-moment smooth rival and the registered C detector.",
+      "assumed_choice_model": "Restoration of .5 or .05 per step.",
+      "reader": "Detection counts across the 36 settings. Conditional classification uses detected panels only.",
+      "source_file": "docs/versions/v37-made-world-calibrations/C_SPEED.md",
+      "source_line": 5,
+      "source_sha256": "bf1c4afb02abd49f339b809ca998555104daf5168f806a0098b183a09e1dff5a",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-F-1",
       "claim_kind": "method",
       "allowed_wording": "Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.",

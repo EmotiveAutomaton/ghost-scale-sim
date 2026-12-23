@@ -1,5 +1,7 @@
 # Sounding Line exchange index
 
+**G-V37-C-2 · descriptive method.** Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05. [Fast and slow restoration](../versions/v37-made-world-calibrations/C_SPEED.md).
+
 **G-V37-F-1 · descriptive method.** Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility. [Shortcut requests under three scores](../versions/v37-made-world-calibrations/F.md).
 
 **G-V37-B-1 · descriptive method.** At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator. [Picking a rule from conflict choices](../versions/v37-made-world-calibrations/B.md).

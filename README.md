@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Fast and slow restoration](docs/versions/v37-made-world-calibrations/C_SPEED.md) · Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05.
+
 [V37 · Shortcut requests under three scores](docs/versions/v37-made-world-calibrations/F.md) · Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.
 
 [V37 · Picking a rule from conflict choices](docs/versions/v37-made-world-calibrations/B.md) · At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator.

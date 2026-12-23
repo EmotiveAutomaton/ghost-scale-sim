@@ -4,6 +4,8 @@ This is a demonstration in a made world, not evidence about people.
 
 ## Settled continuation results
 
+The same checker accepts `C_SPEED` for both restoration grids. Each speed has its own 40 matched-moment panels, 160 excluded pilots and 2,880 primary panels. Its cell table preserves the count of detections used in each conditional classification.
+
 Run `runners.file_v37_settled F H_DIAGNOSIS D_DIAGNOSIS B A4` in module mode to check the filed tables and aggregate rows. The default checks existing documents without writing them. The `--file` option requires the corresponding completed archive audits and appends each qualified group only once. A diagnosis has no exchange rows. F, H and D were checked by the archive verifier at `bf62ab43b9`.
 
 The first B audit stopped at the joint comparison because the result contained a null Holm field. The producer had correctly left the comparison pending after D missed its control. The verifier now requires a null decision while D is unqualified and reconstructs any actual decision against a verified D settlement. The new pass read the same B originals and replays, including its pilots and screen. Only the successful reconstruction is represented in the B audit receipt.
