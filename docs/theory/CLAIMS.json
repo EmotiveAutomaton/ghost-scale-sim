@@ -1,6 +1,47 @@
 {
   "claims": [
     {
+      "id": "G-V37-D-1",
+      "claim_kind": "method",
+      "allowed_wording": "In the no-switch control on changed roles, the label-free reader saved 0.00965 nats per decision, exceeding the .005 limit. D3 and the joint Holm decision remain closed.",
+      "estimate": {
+        "no_switch": {
+          "callout": [
+            0.0,
+            0.0
+          ],
+          "combined": [
+            0.0,
+            0.0
+          ],
+          "free": [
+            0.0,
+            0.00965119634722264
+          ],
+          "horizon": [
+            0.0,
+            0.0
+          ],
+          "oracle": [
+            0.0,
+            0.0
+          ]
+        },
+        "lead": null,
+        "holm": null
+      },
+      "control_status": "The original changed-role check missed at .00705. The calibrated reader family failed the single repair.",
+      "architecture": "Three action laws on the same two transfer layouts. Symmetric initial counts come from 40 separate stable panels per transfer.",
+      "assumed_choice_model": "Callouts affect the chance of attending in the attended world. The horizon generator ignores them.",
+      "reader": "Six forecasts use earlier choices, with pilot weights frozen before the screen and primary. The no-switch limit applies to each reader.",
+      "source_file": "docs/versions/v37-made-world-calibrations/D_REPAIR.md",
+      "source_line": 5,
+      "source_sha256": "a11ed074db1c8d87541f10a095831fd24a05fcf9dc6b1c2be865160eb7d3c306",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-H-1",
       "claim_kind": "method",
       "allowed_wording": "Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.",

@@ -4,11 +4,11 @@ This is a demonstration in a made world, not evidence about people.
 
 **23 December · Active.** The [follow-up queue](CONTINUATION.md) is registered, including the [ordered reserve](../../../results/v37/plans/CONTINUATION.json). [G](G.md) passed the independent check of all 8,960 reference and map panels. The [paired floor check](G_FLOOR.md) adds 200 exploratory panels. The original E audit confirmed the control miss. The [single repair](E_REPAIR.md) finished 320 excluded pilots and 190,800 primary panels. Two controls each had 198 of 200 estimates. The family closed as INSTRUMENT FAILED. The [power interruption](RECOVERY.md) did not change either design. All 506 saved E cell summaries matched. The [recovery audit](../../../results/v37/E_RECOVERY.json) checked 101,260 E panels through the interruption. The missing raw values in 13 batches were regenerated. They cannot be compared individually with the lost originals.
 
-[Eight exact checks passed](EXACT.md). [Z](Z.md), [C](C.md) and [A1](A1.md) are filed. The C reference and 36-setting map cover 3,680 panels. A1's control passed with one call in 20. The predicted increase in savings was absent. B1 is filed. D1 still holds the joint Holm calculation. The [archive check](../../../results/v37/CHECKED_ARCHIVES.json) covers 520 original calibration pilots, C1 and all 2,600 A1 fit pairs. The first A1 registration stopped before any draw. Its corrected layout and the original remain separate.
+[Eight exact checks passed](EXACT.md). [Z](Z.md), [C](C.md) and [A1](A1.md) are filed. The C reference and 36-setting map cover 3,680 panels. A1's control passed with one call in 20. The predicted increase in savings was absent. The [D1 failure](D_REPAIR.md) precludes a joint Holm calculation. The [archive check](../../../results/v37/CHECKED_ARCHIVES.json) covers 520 original calibration pilots, C1 and all 2,600 A1 fit pairs. The first A1 registration stopped before any draw. Its corrected layout and the original remain separate.
 
 The [first G1](G1_DIAGNOSIS.md) missed the node control with 21 lagged calls against a limit of 20 in 200. The [fresh repair pilots](../../../results/v37/Gpilot_REPAIR.json) passed. For true .25, the same-report mean was .25184 with standard error .00283 and coverage 40/40. The lagged mean was .25360 with standard error .00303 and coverage 39/40. The first excluded pair took 4.24 seconds including compilation. At that rate the projections were 339 seconds for all pilots, 3.77 hours for G1 and 31.64 hours for G2 if every map panel cost a full fit scaled by days. The pilots actually took 187 seconds. Half the map uses the simple fit alone. No time projection gates work.
 
-26 of 32 registered units are filed. 3 closed as INSTRUMENT FAILED. 3 await a result or qualifying control. The [continuation](CONTINUATION.md) binds the comparisons, the E repair and the nine reserve grids to 736,374 new random streams. The [operating notes](REPRODUCTION.md) distinguish admission, review and filing.
+26 of 32 registered units are filed. 5 closed as INSTRUMENT FAILED. D3 closed without a run because D1 missed its control. G2 precision is the remaining active reserve. The [continuation](CONTINUATION.md) binds the comparisons, the E repair and the nine reserve grids to 736,374 new random streams. The [operating notes](REPRODUCTION.md) distinguish admission, review and filing.
 
 The [first E check](E_INITIAL.md) confirmed 28 incomplete control cells, all at 5,000 incidents. The original availability requirement stays in force. [Diagnosis and single repair](E_DIAGNOSIS.md). The A2 and A3 status write conflicts left [31](../../../results/v37/CONTINUATION_IO.json) and [236](../../../results/v37/A3_IO.json) verified pilot pairs intact. These counts enter their stage totals once. A2 missed the smooth tie at three of 12 prefixes. The [single repair](A2.md) cleared all 12 controls. The separate [orientation check](A3_ALIGNMENT.md) and [paired floor study](G_FLOOR.md) are exploratory.
 
@@ -42,11 +42,11 @@ Every row names one registered unit, its state and the next dependency or eviden
 |H2|landed|[Memory](H_REPAIR.md) · [original control](H_DIAGNOSIS.md) retained|
 |H3|landed|[Common and opposite orders and the null](H_REPAIR.md) · [original control](H_DIAGNOSIS.md) retained|
 |D0|landed|[Unit test passed](EXACT.md)|
-|D1|blocked|[No-switch diagnosis](D_DIAGNOSIS.md) · .00705 on changed roles exceeded .005. [Repair registered](CONTROL_REPAIRS.md).|
-|D2|blocked|Ghost · D1 and dependencies|
-|D3|blocked|Ghost · D1 and dependencies|
+|D1|INSTRUMENT FAILED|[No-switch and attended comparisons](D_REPAIR.md) · [original control](D_DIAGNOSIS.md) retained|
+|D2|INSTRUMENT FAILED|[Oracle shares](D_REPAIR.md) · [original control](D_DIAGNOSIS.md) retained|
+|D3|closed|[Closed by D1 failure](D_REPAIR.md)|
 |B0|landed|[Unit test passed](EXACT.md)|
-|B1|landed|[Conflict choices](B.md) · separate comparisons only, joint Holm decision held by D1|
+|B1|landed|[Conflict choices](B.md) · [no joint decision after D failure](D_REPAIR.md)|
 |B2|landed|[Trial counts](B.md) · 3,600 independent agents with nested prefixes|
 
 ## Ordered reserve
@@ -66,6 +66,8 @@ The first column identifies the follow-up. The second gives its registered prima
 |G2 precision|14,400 panels|[80 excluded pilots](../../../results/v37/continuation/G100/pilot.json) verified, primary running|
 
 ## Readiness and timing
+
+For the [D repair](D_REPAIR.md), the first stable panel took .126 seconds and the first reader pilot took .147 seconds, projecting 10.1 and 11.7 seconds respectively. The first screen fit took .243 seconds and the first primary fit took .974 seconds, projecting 1.9 and 31.2 seconds. These batch times include replay.
 
 For the [H repair](H_REPAIR.md), the first pilot took 1.318 seconds with compilation and replay, projecting 1,634.8 seconds for the pilot grid. The first 20 primary panels took .097 seconds with replay, projecting 30.0 seconds of batch time.
 

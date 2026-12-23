@@ -4,6 +4,8 @@ This is a demonstration in a made world, not evidence about people.
 
 ## Settled continuation results
 
+Use `runners.file_v37_settled D_REPAIR` to check both no-switch transfers, the [D return](D_REPAIR.md), the conditional oracle denominators and the cost of the extra horizon weight. Keep the original B receipt with its null Holm field immutable. Read any qualified joint decision only from the D repair, which binds the original A1 and B1 comparisons.
+
 The [two single repairs](CONTROL_REPAIRS.md) keep the first misses and use the [additional registration](../../../results/v37/plans/CONTROL_REPAIRS.json). The plan reserves fresh H and D streams before any pilot. The original H48 and D3 layouts stay conditional on verified repair audits. The archive runner `runners.repair_v37_controls` takes one unit at a time, using a vacant V37 slot and the inspection lock. Its `--audit` form reads the saved originals and their replays, rebuilds the stage costs and summaries, and binds any child to its verified parent. Use `runners.file_v37_settled H_REPAIR` to check the return and exchange rows without running any panel.
 
 Run `runners.file_v37_settled E_REPAIR` in module mode after the [E repair archive check](../../../results/v37/Erepair_FOLLOW_AUDIT.json). Keep the [first 28 incomplete controls](E_INITIAL.md) separate. The [single repair](E_REPAIR.md) compares every cell with its registered roster. Reconstruct each of the 324 control counts and the three recovery trends before reading any power table. Count unsupported panels as missing and keep rejected whole-writer draws separate. A second failure closes all three uses and the mixed-gap reserve. Only failure diagnostics can enter T in that case.

@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Attention and earlier choices](docs/versions/v37-made-world-calibrations/D_REPAIR.md) · INSTRUMENT FAILED. In the no-switch control on changed roles, the label-free reader saved 0.00965 nats per decision, exceeding the .005 limit. D3 and the joint Holm decision remain closed.
+
 [V37 · Shared games and random labels](docs/versions/v37-made-world-calibrations/H_REPAIR.md) · Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.
 
 [V37 · Shorter replies and apparent fading](docs/versions/v37-made-world-calibrations/E_REPAIR.md) · INSTRUMENT FAILED. The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.
