@@ -1,5 +1,7 @@
 # Sounding Line exchange index
 
+**G-V37-G-3 · descriptive method.** With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes. [Correlated trait recovery](../versions/v37-made-world-calibrations/G_TWO.md).
+
 **G-V37-F-2 · descriptive method.** Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged. [Renewed stress and delayed settlement](../versions/v37-made-world-calibrations/F_RENEW.md).
 
 **G-V37-C-2 · descriptive method.** Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05. [Fast and slow restoration](../versions/v37-made-world-calibrations/C_SPEED.md).

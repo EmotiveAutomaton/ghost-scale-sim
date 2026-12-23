@@ -4,6 +4,8 @@ This is a demonstration in a made world, not evidence about people.
 
 ## Settled continuation results
 
+Use `G_TWO` to reproduce the correlated-trait map. Each schedule and reliability has two methods and two timing targets. A recovery threshold alone says nothing about specificity. For example, at the original day count and reliability .5, the simple same-report method also called 23 of 40 level-only panels. The table retains every control count and dose.
+
 Use `F_RENEW` to compare the renewal run with the original F grid. This check matches all exact prices and both break-even columns separately from the estimates on fresh lives.
 
 The same checker accepts `C_SPEED` for both restoration grids. Each speed has its own 40 matched-moment panels, 160 excluded pilots and 2,880 primary panels. Its cell table preserves the count of detections used in each conditional classification.

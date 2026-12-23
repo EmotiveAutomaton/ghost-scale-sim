@@ -1,6 +1,26 @@
 {
   "claims": [
     {
+      "id": "G-V37-G-3",
+      "claim_kind": "method",
+      "allowed_wording": "With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes.",
+      "estimate": {
+        "correlation": 0.3,
+        "curves": 36,
+        "ever_reached": 36
+      },
+      "control_status": "Each series includes level and empty controls. First crossing does not imply monotone power.",
+      "architecture": "Measured traits and their interaction terms under both estimators.",
+      "assumed_choice_model": "Two generated traits have correlation .3.",
+      "reader": "First tested size with at least four detections in five. Both timing targets retain all doses.",
+      "source_file": "docs/versions/v37-made-world-calibrations/G_TWO.md",
+      "source_line": 5,
+      "source_sha256": "d2122af6d2db327dc4c59cd7558149c2156ace17f1577c1f5b242cdbcbbb1c1c",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-F-2",
       "claim_kind": "method",
       "allowed_wording": "Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged.",

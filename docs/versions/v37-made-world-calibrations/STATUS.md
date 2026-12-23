@@ -61,7 +61,7 @@ The first column identifies the follow-up. The second gives its registered prima
 |F1 renewed stress|7,776 settings|[Filed](F_RENEW.md) · all exact prices and break-even settings matched F|
 |H1 with 48 users|1,000 panels|Held by the [H control](H_DIAGNOSIS.md)|
 |E2 mixed gaps|97,200 panels|Usable E instrument and previous reserve|
-|G2 correlated traits|5,760 panels|G and previous eligible reserve|
+|G2 correlated traits|5,760 panels|[Filed](G_TWO.md) · both estimators, including null and level-only counts|
 |C2 precision|14,400 panels|[160 excluded pilots](../../../results/v37/continuation/C100/pilot.json) verified, primary running|
 |G2 precision|14,400 panels|G and previous eligible reserve|
 

@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[V37 · Correlated trait recovery](G_TWO.md) · With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes.
+
 [V37 · Renewed stress and delayed settlement](F_RENEW.md) · Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged.
 
 [V37 · Fast and slow restoration](C_SPEED.md) · Across the 36 settings, the reader detected modes in 610 of 1,440 planted panels at restoration .5 and 1,249 of 1,440 at restoration .05.
