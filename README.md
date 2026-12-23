@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Shorter replies and apparent fading](docs/versions/v37-made-world-calibrations/E_REPAIR.md) · INSTRUMENT FAILED. The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.
+
 [V37 · Detecting modes and reading their endings](docs/versions/v37-made-world-calibrations/C_PRECISION.md) · With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.
 
 [V37 · Correlated trait recovery](docs/versions/v37-made-world-calibrations/G_TWO.md) · With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes.

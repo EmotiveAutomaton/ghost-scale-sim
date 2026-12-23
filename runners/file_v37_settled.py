@@ -11,12 +11,14 @@ from runners import run_v37 as q
 from runners.bind_v36 import validate_inventory
 from runners.bind_v37_a import LEAF, VERSION
 from runners.file_v37 import c_counts, c_table
+from runners import file_v37_incidents as incidents
 from runners.file_v37_g import map_rows
 from runners.tables_v37 import count
 
 GROUPS = {"F": ("F",), "H_DIAGNOSIS": ("H",), "D_DIAGNOSIS": ("D",),
           "B": ("B", "B2"), "A4": ("A4",), "C_SPEED": ("Cfast", "Cslow"),
-          "F_RENEW": ("Frenew",), "G_TWO": ("Gtwo",), "C_PRECISION": ("C100",)}
+          "F_RENEW": ("Frenew",), "G_TWO": ("Gtwo",), "C_PRECISION": ("C100",),
+          "E_REPAIR": ("Erepair",)}
 BELOW = "No finding about people. The comparison depends on the specified generator."
 PREFIX = (1, 2, 4, 8, 16, 32, 64, 128, 256)
 
@@ -316,24 +318,26 @@ def render(key, data):
     if key.endswith("DIAGNOSIS"):
         return diagnoses(key[0], data[0])
     return {"A4": priors, "C_SPEED": speeds, "G_TWO": traits, "B": conflicts,
-            "C_PRECISION": precision}[key](*data)
+            "C_PRECISION": precision, "E_REPAIR": incidents.report}[key](*data)
 
 
 TITLES = {"F": "Votes, endorsement and lifetime utility", "F_RENEW": "Renewed stress",
           "H_DIAGNOSIS": "H label check", "D_DIAGNOSIS": "D no-switch check",
           "B": "Choice rules on conflict trials", "A4": "Wide priors after reversal",
           "C_SPEED": "Fast and slow restoration", "G_TWO": "Two correlated traits",
-          "C_PRECISION": "Mode detection and ending rules at 100 panels per cell"}
+          "C_PRECISION": "Mode detection and ending rules at 100 panels per cell",
+          "E_REPAIR": "Shorter replies and apparent fading after the single repair"}
 
 
 def document(key):
     units = GROUPS[key]
     checks = [checked(u) for u in units]
     adverse = key.endswith("DIAGNOSIS")
-    require(all(obj["state"] == ("diagnose" if adverse else "verified") for obj, proof in checks),
-            "instrument disposition")
+    failed = key == "E_REPAIR" and not checks[0][0]["outcome"]["gate"]
+    state = "INSTRUMENT FAILED" if failed else ("diagnose" if adverse else "verified")
+    require(all(obj["state"] == state for obj, proof in checks), "instrument disposition")
     table = render(key, [obj["outcome"] for obj, proof in checks])
-    caption = "DIAGNOSIS PENDING REPAIR" if adverse else "DESCRIPTIVE ONLY"
+    caption = state if failed else ("DIAGNOSIS PENDING REPAIR" if adverse else "DESCRIPTIVE ONLY")
     lines = [CAVEAT, "", "# " + TITLES[key], "", f"**{caption}.** " + table[0],
              *table[1:], "", "## Evidence and costs", "",
              "The archive check compared each original with its replay and reconstructed the cell summaries. "
@@ -381,6 +385,25 @@ def readings(unit, x, to=None):
             for j, transfer in enumerate(TRANSFERS):
                 yield dict(transfer=transfer, world=w), metric, "nats per choice", (
                     v["estimate"][j]), 16, [a[j] for a in v["interval"]], dict(holm=None)
+    elif unit == "Erepair":
+        if not x["gate"]:
+            for v in x["gates"]["failures"]:
+                cell = (x["tables"][v["index"]]["cell"] if "index" in v else {"world": v["world"]})
+                yield cell, v["endpoint"]+" failed check", "panels", v.get("positive"), v.get("available"), None, dict(
+                    status="INSTRUMENT FAILED", reason=v.get("reason", "A control needs 200 estimates and at most 20 calls."),
+                    index=v.get("index"), missing=200-v["available"] if "index" in v else None,
+                    consumer="reply-length calibration", cutoff="under one hour versus over 24 hours",
+                    availability="200 generated panels per cell", rival=v["world"],
+                    limit="Failed control. No calibration.", action="Keep all E-dependent uses closed.",
+                    rates=v.get("rates"), required=200 if "index" in v else None)
+            return
+        for t in x["tables"]:
+            for k in incidents.ENDPOINTS:
+                v = t["counts"][k]
+                yield t["cell"], k+" calls", "panels", v["positive"] if v["available"] else None, v["available"], None, dict(
+                    missing=t["n"]-v["available"], rejected_draws=t["rejected"].get(k),
+                    consumer="reply-length calibration", cutoff="under one hour versus over 24 hours",
+                    limit="Generated incidents. Writer resampling conditions on estimable regressions.")
     elif unit == "C100":
         for t in x["tables"]:
             v = c_counts(t)
@@ -403,7 +426,7 @@ def readings(unit, x, to=None):
 
 def rows(to, key, checks):
     for unit, (obj, proof) in zip(GROUPS[key], checks):
-        if (unit.startswith("F") and to != "T") or (unit == "Gtwo" and to != "S"):
+        if (unit.startswith(("F", "E")) and to != "T") or (unit == "Gtwo" and to != "S"):
             continue
         for i, (c, metric, currency, value, n, bounds, extra) in enumerate(readings(unit, obj["outcome"], to)):
             yield {"schema": "NS1.2", "from": "G", "to": to, "id": f"G-V37-{unit}-map-{i:04d}",
@@ -447,9 +470,16 @@ def file_group(key, write=False):
     link = f"\n[**{TITLES[key]}**]({VERSION}{page.name}). "
     line2 = (f"{len(new['S'])} generated rows for S and {len(new['T'])} for T. "
              "Count each primary's cost once. See the report for controls and the limits on interpretation.\n")
+    if key == "E_REPAIR":
+        status = "INSTRUMENT FAILED. Only failed checks are supplied." if not checks[0][0]["outcome"]["gate"] else (
+            "DESCRIPTIVE ONLY. Each count retains its availability and missing panel count.")
+        line2 = "G-V37-E-1 · " + status + " " + line2
     with TemporaryDirectory(dir=LEAF.parent) as temp:
         folder = Path(temp)
-        (folder/"INDEX.md").write_bytes((LEAF/"INDEX.md").read_bytes() + (link+line2).encode())
+        index = (LEAF/"INDEX.md").read_bytes()
+        if key == "E_REPAIR":
+            index = index.replace(b"E awaits its own disposition.", b"See the E repair disposition below.")
+        (folder/"INDEX.md").write_bytes(index + (link+line2).encode())
         for to in new:
             dest = f"to-{to}.jsonl"
             (folder/dest).write_bytes((LEAF/dest).read_bytes() + b"".join(encode(v)+b"\n" for v in new[to]))

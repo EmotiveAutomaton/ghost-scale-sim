@@ -96,7 +96,7 @@ def diary(full):
 def incidents():
     obj=checked("E")
     require(obj["panels"]==190800 and len(obj["tables"])==954,"E roster")
-    rows=defaultdict(list)
+    state,complete=incident_tables(obj["tables"])
     content=[CAVEAT,"","# E · When can a shorter reply look like a fading response?","",
              "**DESCRIPTIVE ONLY.** A shift is a negative within-writer coefficient whose interval "
              "excludes zero. Fading compares the earliest and latest bands. Each cell has 200 panels. "
@@ -109,12 +109,24 @@ def incidents():
              "This is a descriptive reading of the grid. Full counts retain every smaller size and "
              "local reversal. A dash means no tested size reached that frequency.","",
              "|Writers|Incidents|Median h|Mirror|Half-life h|Smallest shift|Fades .25|Fades .5|Fades 1|",
-             "|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+             "|---:|---:|---:|---:|---:|---:|---:|---:|---:|",*state]
+    return content+["","## What follows from the build","",
+                    "The state effect decays by definition. The direct-only style is constant within "
+                    "direct replies, yet the chance of a direct reply falls as the gap grows. "
+                    "Read the direct restriction alongside the unconditioned counts. "
+                    "Varying mirroring is the separate check on using one common slope.","",
+                    proof(obj),"",*complete,""]
+
+
+def incident_tables(tables):
+    """Keep the original display and denominators for both attempts."""
+    rows=defaultdict(list)
+    state=[]
     complete=["## Full panel counts","",
               "|World|Writers|Incidents|Median h|Mirror|Half-life h|Size|Shift|Omit|Fade|Common|Direct|Direct common|Style|",
               "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     fields=("writers","incidents","median","mirror","half")
-    for t in obj["tables"]:
+    for t in tables:
         cell=t["cell"]
         key=tuple(cell[k] for k in fields)
         if cell["world"]=="state":
@@ -133,13 +145,8 @@ def incidents():
         minimum_size=minimum([(s,r["shift"]) for s,r in values],200)
         fields=[*key,minimum_size if minimum_size is not None else "—"]
         fields.extend(count(v["band"]) for s,v in sorted(values))
-        content.append("|"+"|".join(map(str,fields))+"|")
-    return content+["","## What follows from the build","",
-                    "The state effect decays by definition. The direct-only style is constant within "
-                    "direct replies, yet the chance of a direct reply falls as the gap grows. "
-                    "Read the direct restriction alongside the unconditioned counts. "
-                    "Varying mirroring is the separate check on using one common slope.","",
-                    proof(obj),"",*complete,""]
+        state.append("|"+"|".join(map(str,fields))+"|")
+    return state,complete
 
 
 def main():

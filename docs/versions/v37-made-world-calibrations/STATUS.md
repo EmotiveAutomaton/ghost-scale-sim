@@ -2,13 +2,13 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · Unit status
 
-**23 December · Active.** The [follow-up queue](CONTINUATION.md) is registered, including the [ordered reserve](../../../results/v37/plans/CONTINUATION.json). [G](G.md) passed the independent check of all 8,960 reference and map panels. The [paired floor check](G_FLOOR.md) adds 200 exploratory panels. The original E audit confirmed the control miss. The one repair passed 320 fresh pilots and began its full 190,800-panel grid. The [power interruption](RECOVERY.md) did not change either design. All 506 saved E cell summaries matched. The [recovery audit](../../../results/v37/E_RECOVERY.json) checked 101,260 E panels through the interruption. The missing raw values in 13 batches were regenerated. They cannot be compared individually with the lost originals.
+**23 December · Active.** The [follow-up queue](CONTINUATION.md) is registered, including the [ordered reserve](../../../results/v37/plans/CONTINUATION.json). [G](G.md) passed the independent check of all 8,960 reference and map panels. The [paired floor check](G_FLOOR.md) adds 200 exploratory panels. The original E audit confirmed the control miss. The [single repair](E_REPAIR.md) finished 320 excluded pilots and 190,800 primary panels. Two controls each had 198 of 200 estimates. The family closed as INSTRUMENT FAILED. The [power interruption](RECOVERY.md) did not change either design. All 506 saved E cell summaries matched. The [recovery audit](../../../results/v37/E_RECOVERY.json) checked 101,260 E panels through the interruption. The missing raw values in 13 batches were regenerated. They cannot be compared individually with the lost originals.
 
 [Eight exact checks passed](EXACT.md). [Z](Z.md), [C](C.md) and [A1](A1.md) are filed. The C reference and 36-setting map cover 3,680 panels. A1's control passed with one call in 20. The predicted increase in savings was absent. B1 is filed. D1 still holds the joint Holm calculation. The [archive check](../../../results/v37/CHECKED_ARCHIVES.json) covers 520 original calibration pilots, C1 and all 2,600 A1 fit pairs. The first A1 registration stopped before any draw. Its corrected layout and the original remain separate.
 
 The [first G1](G1_DIAGNOSIS.md) missed the node control with 21 lagged calls against a limit of 20 in 200. The [fresh repair pilots](../../../results/v37/Gpilot_REPAIR.json) passed. For true .25, the same-report mean was .25184 with standard error .00283 and coverage 40/40. The lagged mean was .25360 with standard error .00303 and coverage 39/40. The first excluded pair took 4.24 seconds including compilation. At that rate the projections were 339 seconds for all pilots, 3.77 hours for G1 and 31.64 hours for G2 if every map panel cost a full fit scaled by days. The pilots actually took 187 seconds. Half the map uses the simple fit alone. No time projection gates work.
 
-Twenty-three of the 32 registered units have passed their checks and been filed. Three E rows share the live repair. Six H and D rows await qualified controls. The [continuation](CONTINUATION.md) binds the comparisons, the E repair and the nine reserve grids to 736,374 new random streams. The [operating notes](REPRODUCTION.md) distinguish admission, review and filing.
+Twenty-three of the 32 registered units have passed their checks and been filed. Three E rows closed as INSTRUMENT FAILED on the single repair. Six H and D rows await qualified controls. The [continuation](CONTINUATION.md) binds the comparisons, the E repair and the nine reserve grids to 736,374 new random streams. The [operating notes](REPRODUCTION.md) distinguish admission, review and filing.
 
 The [first E check](E_INITIAL.md) confirmed 28 incomplete control cells, all at 5,000 incidents. The original availability requirement stays in force. [Diagnosis and single repair](E_DIAGNOSIS.md). The A2 and A3 status write conflicts left [31](../../../results/v37/CONTINUATION_IO.json) and [236](../../../results/v37/A3_IO.json) verified pilot pairs intact. These counts enter their stage totals once. A2 missed the smooth tie at three of 12 prefixes. The [single repair](A2.md) cleared all 12 controls. The separate [orientation check](A3_ALIGNMENT.md) and [paired floor study](G_FLOOR.md) are exploratory.
 
@@ -22,9 +22,9 @@ Every row names one registered unit, its state and the next dependency or eviden
 |C2|landed|[Grid](C.md) · all 2,880 panels and independent replay checks|
 |C3|landed|[Ending rules](C.md) · classifications conditional on detection, with denominators|
 |E0|landed|[Unit test passed](EXACT.md)|
-|E1|running|[Shared E repair](../../../results/v37/continuation/Erepair/pilot.json) · 320 pilots passed, full grid under way|
-|E2|running|[Shared E repair](../../../results/v37/continuation/Erepair/pilot.json) · 320 pilots passed, full grid under way|
-|E3|running|[Shared E repair](../../../results/v37/continuation/Erepair/pilot.json) · 320 pilots passed, full grid under way|
+|E1|INSTRUMENT FAILED|[Shift and power](E_REPAIR.md) · 954 shared settings on the single repair|
+|E2|INSTRUMENT FAILED|[Fading and style](E_REPAIR.md) · 954 shared settings on the single repair|
+|E3|INSTRUMENT FAILED|[Direct replies](E_REPAIR.md) · 954 shared settings on the single repair|
 |G0|landed|[Unit test passed](EXACT.md)|
 |G1|landed|[Reference](G.md) · 3,200 panels, all 12 checks passed on the single repair|
 |G2|landed|[Map](G.md) · 5,760 panels, [archive check](../../../results/v37/G_REPAIR_AUDIT.json) and [aggregate rows](../../exchange/NS1/G/dec21a/01-bind/INDEX.md)|
@@ -60,7 +60,7 @@ The first column identifies the follow-up. The second gives its registered prima
 |C2 slow restoration|2,880 panels|[Filed](C_SPEED.md) after the fast map|
 |F1 renewed stress|7,776 settings|[Filed](F_RENEW.md) · all exact prices and break-even settings matched F|
 |H1 with 48 users|1,000 panels|Held by the [H control](H_DIAGNOSIS.md)|
-|E2 mixed gaps|97,200 panels|Usable E instrument and previous reserve|
+|E2 mixed gaps|97,200 panels|Closed by the [failed E repair](E_REPAIR.md). No mixture admitted.|
 |G2 correlated traits|5,760 panels|[Filed](G_TWO.md) · both estimators, including null and level-only counts|
 |C2 precision|14,400 panels|[Filed](C_PRECISION.md) · 160 pilots excluded, all 144 primary cells independently reconstructed|
 |G2 precision|14,400 panels|[80 excluded pilots](../../../results/v37/continuation/G100/pilot.json) verified, primary running|

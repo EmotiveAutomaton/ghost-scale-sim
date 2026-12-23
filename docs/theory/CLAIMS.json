@@ -1,6 +1,44 @@
 {
   "claims": [
     {
+      "id": "G-V37-E-1",
+      "claim_kind": "method",
+      "allowed_wording": "The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.",
+      "estimate": {
+        "controls": 324,
+        "incomplete": 2,
+        "excess": 0,
+        "checks_failed": 2,
+        "trend_tests": 3,
+        "failed_settings": [
+          {
+            "index": 869,
+            "world": "direct",
+            "endpoint": "direct",
+            "available": 198,
+            "positive": 7
+          },
+          {
+            "index": 870,
+            "world": "direct",
+            "endpoint": "direct",
+            "available": 198,
+            "positive": 9
+          }
+        ]
+      },
+      "control_status": "Both missed checks were in direct-only controls. All three recovery trends passed. No calibrated result or further repair.",
+      "architecture": "Seven generated worlds. Each of 954 cells has 200 panels, independent of the original attempt and 320 fresh pilots.",
+      "assumed_choice_model": "Direct replies are more common at short gaps. The direct-only world keeps shortening constant within those replies.",
+      "reader": "Whole-writer intervals condition on full rank. Unsupported original fits stay missing. Each endpoint has its own denominator.",
+      "source_file": "docs/versions/v37-made-world-calibrations/E_REPAIR.md",
+      "source_line": 5,
+      "source_sha256": "49845aca1bdec9b0ffa7783575ba894645e064ada6961329c3d8d4d0432067b4",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-C-3",
       "claim_kind": "method",
       "allowed_wording": "With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.",

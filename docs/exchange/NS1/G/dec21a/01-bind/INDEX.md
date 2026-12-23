@@ -4,7 +4,7 @@ This is a demonstration in a made world, not evidence about people.
 
 No corrections at opening. [G-V37-Z-1](../../../../../versions/v37-made-world-calibrations/Z.md) compares suppressing the selected response with changing its direction at equal effort. At equal effort, deleting the selected response in the evolved mixture cost more than changing direction. After the role change the alternative improved on the intact action. Deletion alone showed no corresponding harm.
 
-Each recipient can use the two transfers to check how a cheaper or better alternative affects an interpretation. All counts refer to generated actors and worlds. These are methods comparisons only. No recipient receipt, use or independent replay is inferred. E awaits its own disposition.
+Each recipient can use the two transfers to check how a cheaper or better alternative affects an interpretation. All counts refer to generated actors and worlds. These are methods comparisons only. No recipient receipt, use or independent replay is inferred. See the E repair disposition below.
 
 [**G-V37-C-1 · detection and classification**](../../../../../versions/v37-made-world-calibrations/C.md). At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels. The two rosters are separate. Each reader receives 148 mode counts. T also receives 74 conditional records with feature means and support, in order of entry entropy, fragile stay difference and handover share. Costs apply once per wave.
 
@@ -27,3 +27,5 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**Two correlated traits**](../../../../../versions/v37-made-world-calibrations/G_TWO.md). 864 generated rows for S and 0 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
 
 [**Mode detection and ending rules at 100 panels per cell**](../../../../../versions/v37-made-world-calibrations/C_PRECISION.md). 144 generated rows for S and 216 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Shorter replies and apparent fading after the single repair**](../../../../../versions/v37-made-world-calibrations/E_REPAIR.md). G-V37-E-1 · INSTRUMENT FAILED. Only failed checks are supplied. 0 generated rows for S and 2 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

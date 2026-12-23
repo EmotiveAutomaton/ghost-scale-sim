@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[V37 · Shorter replies and apparent fading](E_REPAIR.md) · INSTRUMENT FAILED. The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.
+
 [V37 · Detecting modes and reading their endings](C_PRECISION.md) · With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.
 
 [V37 · Correlated trait recovery](G_TWO.md) · With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes.
@@ -22,7 +24,7 @@ This is a demonstration in a made world, not evidence about people.
 
 [A2 · Predicting a stranger](A2.md) · The six original lengths first reached the criterion at 64 examples. At a fixed decision, a prediction using the prior alone came within .02 of the best in 20 of 24 cases.
 
-[E · First control check](E_INITIAL.md) · The original 190,800 panels left 28 control cells with missing estimates. The [one repair](E_DIAGNOSIS.md) passed 320 excluded pilots. Its full primary grid is running.
+[E · First control check](E_INITIAL.md) · The original 190,800 panels left 28 control cells with missing estimates. [Repair design](E_DIAGNOSIS.md). The [single repair](E_REPAIR.md) finished 320 excluded pilots and 190,800 primary panels. Two controls each had 198 of 200 estimates. The family closed as INSTRUMENT FAILED.
 
 [Paired floor check](G_FLOOR.md) · With the same generated diaries and a level change alone, clipping negative readings to zero raised false slope calls from 8 to 131 in 200 panels.
 

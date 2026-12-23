@@ -1,5 +1,7 @@
 # Sounding Line exchange index
 
+**G-V37-E-1 · instrument failed.** The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration. [Shorter replies and apparent fading](../versions/v37-made-world-calibrations/E_REPAIR.md).
+
 **G-V37-C-3 · descriptive method.** With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world. [Detecting modes and reading their endings](../versions/v37-made-world-calibrations/C_PRECISION.md).
 
 **G-V37-G-3 · descriptive method.** With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes. [Correlated trait recovery](../versions/v37-made-world-calibrations/G_TWO.md).
