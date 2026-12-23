@@ -25,3 +25,5 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**Renewed stress**](../../../../../versions/v37-made-world-calibrations/F_RENEW.md). 0 generated rows for S and 9 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
 
 [**Two correlated traits**](../../../../../versions/v37-made-world-calibrations/G_TWO.md). 864 generated rows for S and 0 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Mode detection and ending rules at 100 panels per cell**](../../../../../versions/v37-made-world-calibrations/C_PRECISION.md). 144 generated rows for S and 216 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

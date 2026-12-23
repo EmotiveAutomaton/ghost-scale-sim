@@ -1,5 +1,7 @@
 # Reading intent: every claim this simulation has tested, under its umbrella hypotheses
 
+**G-V37-C-3 · descriptive method.** With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world. [Detecting modes and reading their endings](../versions/v37-made-world-calibrations/C_PRECISION.md).
+
 **G-V37-G-3 · descriptive method.** With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes. [Correlated trait recovery](../versions/v37-made-world-calibrations/G_TWO.md).
 
 **G-V37-F-2 · descriptive method.** Renewing stress left all 7,776 exact score comparisons and all 1,296 break-even settings unchanged. [Renewed stress and delayed settlement](../versions/v37-made-world-calibrations/F_RENEW.md).

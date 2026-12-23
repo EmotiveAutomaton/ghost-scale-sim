@@ -1,6 +1,32 @@
 {
   "claims": [
     {
+      "id": "G-V37-C-3",
+      "claim_kind": "method",
+      "allowed_wording": "With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.",
+      "estimate": {
+        "stride": 40,
+        "planted": 2400,
+        "detected": 2304,
+        "eligible": 2304,
+        "called_crowd": 2304,
+        "own_called_crowd": 1134,
+        "smooth_calls": 0,
+        "none_calls": 0,
+        "panels_per_control": 1200
+      },
+      "control_status": "No calls in either control across the 36 settings. The original reference gate stands.",
+      "architecture": "Four generated worlds with restoration .25 and 100 new panels per world and setting.",
+      "assumed_choice_model": "Other cues can end a crowd mode. An own mode ends only when its own cue falls below .1.",
+      "reader": "Held-out gain against both rivals determines detection. Classification requires detection and a usable handover.",
+      "source_file": "docs/versions/v37-made-world-calibrations/C_PRECISION.md",
+      "source_line": 5,
+      "source_sha256": "6befd716636f3c45a0ff309a54e5708a5efc8102907458b0e41c3c9786a5c3b7",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-G-3",
       "claim_kind": "method",
       "allowed_wording": "With two traits correlated at .3, 36 of 36 schedule, reliability, method and timing combinations reached four in five detections at one or more tested sizes.",

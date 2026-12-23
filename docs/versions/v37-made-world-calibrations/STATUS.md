@@ -2,9 +2,9 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · Unit status
 
-**22 December · Active.** The [follow-up queue](CONTINUATION.md) is registered, including the [ordered reserve](../../../results/v37/plans/CONTINUATION.json). [G](G.md) passed the independent check of all 8,960 reference and map panels. The [paired floor check](G_FLOOR.md) adds 200 exploratory panels. The original E audit confirmed the control miss. The one repair passed 320 fresh pilots and began its full 190,800-panel grid. The [power interruption](RECOVERY.md) did not change either design. All 506 saved E cell summaries matched. The [recovery audit](../../../results/v37/E_RECOVERY.json) checked 101,260 E panels through the interruption. The missing raw values in 13 batches were regenerated. They cannot be compared individually with the lost originals.
+**23 December · Active.** The [follow-up queue](CONTINUATION.md) is registered, including the [ordered reserve](../../../results/v37/plans/CONTINUATION.json). [G](G.md) passed the independent check of all 8,960 reference and map panels. The [paired floor check](G_FLOOR.md) adds 200 exploratory panels. The original E audit confirmed the control miss. The one repair passed 320 fresh pilots and began its full 190,800-panel grid. The [power interruption](RECOVERY.md) did not change either design. All 506 saved E cell summaries matched. The [recovery audit](../../../results/v37/E_RECOVERY.json) checked 101,260 E panels through the interruption. The missing raw values in 13 batches were regenerated. They cannot be compared individually with the lost originals.
 
-[Eight exact checks passed](EXACT.md). [Z](Z.md), [C](C.md) and [A1](A1.md) are filed. The C reference and 36-setting map cover 3,680 panels. A1's control passed with one call in 20. The predicted increase in savings was absent. D1 and B1 are needed for the joint Holm calculation. The [archive check](../../../results/v37/CHECKED_ARCHIVES.json) covers 520 original calibration pilots, C1 and all 2,600 A1 fit pairs. The first A1 registration stopped before any draw. Its corrected layout and the original remain separate.
+[Eight exact checks passed](EXACT.md). [Z](Z.md), [C](C.md) and [A1](A1.md) are filed. The C reference and 36-setting map cover 3,680 panels. A1's control passed with one call in 20. The predicted increase in savings was absent. B1 is filed. D1 still holds the joint Holm calculation. The [archive check](../../../results/v37/CHECKED_ARCHIVES.json) covers 520 original calibration pilots, C1 and all 2,600 A1 fit pairs. The first A1 registration stopped before any draw. Its corrected layout and the original remain separate.
 
 The [first G1](G1_DIAGNOSIS.md) missed the node control with 21 lagged calls against a limit of 20 in 200. The [fresh repair pilots](../../../results/v37/Gpilot_REPAIR.json) passed. For true .25, the same-report mean was .25184 with standard error .00283 and coverage 40/40. The lagged mean was .25360 with standard error .00303 and coverage 39/40. The first excluded pair took 4.24 seconds including compilation. At that rate the projections were 339 seconds for all pilots, 3.77 hours for G1 and 31.64 hours for G2 if every map panel cost a full fit scaled by days. The pilots actually took 187 seconds. Half the map uses the simple fit alone. No time projection gates work.
 
@@ -62,8 +62,8 @@ The first column identifies the follow-up. The second gives its registered prima
 |H1 with 48 users|1,000 panels|Held by the [H control](H_DIAGNOSIS.md)|
 |E2 mixed gaps|97,200 panels|Usable E instrument and previous reserve|
 |G2 correlated traits|5,760 panels|[Filed](G_TWO.md) · both estimators, including null and level-only counts|
-|C2 precision|14,400 panels|[160 excluded pilots](../../../results/v37/continuation/C100/pilot.json) verified, primary running|
-|G2 precision|14,400 panels|G and previous eligible reserve|
+|C2 precision|14,400 panels|[Filed](C_PRECISION.md) · 160 pilots excluded, all 144 primary cells independently reconstructed|
+|G2 precision|14,400 panels|[80 excluded pilots](../../../results/v37/continuation/G100/pilot.json) verified, primary running|
 
 ## Readiness and timing
 

@@ -4,17 +4,19 @@ from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from ghostscale.validation.soundingline.v37 import c as modes
 from ghostscale.validation.soundingline.v37.base import (
     CAVEAT, DOC, HOME, OUT, ROOT, PACKET, TRANSFERS, read, sha, save, encode, require, utc)
 from runners import run_v37 as q
 from runners.bind_v36 import validate_inventory
 from runners.bind_v37_a import LEAF, VERSION
+from runners.file_v37 import c_counts, c_table
 from runners.file_v37_g import map_rows
 from runners.tables_v37 import count
 
 GROUPS = {"F": ("F",), "H_DIAGNOSIS": ("H",), "D_DIAGNOSIS": ("D",),
           "B": ("B", "B2"), "A4": ("A4",), "C_SPEED": ("Cfast", "Cslow"),
-          "F_RENEW": ("Frenew",), "G_TWO": ("Gtwo",)}
+          "F_RENEW": ("Frenew",), "G_TWO": ("Gtwo",), "C_PRECISION": ("C100",)}
 BELOW = "No finding about people. The comparison depends on the specified generator."
 PREFIX = (1, 2, 4, 8, 16, 32, 64, 128, 256)
 
@@ -245,6 +247,52 @@ def speeds(fast, slow):
             "separate. These panels are independent of the original speed and the precision map.", "", *lines]
 
 
+def precision(x):
+    tables = x["tables"]
+    totals = Counter()
+    for t, spec in zip(tables, modes.grid(), strict=True):
+        require(t["n"] == 100 and all(t["cell"][k] == v for k, v in spec.items()), "C precision grid")
+        require(all(0 <= v["positive"] <= v["available"] <= 100 for v in t["counts"].values()),
+                "C precision counts")
+        v = c_counts(t)
+        stride, world = spec["stride"], spec["world"]
+        totals[stride, world] += v["detected"]
+        if world in ("own", "crowd"):
+            totals[stride, "planted"] += v["detected"]
+            totals[stride, "eligible"] += v["eligible"]
+            totals[stride, "called crowd"] += t["counts"]["crowd"]["positive"]
+            totals[stride, world+" right"] += v["correct"] or 0
+            totals[stride, world+" seen"] += v["eligible"]
+    calls, details = c_table(tables)
+    lines = [f"With readings 40 steps apart, the reader detected modes in {totals[40,'planted']:,} of "
+             f"2,400 planted panels. It classified {totals[40,'called crowd']:,} of "
+             f"{totals[40,'eligible']:,} eligible panels as crowd, including "
+             f"{totals[40,'own seen']-totals[40,'own right']:,} from the own world.", "",
+             "## Detection and classification by sampling interval", "",
+             "Each row combines 12 settings with 100 fresh panels per world and setting. "
+             "The first four counts give detections out of 1,200 per world. "
+             "The final two columns give correct classifications among detections with a usable handover. "
+             "A dash marks an empty denominator.", "",
+             "| Every k steps | Own | Crowd | Smooth | None | Own right | Crowd right |",
+             "|---:|---:|---:|---:|---:|---:|---:|"]
+    for k in (1, 10, 40):
+        right = [f"{totals[k,w+' right']}/{totals[k,w+' seen']}" if totals[k,w+" seen"] else "—"
+                 for w in ("own", "crowd")]
+        lines.append(line(k, *(totals[k,w] for w in modes.WORLDS), *right))
+    return lines + ["", "## What follows from the build", "",
+                    "An own mode ends when its cue falls below .1. A crowd mode can also end when other cues rise. "
+                    "Sampling can skip the readings that distinguish these endings. The switching model can "
+                    "therefore predict held-out sequences better even when the reader cannot tell the worlds apart.", "",
+                    "This reserve repeats the [original map](C.md) at restoration .25 with the same model "
+                    "orders, gain test and handover threshold. Its 14,400 panels exclude the 160 new pilots "
+                    "and all earlier panels. The original reference gate stands. Neither recovery nor "
+                    "classification has a pass mark.", "",
+                    "## C2 and C3 by setting", "", *calls, "",
+                    "## C3 features among detections", "",
+                    "Each mean has its own support count in parentheses. A dash means no observations.",
+                    "", *details]
+
+
 def traits(x):
     grid = list(map_rows(x))
     require(len(grid) == 36 and all(t["cell"]["two"] for t in x["tables"]), "two traits")
@@ -267,13 +315,15 @@ def render(key, data):
         return score_report(data[0], key == "F_RENEW")
     if key.endswith("DIAGNOSIS"):
         return diagnoses(key[0], data[0])
-    return {"A4": priors, "C_SPEED": speeds, "G_TWO": traits, "B": conflicts}[key](*data)
+    return {"A4": priors, "C_SPEED": speeds, "G_TWO": traits, "B": conflicts,
+            "C_PRECISION": precision}[key](*data)
 
 
 TITLES = {"F": "Votes, endorsement and lifetime utility", "F_RENEW": "Renewed stress",
           "H_DIAGNOSIS": "H label check", "D_DIAGNOSIS": "D no-switch check",
           "B": "Choice rules on conflict trials", "A4": "Wide priors after reversal",
-          "C_SPEED": "Fast and slow restoration", "G_TWO": "Two correlated traits"}
+          "C_SPEED": "Fast and slow restoration", "G_TWO": "Two correlated traits",
+          "C_PRECISION": "Mode detection and ending rules at 100 panels per cell"}
 
 
 def document(key):
@@ -307,7 +357,7 @@ def document(key):
     return ("\n".join(lines)+"\n").encode(), checks
 
 
-def readings(unit, x):
+def readings(unit, x, to=None):
     if unit == "F":
         for t in x["threshold"]:
             for label in ("calm", "life"):
@@ -331,6 +381,15 @@ def readings(unit, x):
             for j, transfer in enumerate(TRANSFERS):
                 yield dict(transfer=transfer, world=w), metric, "nats per choice", (
                     v["estimate"][j]), 16, [a[j] for a in v["interval"]], dict(holm=None)
+    elif unit == "C100":
+        for t in x["tables"]:
+            v = c_counts(t)
+            yield t["cell"], "mode detection", "panels", v["detected"], t["n"], None, {}
+            if to == "T" and t["cell"]["world"] in ("own", "crowd"):
+                yield t["cell"], "correct conditional panels", "panels", v["correct"], v["eligible"], None, dict(
+                    features=v["stats"], consumer="take-over table", rival="other ending rule",
+                    limit="Requires detection and a usable handover. Missing is not zero.",
+                    action="Read entry entropy, fragile stay difference and handover with their counts.")
     elif unit == "B2":
         for c, v in x["tables"]:
             for j, n in enumerate(PREFIX):
@@ -346,7 +405,7 @@ def rows(to, key, checks):
     for unit, (obj, proof) in zip(GROUPS[key], checks):
         if (unit.startswith("F") and to != "T") or (unit == "Gtwo" and to != "S"):
             continue
-        for i, (c, metric, currency, value, n, bounds, extra) in enumerate(readings(unit, obj["outcome"])):
+        for i, (c, metric, currency, value, n, bounds, extra) in enumerate(readings(unit, obj["outcome"], to)):
             yield {"schema": "NS1.2", "from": "G", "to": to, "id": f"G-V37-{unit}-map-{i:04d}",
                    "revision": 1, "supersedes": None, "scope": "synthetic", "status": "DESCRIPTIVE ONLY",
                    "report": "INDEX.md", "population": encode(c).decode(), "target": TITLES[key],

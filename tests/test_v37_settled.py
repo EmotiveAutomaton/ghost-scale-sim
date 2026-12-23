@@ -84,3 +84,26 @@ def test_claim_bindings_and_coverage():
         if path.stem in f.GROUPS:
             assert item["allowed_wording"] in path.read_text(encoding="utf-8").splitlines()[item["source_line"]-1]
     assert {"G-V37-F-1", "G-V37-A-4", "G-V37-B-1"} <= set(ids)
+
+
+def test_precision_preserves_conditioning_and_controls():
+    from runners import file_v37_settled as f
+    x = f.checked("C100")[0]["outcome"]
+    assert "2,304 of 2,400" in f.precision(x)[0]
+    common = list(f.readings("C100", x, "S"))
+    full = list(f.readings("C100", x, "T"))
+    assert len(common) == 144 and len(full) == 216
+    assert [r for r in full if r[1] == "mode detection"] == common
+    controls = [r for r in common if r[0]["world"] in ("smooth", "none")]
+    assert len(controls) == 72 and all(r[3:5] == (0, 100) for r in controls)
+    conditional = [r for r in full if r[1] == "correct conditional panels"]
+    assert all(r[4] == r[6]["features"][2]["n"] for r in conditional)
+    sparse = [r for r in conditional if r[0]["stride"] == 40]
+    assert sum(r[4] for r in sparse) == 2304
+    assert all(r[3] == (0 if r[0]["world"] == "own" else r[4]) for r in sparse)
+    x["tables"][0]["counts"]["crowd"]["positive"] = 101
+    with pytest.raises(ValueError, match="precision counts"):
+        f.precision(x)
+    x["tables"][0] = x["tables"][1]
+    with pytest.raises(ValueError, match="precision grid"):
+        f.precision(x)

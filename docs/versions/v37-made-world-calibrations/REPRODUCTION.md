@@ -4,6 +4,8 @@ This is a demonstration in a made world, not evidence about people.
 
 ## Settled continuation results
 
+Run `runners.file_v37_settled C_PRECISION` in module mode to check the [100-panel map](C_PRECISION.md) against the [archived batch audit](../../../results/v37/C100_FOLLOW_AUDIT.json). The audit compared 33 pilot and 2,880 primary batches with their replays. The grid keeps the original model orders, smooth moments and handover threshold. For the row at spacing 40, add the 12 detection counts for each planted generator before computing conditional classification. Both readers receive the 144 detection counts. T also receives 72 classifications with entry entropy, fragile stay difference and handover share, each with its own support count.
+
 Use `G_TWO` to reproduce the correlated-trait map. Each schedule and reliability has two methods and two timing targets. A recovery threshold alone says nothing about specificity. For example, at the original day count and reliability .5, the simple same-report method also called 23 of 40 level-only panels. The table retains every control count and dose.
 
 Use `F_RENEW` to compare the renewal run with the original F grid. This check matches all exact prices and both break-even columns separately from the estimates on fresh lives.
