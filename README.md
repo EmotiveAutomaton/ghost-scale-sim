@@ -1,5 +1,15 @@
 # Ghost Scale Simulation
 
+[V37 · A3 orientation check](docs/versions/v37-made-world-calibrations/A3_ALIGNMENT.md) · Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change.
+
+[V37 · Starting directions and reversal](docs/versions/v37-made-world-calibrations/A3.md) · In the smooth world, seeds lowered estimated cost in 20 of 40 transfer settings, with a positive lower interval bound in 20.
+
+[V37 · Predicting a stranger’s next act](docs/versions/v37-made-world-calibrations/A2.md) · Both rules first came within .02 of their best prediction error at 64 examples in all 12 transfer and command settings.
+
+[V37 · Paired measurement floor check](docs/versions/v37-made-world-calibrations/G_FLOOR.md) · With the same generated diaries and a level change alone, clipping negative readings to zero raised false slope calls from 8 to 131 in 200 panels.
+
+[V37 · Diary level and slope](docs/versions/v37-made-world-calibrations/G.md) · When the trait changed only the starting level, the two-step method called a same-report slope change in 146 of 200 panels. The repaired censored model made 16 such calls.
+
 [V37 A1 · Command count](docs/versions/v37-made-world-calibrations/A1.md) · The shared code saved the most at one bit even in the smooth world. At three bits its estimated saving fell as the comparison moved from two to eight commands. The graph interval included zero.
 
 [V37 · Mode detection](docs/versions/v37-made-world-calibrations/C.md) · The reader found modes in all 40 planted panels at one coarse sampling setting but misidentified the cause in 20 of them. [Count tables and limits](docs/versions/v37-made-world-calibrations/C.md)

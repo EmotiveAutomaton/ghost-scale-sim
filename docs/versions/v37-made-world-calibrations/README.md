@@ -2,6 +2,18 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[A · Reading and learning](A.md) · [A3](A3.md) found that well-aligned seeds helped in the four-command and smooth worlds. The [alignment check](A3_ALIGNMENT.md) found a small additional saving when the learner’s sectors matched the command directions. A4 remains in the reserve.
+
+[A2 · Predicting a stranger](A2.md) · The six original lengths first reached the criterion at 64 examples. At a fixed decision, a prediction using the prior alone came within .02 of the best in 20 of 24 cases.
+
+[E · First control check](E_INITIAL.md) · The original 190,800 panels left 28 control cells with missing estimates. The [one repair](E_DIAGNOSIS.md) passed 320 excluded pilots. Its full primary grid is running.
+
+[Paired floor check](G_FLOOR.md) · With the same generated diaries and a level change alone, clipping negative readings to zero raised false slope calls from 8 to 131 in 200 panels.
+
+[G · Diary level and slope](G.md) · When the trait changed only the starting level, the two-step method called a same-report slope change in 146 of 200 panels. The repaired censored model made 16 such calls. The [paired floor study](G_FLOOR_PLAN.md) isolates the role of censoring on fresh panels.
+
+[Remaining studies](CONTINUATION.md) · The [registered continuation](../../../results/v37/plans/CONTINUATION.json) includes the original controls and all nine reserve studies. See the [unit status](STATUS.md) for actual admissions.
+
 [21 December recovery](RECOVERY.md) · All 506 saved cell summaries matched. The E grid resumed on its original registration. The [first G1 control miss](G1_DIAGNOSIS.md) preceded the interruption. Fresh pilots qualified the one permitted repair. [Current units](STATUS.md).
 
 [V37 A1 · Command count](A1.md) · The shared code saved the most at one bit even in the smooth world. At three bits its estimated saving fell as the comparison moved from two to eight commands. The graph interval included zero.

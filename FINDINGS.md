@@ -1,5 +1,15 @@
 # Every question this project asked, and where its answer stands today
 
+**G-V37-ALIGN-1 · descriptive method.** Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change. [A3 orientation check](docs/versions/v37-made-world-calibrations/A3_ALIGNMENT.md).
+
+**G-V37-A-3 · descriptive method.** In the smooth world, seeds lowered estimated cost in 20 of 40 transfer settings, with a positive lower interval bound in 20. [Starting directions and reversal](docs/versions/v37-made-world-calibrations/A3.md).
+
+**G-V37-A-2 · descriptive method.** Both rules first came within .02 of their best prediction error at 64 examples in all 12 transfer and command settings. [Predicting a stranger’s next act](docs/versions/v37-made-world-calibrations/A2.md).
+
+**G-V37-G-2 · descriptive method.** With the same generated diaries and a level change alone, clipping negative readings to zero raised false slope calls from 8 to 131 in 200 panels. [Paired measurement floor check](docs/versions/v37-made-world-calibrations/G_FLOOR.md).
+
+**G-V37-G-1 · descriptive method.** When the trait changed only the starting level, the two-step method called a same-report slope change in 146 of 200 panels. The repaired censored model made 16 such calls. [Diary level and slope](docs/versions/v37-made-world-calibrations/G.md).
+
 **G-V37-A-1 · descriptive method.** At three bits the estimated saving from the shared code was smaller with eight commands than with two on both transfers. The graph interval included zero. The predicted increase was absent. [Costs, null pairs and scope](docs/versions/v37-made-world-calibrations/A1.md).
 
 **G-V37-C-1 · descriptive method.** At noise 1 with 80 readings spaced 40 steps apart, the reader detected modes in all 40 planted panels and none of 40 controls. It called every detected panel crowd, including all 20 own panels. [Detection, handover and controls](docs/versions/v37-made-world-calibrations/C.md).

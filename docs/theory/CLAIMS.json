@@ -1,6 +1,137 @@
 {
   "claims": [
     {
+      "id": "G-V37-ALIGN-1",
+      "claim_kind": "method",
+      "allowed_wording": "Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change.",
+      "estimate": {
+        "mean": [
+          0.013867113576449973,
+          0.013770547724941403
+        ],
+        "interval": [
+          [
+            0.00253269197053496,
+            0.0013957739707768017
+          ],
+          [
+            0.0255950013328337,
+            0.026057487036041757
+          ]
+        ],
+        "smooth_rotation": [
+          0.001205104082638922,
+          -0.011910721469608846
+        ],
+        "life": 32,
+        "held_worlds_per_fit": 800
+      },
+      "control_status": "Both descriptive intervals exclude zero and include .02. Both smooth orientations benefit from a seed.",
+      "architecture": "Four-sector learner, both sector and prior orientation moved together by 45 degrees.",
+      "assumed_choice_model": "Targets with a four-command dictionary in two orientations and a smooth rival.",
+      "reader": "Paired equally weighted alignment contrast, 2,000 crossed draws.",
+      "source_file": "docs/versions/v37-made-world-calibrations/A3_ALIGNMENT.md",
+      "source_line": 5,
+      "source_sha256": "6ecdb888f6cf7a3ecdc8628e5bf159f69ffcaa6c831bbb8f19763decae6fea84",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-A-3",
+      "claim_kind": "method",
+      "allowed_wording": "In the smooth world, seeds lowered estimated cost in 20 of 40 transfer settings, with a positive lower interval bound in 20.",
+      "estimate": {
+        "transfers": 2,
+        "smooth_favourable": 20,
+        "smooth_settings": 40,
+        "short_discrete_unmatched_at_double": 11,
+        "short_settings": 12
+      },
+      "control_status": "The smooth control is counterevidence to a discrete interpretation. Both worlds use the four-sector learner.",
+      "architecture": "Four cue sectors, feedback and three costs over five life lengths.",
+      "assumed_choice_model": "Fixed seed weight of eight examples and common observation scheme.",
+      "reader": "Costs before and after reversing the target. Open comparisons remain censored.",
+      "source_file": "docs/versions/v37-made-world-calibrations/A3.md",
+      "source_line": 5,
+      "source_sha256": "505eccdddf4da8c8633c41186c955593eb57d106dbdb857bf34bf02e29449363",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-A-2",
+      "claim_kind": "method",
+      "allowed_wording": "Both rules first came within .02 of their best prediction error at 64 examples in all 12 transfer and command settings.",
+      "estimate": {
+        "original_first": 64,
+        "settings": 12,
+        "rules": 2,
+        "first_zero_at_fixed_target": 20,
+        "extended_rows": 24,
+        "largest_smooth_gap": 0.00421477121079356
+      },
+      "control_status": "The first run missed 3 of 12 ties. The repaired run passed 12 of 12 registered comparisons and 16 of 16 on the exploratory fixed target.",
+      "architecture": "Continuous and quantized public rules, with independent control angles averaged inside each fit.",
+      "assumed_choice_model": "Equal direct prices. Achieved state cost differs.",
+      "reader": "Ridge residuals around a known family prior. Exploratory zero-prefix results qualify the reading.",
+      "source_file": "docs/versions/v37-made-world-calibrations/A2.md",
+      "source_line": 5,
+      "source_sha256": "db7043f0b70f14559a87d3ce591f345e385a6e03950703eb2237cb8be0de075a",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-G-2",
+      "claim_kind": "method",
+      "allowed_wording": "With the same generated diaries and a level change alone, clipping negative readings to zero raised false slope calls from 8 to 131 in 200 panels.",
+      "estimate": {
+        "paired_panels": 200,
+        "level_before": 8,
+        "level_after": 131,
+        "gained": 129,
+        "lost": 6,
+        "null_before": 8,
+        "null_after": 9,
+        "slope_before": 199,
+        "slope_after": 197
+      },
+      "control_status": "Both null counts passed the 20 in 200 limit. Fresh exploratory check on the first outcome.",
+      "architecture": "One diary tape under three laws, read with and without a zero floor.",
+      "assumed_choice_model": "Assigned current effect or level only, plus an unchanged comparison.",
+      "reader": "Two-step current slope, 2,000 whole-person draws.",
+      "source_file": "docs/versions/v37-made-world-calibrations/G_FLOOR.md",
+      "source_line": 5,
+      "source_sha256": "69102bab86af7e76562a13a8950f5e4032d4091bfbc94e5bdf72d21fac770299",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-G-1",
+      "claim_kind": "method",
+      "allowed_wording": "When the trait changed only the starting level, the two-step method called a same-report slope change in 146 of 200 panels. The repaired censored model made 16 such calls.",
+      "estimate": {
+        "panels": 200,
+        "simple_current": 146,
+        "ceiling_current": 16,
+        "original_lagged": 21,
+        "repaired_lagged": 7,
+        "reliability": 0.7
+      },
+      "control_status": "Original node lag control missed. All twelve repaired reference checks passed. Both map and reference verified.",
+      "architecture": "Censored mixed model with estimated intercept spread and two-step regression on the same floor-limited diaries.",
+      "assumed_choice_model": "Generated trait changes baseline only. Observed cue effects may vary with floor exposure.",
+      "reader": "Current term of first outcome with measured trait and model-specific 95% intervals.",
+      "source_file": "docs/versions/v37-made-world-calibrations/G.md",
+      "source_line": 5,
+      "source_sha256": "5fac92c69a3492b78deead2e29db1dfa8604d105343a3aec132dabc886aff673",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-A-1",
       "claim_kind": "method",
       "allowed_wording": "At three bits the estimated saving from the shared code was smaller with eight commands than with two on both transfers. The graph interval included zero. The predicted increase was absent.",
