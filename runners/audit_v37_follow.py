@@ -56,6 +56,19 @@ def verify_floor():
     return token,confirmed
 
 
+def verify_joint(outcome,recorded):
+    """B itself is auditable while the joint Holm decision is pending on D."""
+    source=m.file("D")
+    d=read(source) if source.is_file() else None
+    if d is None or d["state"]!="verified":
+        require("holm" in recorded and recorded["holm"] is None and outcome["holm"] is None,
+                "Holm prerequisites")
+        return
+    require(read(m.LOCAL/"D/primary/settled.json")["sha"]==sha(source),"D settlement")
+    outcome["holm"]=scores.comparisons.holm(read(OUT/"A1_PRIMARY.json")["outcome"],d["outcome"],outcome)
+    require(q.seal(outcome["holm"])==q.seal(recorded["holm"]),"Holm reconstruction")
+
+
 def verify_study(unit):
     spec,token=m.binding()
     source=m.LOCAL/unit
@@ -110,11 +123,8 @@ def verify_study(unit):
             total+=n
         KEYS.clear()
         outcome=scores.outcome(unit,stage,tables)
-        if unit=="B" and stage=="primary" and "holm" in obj["outcome"]:
-            d=read(m.file("D"))
-            require(d["state"]=="verified" and read(m.LOCAL/"D/primary/settled.json")["sha"]==
-                    sha(m.file("D")),"Holm prerequisites")
-            outcome["holm"]=scores.comparisons.holm(read(OUT/"A1_PRIMARY.json")["outcome"],d["outcome"],outcome)
+        if unit=="B" and stage=="primary":
+            verify_joint(outcome,obj["outcome"])
         passed=stage=="screen" or outcome.get("gate",True)
         state="verified" if passed else ("INSTRUMENT FAILED" if unit=="Erepair" else "diagnose")
         require(receipts==obj["receipts"] and cpu==obj["worker_cpu"] and elapsed==obj["elapsed"]

@@ -8,7 +8,7 @@ This is a demonstration in a made world, not evidence about people.
 
 The [first G1](G1_DIAGNOSIS.md) missed the node control with 21 lagged calls against a limit of 20 in 200. The [fresh repair pilots](../../../results/v37/Gpilot_REPAIR.json) passed. For true .25, the same-report mean was .25184 with standard error .00283 and coverage 40/40. The lagged mean was .25360 with standard error .00303 and coverage 39/40. The first excluded pair took 4.24 seconds including compilation. At that rate the projections were 339 seconds for all pilots, 3.77 hours for G1 and 31.64 hours for G2 if every map panel cost a full fit scaled by days. The pilots actually took 187 seconds. Half the map uses the simple fit alone. No time projection gates work.
 
-Seventeen of the 32 registered units are filed. The [continuation](CONTINUATION.md) binds the remaining primary comparisons, the single E repair and all nine reserve grids to 736,374 new random streams. This is a registration. Only rows with completed checks and reports are marked landed. The [operating notes](REPRODUCTION.md) distinguish those states.
+Twenty-three of the 32 registered units have passed their checks and been filed. Three E rows share the live repair. Six H and D rows await qualified controls. The [continuation](CONTINUATION.md) binds the comparisons, the E repair and the nine reserve grids to 736,374 new random streams. The [operating notes](REPRODUCTION.md) distinguish admission, review and filing.
 
 The [first E check](E_INITIAL.md) confirmed 28 incomplete control cells, all at 5,000 incidents. The original availability requirement stays in force. [Diagnosis and single repair](E_DIAGNOSIS.md). The A2 and A3 status write conflicts left [31](../../../results/v37/CONTINUATION_IO.json) and [236](../../../results/v37/A3_IO.json) verified pilot pairs intact. These counts enter their stage totals once. A2 missed the smooth tie at three of 12 prefixes. The [single repair](A2.md) cleared all 12 controls. The separate [orientation check](A3_ALIGNMENT.md) and [paired floor study](G_FLOOR.md) are exploratory.
 
@@ -32,22 +32,22 @@ Every row names one registered unit, its state and the next dependency or eviden
 |A1|landed|[Paired command sweep](A1.md) · 1,200 excluded pairs, 280 screens and 1,120 primaries|
 |A2|landed|[Strangers](A2.md) · 12/12 original-grid ties on the one [repair](A2_DIAGNOSIS.md), 16/16 on the extra check|
 |A3|landed|[Learning and reversal](A3.md) · [600 independent pair checks](../../../results/v37/A3_FOLLOW_AUDIT.json) · [A overview](A.md)|
-|A4|running|[Wide priors](A_FOLLOW_PLAN.md) · primary work settled, independent review pending|
+|A4|landed|[Wide priors](A4.md) · recovery beyond 64 post-change decisions in all ten comparisons|
 |F0|landed|[Unit test passed](EXACT.md)|
-|F1|running|[Score rules](F_PLAN.md) · primary work settled, independent review under way|
-|F2|running|No-regret and perfect-reading controls on the F1 grid|
-|F3|running|Shares the F1 grid and compares the cost of asking|
+|F1|landed|[Break-even map](F.md) · 7,776 settings and 1,296 accuracy thresholds per delayed score|
+|F2|landed|[Control counts](F.md) · 1,944 zero-regret and 243 perfect-reading checks passed|
+|F3|landed|[One question](F.md) · all three scores by fee|
 |H0|landed|[Unit test passed](EXACT.md)|
-|H1|blocked|[Bargaining rules](H_PLAN.md) · control under review|
+|H1|blocked|[Label diagnosis](H_DIAGNOSIS.md) · 25 false differences in 200 panels, limit 20. One repair available.|
 |H2|blocked|Ghost · H1 and dependencies|
 |H3|blocked|Ghost · H1 and dependencies|
 |D0|landed|[Unit test passed](EXACT.md)|
-|D1|blocked|[Reader design](D_PLAN.md) · control under review|
+|D1|blocked|[No-switch diagnosis](D_DIAGNOSIS.md) · .00705 on changed roles exceeded .005. One repair available.|
 |D2|blocked|Ghost · D1 and dependencies|
 |D3|blocked|Ghost · D1 and dependencies|
 |B0|landed|[Unit test passed](EXACT.md)|
-|B1|running|[Conflict design](B_PLAN.md) · independent review pending, joint decision awaits D1|
-|B2|running|Independent review of the conflict trial counts pending|
+|B1|landed|[Conflict choices](B.md) · separate comparisons only, joint Holm decision held by D1|
+|B2|landed|[Trial counts](B.md) · 3,600 independent agents with nested prefixes|
 
 ## Ordered reserve
 
@@ -55,11 +55,11 @@ The first column identifies the follow-up. The second gives its registered prima
 
 |Study|Size|Dependency|
 |---|---:|---|
-|A4 wide priors|32 fit rows|A3|
+|A4 wide priors|32 fit rows|[Filed](A4.md) after A3|
 |C2 fast restoration|2,880 panels|A4 in order, C checked|
 |C2 slow restoration|2,880 panels|Fast map|
 |F1 renewed stress|7,776 settings|F and preceding maps|
-|H1 with 48 users|1,000 panels|H and previous reserve|
+|H1 with 48 users|1,000 panels|Held by the [H control](H_DIAGNOSIS.md)|
 |E2 mixed gaps|97,200 panels|Usable E instrument and previous reserve|
 |G2 correlated traits|5,760 panels|G and previous eligible reserve|
 |C2 precision|14,400 panels|[160 excluded pilots](../../../results/v37/continuation/C100/pilot.json) verified, primary running|

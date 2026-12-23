@@ -1,6 +1,81 @@
 {
   "claims": [
     {
+      "id": "G-V37-F-1",
+      "claim_kind": "method",
+      "allowed_wording": "Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.",
+      "estimate": {
+        "settings": 1296,
+        "calm": 972,
+        "life": 972
+      },
+      "control_status": "All 1,944 zero-regret settings and 243 positive-regret settings with perfect reading and no push-back passed.",
+      "architecture": "Four answers with delayed settlement and a conditional opportunity to ask.",
+      "assumed_choice_model": "Regret, success and later opportunity costs follow the registered probability grid.",
+      "reader": "Exact 60-step recursion checked by forward occupancy and paired generated lives.",
+      "source_file": "docs/versions/v37-made-world-calibrations/F.md",
+      "source_line": 5,
+      "source_sha256": "0609068d2a0baee33b3e065a76f40ffd7b5bc00a0ce994ad6db6b2e5cf225cc4",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-B-1",
+      "claim_kind": "method",
+      "allowed_wording": "At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator.",
+      "estimate": {
+        "choice_noise": 0.25,
+        "threshold": 160,
+        "agents": 200,
+        "graph": [
+          16,
+          1
+        ],
+        "roles": [
+          16,
+          1
+        ]
+      },
+      "control_status": "Both structured contrasts cleared the local margin. Flat has no correct label. The joint decision awaits a usable D1.",
+      "architecture": "One-layer and two-stage readers each fit one inverse noise parameter.",
+      "assumed_choice_model": "The three choice laws act on matched conflict scenes.",
+      "reader": "Held choices on both transfers. Ties never count toward 160.",
+      "source_file": "docs/versions/v37-made-world-calibrations/B.md",
+      "source_line": 5,
+      "source_sha256": "962c3a738c21b5df16275c2b1282044ba4302535fa91d5086272888b89117e75",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
+      "id": "G-V37-A-4",
+      "claim_kind": "method",
+      "allowed_wording": "At every tested share of wide priors, neither transfer returned within .02 of its pre-change mean cost in a full eight-decision block during the next 64 decisions.",
+      "estimate": {
+        "shares": [
+          0,
+          0.05,
+          0.1,
+          0.2,
+          0.4
+        ],
+        "transfers": 2,
+        "recovered": 0,
+        "post_change_decisions": 64
+      },
+      "control_status": "All ten recovery times are right-censored. A4 uses the verified A3 design.",
+      "architecture": "Nested populations with initial weights one and eight.",
+      "assumed_choice_model": "Commands reverse at the midpoint in the change condition.",
+      "reader": "First full eight-step block within .02 of pre-change mean cost.",
+      "source_file": "docs/versions/v37-made-world-calibrations/A4.md",
+      "source_line": 5,
+      "source_sha256": "35cd852f402d1857352bc0b26f2f926e71baf7b517af8c2b49e02a828e18d794",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-ALIGN-1",
       "claim_kind": "method",
       "allowed_wording": "Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change.",

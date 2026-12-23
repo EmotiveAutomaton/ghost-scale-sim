@@ -2,7 +2,15 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
-[A · Reading and learning](A.md) · [A3](A3.md) found that well-aligned seeds helped in the four-command and smooth worlds. The [alignment check](A3_ALIGNMENT.md) found a small additional saving when the learner’s sectors matched the command directions. A4 remains in the reserve.
+[V37 · Shortcut requests under three scores](F.md) · Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.
+
+[V37 · Picking a rule from conflict choices](B.md) · At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator.
+
+[V37 · Wide priors after a reversal](A4.md) · At every tested share of wide priors, neither transfer returned within .02 of its pre-change mean cost in a full eight-decision block during the next 64 decisions.
+
+[A · Reading and learning](A.md) · [A3](A3.md) found that well-aligned seeds helped in the four-command and smooth worlds. The [alignment check](A3_ALIGNMENT.md) found a small additional saving when the learner’s sectors matched the command directions. [A4](A4.md) checks how long recovery took.
+
+[H label check](H_DIAGNOSIS.md) and [D no-switch check](D_DIAGNOSIS.md) · Both missed their controls on the first attempt. Each has one repair available. D3 and the joint Holm decision remain held.
 
 [A2 · Predicting a stranger](A2.md) · The six original lengths first reached the criterion at 64 examples. At a fixed decision, a prediction using the prior alone came within .02 of the best in 20 of 24 cases.
 

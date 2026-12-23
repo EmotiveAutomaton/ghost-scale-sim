@@ -13,3 +13,9 @@ Each recipient can use the two transfers to check how a cheaper or better altern
 [**A · commands and priors**](../../../../../versions/v37-made-world-calibrations/A.md). G-V37-A-1 compares savings at three bits. G-V37-A-2 gives first qualifying lengths on the original grid and the exploratory fixed target. G-V37-A-3 gives gains before reversal, including the smooth world. [G-V37-ALIGN-1](../../../../../versions/v37-made-world-calibrations/A3_ALIGNMENT.md) is the exploratory alignment comparison. Zero commands means smooth. A count of zero seen actions means the prior alone.
 
 [**G-V37-G-2 · paired floor check**](../../../../../versions/v37-made-world-calibrations/G_FLOOR.md). Each of the same 200 generated panels supplies six readings. Apply the shared CPU time only once per primary run across all rows and both copies. The unit pages give preparation and check costs.
+
+[**Votes, endorsement and lifetime utility**](../../../../../versions/v37-made-world-calibrations/F.md). 0 generated rows for S and 2592 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Choice rules on conflict trials**](../../../../../versions/v37-made-world-calibrations/B.md). 168 generated rows for S and 168 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.
+
+[**Wide priors after reversal**](../../../../../versions/v37-made-world-calibrations/A4.md). 10 generated rows for S and 10 for T. Count each primary's cost once. See the report for controls and the limits on interpretation.

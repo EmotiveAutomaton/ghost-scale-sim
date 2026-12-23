@@ -1,5 +1,11 @@
 # Ghost Scale Simulation
 
+[V37 · Shortcut requests under three scores](docs/versions/v37-made-world-calibrations/F.md) · Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility.
+
+[V37 · Picking a rule from conflict choices](docs/versions/v37-made-world-calibrations/B.md) · At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator.
+
+[V37 · Wide priors after a reversal](docs/versions/v37-made-world-calibrations/A4.md) · At every tested share of wide priors, neither transfer returned within .02 of its pre-change mean cost in a full eight-decision block during the next 64 decisions.
+
 [V37 · A3 orientation check](docs/versions/v37-made-world-calibrations/A3_ALIGNMENT.md) · Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change.
 
 [V37 · Starting directions and reversal](docs/versions/v37-made-world-calibrations/A3.md) · In the smooth world, seeds lowered estimated cost in 20 of 40 transfer settings, with a positive lower interval bound in 20.

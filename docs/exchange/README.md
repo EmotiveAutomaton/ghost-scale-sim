@@ -1,5 +1,11 @@
 # Sounding Line exchange index
 
+**G-V37-F-1 · descriptive method.** Offering an alternative beat fulfilling the request at one or more tested reading accuracies in 972 of 1,296 settings on calm endorsement and 972 on lifetime utility. [Shortcut requests under three scores](../versions/v37-made-world-calibrations/F.md).
+
+**G-V37-B-1 · descriptive method.** At choice noise .25 both transfers first reached 160 correct selections in 200 agents at 16 trials for the one-layer generator and one trial for the two-stage generator. [Picking a rule from conflict choices](../versions/v37-made-world-calibrations/B.md).
+
+**G-V37-A-4 · descriptive method.** At every tested share of wide priors, neither transfer returned within .02 of its pre-change mean cost in a full eight-decision block during the next 64 decisions. [Wide priors after a reversal](../versions/v37-made-world-calibrations/A4.md).
+
 **G-V37-ALIGN-1 · descriptive method.** Matching the learner’s sectors to the command directions increased mean seed savings by .0139 per decision on a new graph and .0138 after a role change. [A3 orientation check](../versions/v37-made-world-calibrations/A3_ALIGNMENT.md).
 
 **G-V37-A-3 · descriptive method.** In the smooth world, seeds lowered estimated cost in 20 of 40 transfer settings, with a positive lower interval bound in 20. [Starting directions and reversal](../versions/v37-made-world-calibrations/A3.md).
