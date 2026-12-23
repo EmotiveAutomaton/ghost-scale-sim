@@ -12,19 +12,31 @@ from runners.bind_v36 import validate_inventory
 from runners.bind_v37_a import LEAF, VERSION
 from runners.file_v37 import c_counts, c_table
 from runners import file_v37_incidents as incidents
+from runners import file_v37_controls as controls
 from runners.file_v37_g import map_rows
 from runners.tables_v37 import count
 
 GROUPS = {"F": ("F",), "H_DIAGNOSIS": ("H",), "D_DIAGNOSIS": ("D",),
           "B": ("B", "B2"), "A4": ("A4",), "C_SPEED": ("Cfast", "Cslow"),
           "F_RENEW": ("Frenew",), "G_TWO": ("Gtwo",), "C_PRECISION": ("C100",),
-          "E_REPAIR": ("Erepair",)}
+          "E_REPAIR": ("Erepair",), "H_REPAIR": ("Hrepair",), "D_REPAIR": ("Drepair",),
+          "H_48": ("H48",), "D3": ("D3",)}
 BELOW = "No finding about people. The comparison depends on the specified generator."
 PREFIX = (1, 2, 4, 8, 16, 32, 64, 128, 256)
 
 
+def evidence(unit, stage="audit"):
+    if unit in controls.NAMES:
+        return controls.stage(unit, stage)
+    if stage == "audit":
+        return OUT / (unit + "_FOLLOW_AUDIT.json")
+    return OUT / "continuation" / unit / (stage + ".json")
+
+
 def checked(unit):
-    path = OUT / (unit + "_FOLLOW_AUDIT.json")
+    if unit in controls.NAMES:
+        return controls.checked(unit)
+    path = evidence(unit)
     proof = read(path)
     plan = read(OUT / "plans/CONTINUATION.json")
     # These three receipts predate the pending-Holm fix. Their verifier is in bf62ab43b9.
@@ -313,6 +325,12 @@ def traits(x):
 
 
 def render(key, data):
+    if key in ("H_REPAIR", "H_48"):
+        return controls.bargaining(GROUPS[key][0], data[0])
+    if key == "D_REPAIR":
+        return controls.attention(data[0])
+    if key == "D3":
+        return controls.probes(data[0])
     if key.startswith("F"):
         return score_report(data[0], key == "F_RENEW")
     if key.endswith("DIAGNOSIS"):
@@ -326,14 +344,16 @@ TITLES = {"F": "Votes, endorsement and lifetime utility", "F_RENEW": "Renewed st
           "B": "Choice rules on conflict trials", "A4": "Wide priors after reversal",
           "C_SPEED": "Fast and slow restoration", "G_TWO": "Two correlated traits",
           "C_PRECISION": "Mode detection and ending rules at 100 panels per cell",
-          "E_REPAIR": "Shorter replies and apparent fading after the single repair"}
+          "E_REPAIR": "Shorter replies and apparent fading after the single repair",
+          "H_REPAIR": "Shared games and random labels", "H_48": "Bargaining with 48 users",
+          "D_REPAIR": "Attention and earlier choices", "D3": "Callouts and held choices"}
 
 
 def document(key):
     units = GROUPS[key]
     checks = [checked(u) for u in units]
     adverse = key.endswith("DIAGNOSIS")
-    failed = key == "E_REPAIR" and not checks[0][0]["outcome"]["gate"]
+    failed = key in ("E_REPAIR", "H_REPAIR", "D_REPAIR") and not checks[0][0]["outcome"]["gate"]
     state = "INSTRUMENT FAILED" if failed else ("diagnose" if adverse else "verified")
     require(all(obj["state"] == state for obj, proof in checks), "instrument disposition")
     table = render(key, [obj["outcome"] for obj, proof in checks])
@@ -350,8 +370,10 @@ def document(key):
             if split not in proof["stages"]:
                 continue
             v = proof["stages"][split]
-            lines.append(line(f"[{unit}](../../../results/v37/{unit}_FOLLOW_AUDIT.json)",
-                              f"[{split}](../../../results/v37/continuation/{unit}/{split}.json)",
+            audit_link = evidence(unit).relative_to(ROOT).as_posix()
+            source_link = evidence(unit, split).relative_to(ROOT).as_posix()
+            lines.append(line(f"[{unit}](../../../{audit_link})",
+                              f"[{split}](../../../{source_link})",
                               v["count"], *(f"{v[k]:.3f}" for k in ("cpu", "overhead_cpu", "verify_cpu"))))
     if key.startswith("F"):
         lines += ["", "The unit count for primary is settings. Each has 200 paired lives. "
@@ -362,7 +384,9 @@ def document(key):
 
 
 def readings(unit, x, to=None):
-    if unit == "F":
+    if unit in controls.NAMES:
+        yield from controls.readings(unit, x, to)
+    elif unit == "F":
         for t in x["threshold"]:
             for label in ("calm", "life"):
                 bound = t["bounds"][label]
@@ -457,7 +481,7 @@ def file_group(key, write=False):
     require(manifest["packet"] == PACKET and manifest["sender"] == "G", "leaf identity")
     old = validate_inventory(LEAF)
     proof = dict(report=sha(page), units={
-        u: dict(audit=sha(OUT / (u+"_FOLLOW_AUDIT.json")), result=a["stages"]["primary"]["sha"])
+        u: dict(audit=sha(evidence(u)), result=a["stages"]["primary"]["sha"])
         for u, (_, a) in zip(GROUPS[key], checks)})
     new = {to: list(rows(to, key, checks)) for to in ("S", "T")}
     size = sum(len(r) for r in new.values())
@@ -474,6 +498,10 @@ def file_group(key, write=False):
         status = "INSTRUMENT FAILED. Only failed checks are supplied." if not checks[0][0]["outcome"]["gate"] else (
             "DESCRIPTIVE ONLY. Each count retains its availability and missing panel count.")
         line2 = "G-V37-E-1 · " + status + " " + line2
+    if GROUPS[key][0] in controls.NAMES:
+        claim = {"H_REPAIR":"H-1", "H_48":"H-2", "D_REPAIR":"D-1", "D3":"D-2"}[key]
+        status = "INSTRUMENT FAILED" if checks[0][0]["state"] == "INSTRUMENT FAILED" else "DESCRIPTIVE ONLY"
+        line2 = f"G-V37-{claim} · {status}. " + line2
     with TemporaryDirectory(dir=LEAF.parent) as temp:
         folder = Path(temp)
         index = (LEAF/"INDEX.md").read_bytes()

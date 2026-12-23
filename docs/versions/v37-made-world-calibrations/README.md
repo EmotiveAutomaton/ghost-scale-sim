@@ -2,6 +2,8 @@ This is a demonstration in a made world, not evidence about people.
 
 # V37 · What can a reader tell from a short record?
 
+[V37 · Shared games and random labels](H_REPAIR.md) · Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.
+
 [V37 · Shorter replies and apparent fading](E_REPAIR.md) · INSTRUMENT FAILED. The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.
 
 [V37 · Detecting modes and reading their endings](C_PRECISION.md) · With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.
@@ -20,7 +22,7 @@ This is a demonstration in a made world, not evidence about people.
 
 [A · Reading and learning](A.md) · [A3](A3.md) found that well-aligned seeds helped in the four-command and smooth worlds. The [alignment check](A3_ALIGNMENT.md) found a small additional saving when the learner’s sectors matched the command directions. [A4](A4.md) checks how long recovery took.
 
-[H label check](H_DIAGNOSIS.md) and [D no-switch check](D_DIAGNOSIS.md) · Both missed their controls on the first attempt. Each has one repair available. D3 and the joint Holm decision remain held.
+[H label check](H_DIAGNOSIS.md) and [D no-switch check](D_DIAGNOSIS.md) · Both missed their controls on the first attempt. The [H repair](H_REPAIR.md) is filed. D3 and the joint Holm decision await the D repair.
 
 [A2 · Predicting a stranger](A2.md) · The six original lengths first reached the criterion at 64 examples. At a fixed decision, a prediction using the prior alone came within .02 of the best in 20 of 24 cases.
 

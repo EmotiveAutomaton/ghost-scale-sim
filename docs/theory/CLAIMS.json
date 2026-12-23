@@ -1,6 +1,32 @@
 {
   "claims": [
     {
+      "id": "G-V37-H-1",
+      "claim_kind": "method",
+      "allowed_wording": "Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.",
+      "estimate": {
+        "panels": 200,
+        "randomized": 12,
+        "independent": 17,
+        "tipping": {
+          "0": 0.25,
+          "1": 0.25,
+          "20": 0.25,
+          "5": 0.25
+        }
+      },
+      "control_status": "The original truthful label check missed at 25 in 200. The single repair passed.",
+      "architecture": "Random pairs split nine units with one fixed product rule for 200 rounds.",
+      "assumed_choice_model": "The truthful null gives labels no effect on either submission. Disclosures and memory govern refusals elsewhere.",
+      "reader": "Reassign balanced labels 2,000 times on each completed panel. Share comparisons use whole-panel intervals.",
+      "source_file": "docs/versions/v37-made-world-calibrations/H_REPAIR.md",
+      "source_line": 5,
+      "source_sha256": "5d8c3294ecb1505c0f9ca3f6a2418ea9ab8d0e06e9dd499479a3bbceac6afadb",
+      "correction_class": null,
+      "supersedes": null,
+      "superseded_by": null
+    },
+    {
       "id": "G-V37-E-1",
       "claim_kind": "method",
       "allowed_wording": "The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.",

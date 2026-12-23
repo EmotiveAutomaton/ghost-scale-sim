@@ -180,3 +180,23 @@ def test_failed_repair_holds_mixture_without_releasing_live_g():
     states["Erepair"] = "verified"
     assert m.ready({}, states, lambda k: True) == ["Emix"]
     assert rt.blocked(done, states, False)
+
+
+def test_repair_bindings_and_conditional_eligibility():
+    from runners import file_v37_settled as f
+    for key in ("H_REPAIR", "D_REPAIR", "H_48", "D3"):
+        if not (f.DOC/(key+".md")).exists():
+            continue
+        _, checks = f.document(key)
+        primary, proof = checks[0]
+        assert primary["state"] == proof["state"]
+        assert primary["complete"] == {"H_REPAIR":6200, "D_REPAIR":32, "H_48":1000, "D3":6000}[key]
+        if key in ("H_48", "D3"):
+            parent = "Hrepair" if key == "H_48" else "Drepair"
+            assert f.checked(parent)[0]["state"] == "verified"
+            assert primary["state"] == "verified"
+        if key == "D_REPAIR":
+            assert bool(primary["outcome"]["holm"]) == primary["outcome"]["gate"]
+        if key == "D3":
+            assert not list(f.rows("T", key, checks))
+            assert len(list(f.rows("S", key, checks))) == 30

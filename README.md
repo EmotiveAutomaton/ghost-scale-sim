@@ -1,5 +1,7 @@
 # Ghost Scale Simulation
 
+[V37 · Shared games and random labels](docs/versions/v37-made-world-calibrations/H_REPAIR.md) · Reassigning balanced labels on the same 24-user games gave 12 false calls in 200 truthful panels. The independent group bootstrap gave 17 on those same panels.
+
 [V37 · Shorter replies and apparent fading](docs/versions/v37-made-world-calibrations/E_REPAIR.md) · INSTRUMENT FAILED. The single repair left 2 direct-reply controls with 198 of 200 required estimates. No control exceeded 20 false calls. E1, E2 and E3 close without a calibration.
 
 [V37 · Detecting modes and reading their endings](docs/versions/v37-made-world-calibrations/C_PRECISION.md) · With readings 40 steps apart, the reader detected modes in 2,304 of 2,400 planted panels. It classified 2,304 of 2,304 eligible panels as crowd, including 1,134 from the own world.
